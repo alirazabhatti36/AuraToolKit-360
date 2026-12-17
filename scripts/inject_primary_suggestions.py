@@ -47,11 +47,6 @@ TOOL_SUGGESTIONS = {
                     <h4 style="font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; color: #fff;">ATS Resume Builder</h4>
                     <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Create 100% compliant resume templates</p>
                 </a>
-                <a href="/saas/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
-                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">⚡🏢</div>
-                    <h4 style="font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; color: #fff;">AuraHR 360 Enterprise</h4>
-                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Local HR, payroll &amp; attendance portal</p>
-                </a>
                 <a href="/converter/pdf-to-word/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
                     <div style="font-size: 2rem; margin-bottom: 0.5rem;">📕➔📝</div>
                     <h4 style="font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; color: #fff;">PDF to Word</h4>

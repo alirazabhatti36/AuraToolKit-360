@@ -10,8 +10,6 @@ uploads/
 *.docx
 *.xlsx
 *.zip
-!saas/downloads/*.zip
-!saas/downloads/**/*.zip
 !assets/downloads/*.zip
 !assets/downloads/**/*.zip
 .vscode/
@@ -20,8 +18,6 @@ scratch/
 *.db
 *.sqlite3
 databases/
-aura_hrm_saas/databases/
-aura_hrm_saas/uploads/
 firebase_credentials.json
 *.json.key
 .env

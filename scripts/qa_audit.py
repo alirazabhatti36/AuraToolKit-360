@@ -10,7 +10,7 @@ base_dir = r"c:\Users\Ali Raza Bhatti\Desktop\AuraToolKit 360"
 
 html_files = []
 for root, dirs, files in os.walk(base_dir):
-    if any(ex in root for ex in [".git", "node_modules", "aura_hrm_saas", ".gemini"]):
+    if any(ex in root for ex in [".git", "node_modules", ".gemini"]):
         continue
     for f in files:
         if f.endswith(".html"):

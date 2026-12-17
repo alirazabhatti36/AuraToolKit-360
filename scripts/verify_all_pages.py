@@ -37,7 +37,7 @@ print(f"[TEST 1] Sitemap URLs verified: {len(urls)} | Errors: {len(sitemap_error
 # 2. Internal Links & Asset Verification
 html_files = []
 for r, d, files in os.walk(base_dir):
-    if any(ex in r for ex in [".git", "node_modules", "aura_hrm_saas", ".gemini", "scratch"]):
+    if any(ex in r for ex in [".git", "node_modules", ".gemini", "scratch"]):
         continue
     for f in files:
         if f.endswith(".html"):

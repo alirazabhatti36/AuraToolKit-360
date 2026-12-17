@@ -22,11 +22,6 @@ ADSENSE_SNIPPET = f"""    <!-- Google AdSense & Search Console Verification -->
 
 # Pages that MUST NOT have AdSense (Policy violation to have ads on login/admin/checkout)
 EXCLUDE_SUBSTRINGS = [
-    "saas" + os.sep + "login",
-    "saas" + os.sep + "subscribe",
-    "saas" + os.sep + "admin",
-    "saas" + os.sep + "app",
-    "aura_hrm_saas",
     "widget.html",
     ".git",
     "scratch"
