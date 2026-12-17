@@ -39,7 +39,10 @@
     <meta name="twitter:image:alt" content="AuraToolkit360 | HR Bulk Resume Screener">
     
     <title>Free HR Bulk Resume Screener & Candidate Filter | AuraToolkit360</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -1117,6 +1120,7 @@
     <script defer src="/assets/pwa-install.js"></script>
     <link rel="stylesheet" href="/assets/lang-switcher.css">
     <script defer src="/assets/lang-switcher.js"></script>
+    <link rel="stylesheet" href="/assets/saas-ui.css">
     <link rel="stylesheet" href="/assets/aura-fx.css">
     <script defer src="/assets/aura-fx.js"></script>
 </head>
@@ -1128,121 +1132,130 @@
     <div class="ambient-glow-mid"></div>
 
     <!-- ===== TOP NAVIGATION ===== -->
-    <nav class="navbar" aria-label="Main Navigation">
-        <div class="nav-container">
-            <a href="/" class="logo" aria-label="AuraToolkit360 Home">
-                <div class="logo-symbol">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="22" height="22" role="img" aria-hidden="true">
-                        <circle cx="32" cy="32" r="20" fill="rgba(255,255,255,0.22)"/>
-                        <path d="M22 42L32 20l10 22h-5l-2.1-5h-5.8L27 42h-5zm9.9-8h4.2L34 25.7 31.9 34z" fill="#fff"/>
-                    </svg>
-                </div>
-                <div class="logo-text">AuraToolkit<span>360</span></div>
-            </a>
-            
-            <div class="nav-center">
-                <a href="/" class="nav-link ">Home</a>
-                <div class="nav-item-dropdown">
-                    <a href="/converter/" class="nav-link ">Converter <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/converter/#pdf-to-word"><span>📄</span> PDF to Word</a>
-                        <a href="/converter/#word-to-pdf"><span>📝</span> Word to PDF</a>
-                        <a href="/converter/#merge-pdf"><span>📑</span> Merge PDF</a>
-                        <a href="/converter/#compress-pdf"><span>🗜️</span> Compress PDF</a>
-                        <a href="/converter/" class="dropdown-view-all">View All 59+ Tools →</a>
+    <header class="site-header-sticky">
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="nav-container">
+                <a href="/" class="logo" aria-label="AuraToolkit360 Home">
+                    <img src="/assets/auratoolkit-logo.png" alt="AuraToolkit360" class="site-header-logo" width="180" height="30">
+                </a>
+                
+                <div class="nav-center">
+                    <a href="/" class="nav-link active">Home</a>
+                    
+                                        <!-- 1. Tools & Converters Dropdown -->
+                    <div class="nav-item-dropdown">
+                        <a href="/converter/" class="nav-link ">Tools &amp; Converters <span class="nav-chevron">▾</span></a>
+                        <div class="nav-dropdown-content">
+                            <div class="dropdown-group-title">Popular Converters</div>
+                            <a href="/converter/pdf-to-word/"><span class="nav-dd-label">PDF to Word</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></a>
+                            <a href="/converter/word-to-pdf/"><span class="nav-dd-label">Word to PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg></a>
+                            <a href="/converter/merge-pdf/"><span class="nav-dd-label">Merge PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="13" height="13" rx="2"></rect><path d="M4 8v12a2 2 0 0 0 2 2h12"></path></svg></a>
+                            <a href="/converter/compress-pdf/"><span class="nav-dd-label">Compress PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h6m0 0v6m0-6L3 21m17-7h-6m0 0v6m0-6l7 7M14 4h6m0 0v6m0-6l-7 7M4 10h6m0 0V4m0 6L3 3"></path></svg></a>
+                            <a href="/converter/split-pdf/"><span class="nav-dd-label">Split PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><line x1="20" y1="4" x2="8.12" y2="15.88"></line><line x1="14.47" y1="14.48" x2="20" y2="20"></line><line x1="8.12" y1="8.12" x2="12" y2="12"></line></svg></a>
+                            <a href="/converter/ocr-to-text/"><span class="nav-dd-label">OCR to Text</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></a>
+                            <a href="/converter/" class="dropdown-view-all">Explore All 59+ In-Browser Tools →</a>
+                        </div>
                     </div>
-                </div>
-                <div class="nav-item-dropdown">
-                    <a href="/resume-cv-maker/" class="nav-link ">Resume <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/resume-cv-maker/"><span>📝</span> Resume CV Maker</a>
-                        <a href="/resume-cv-maker/#templates"><span>🎨</span> 12 ATS Templates</a>
-                        <a href="/resume-cv-maker/"><span>⚡</span> 1-Page Resume Fit</a>
-                    </div>
-                </div>
-                <div class="nav-item-dropdown">
-                    <a href="/cover-letter-maker/" class="nav-link ">Cover Letter <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/cover-letter-maker/"><span>✉️</span> Cover Letter Builder</a>
-                        <a href="/cover-letter-maker/"><span>🎯</span> Targeted Cover Letter</a>
-                    </div>
-                </div>
-                <div class="nav-item-dropdown">
-                    <a href="/resume-score-checker/" class="nav-link ">Score Checker <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/resume-score-checker/"><span>🎯</span> ATS Score Checker</a>
-                        <a href="/resume-score-checker/"><span>🔍</span> Keyword Matcher</a>
-                    </div>
-                </div>
-                <div class="nav-item-dropdown">
-                    <a href="/hr-helper/" class="nav-link active">HR Bulk New <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/hr-helper/"><span>👥</span> HR Bulk Screener</a>
 
+                    <!-- 2. Career & HR Suite Dropdown -->
+                    <div class="nav-item-dropdown">
+                        <a href="/resume-cv-maker/" class="nav-link ">Career &amp; HR <span class="nav-chevron">▾</span></a>
+                        <div class="nav-dropdown-content">
+                            <div class="dropdown-group-title">Job Seeker Tools</div>
+                            <a href="/resume-cv-maker/"><span class="nav-dd-label">ATS Resume Builder</span><span class="nav-dd-right"><span class="nav-tag-badge">12 Templates</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></span></a>
+                            <a href="/resume-score-checker/"><span class="nav-dd-label">ATS Score Checker</span><span class="nav-dd-right"><span class="nav-tag-badge">Match</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg></span></a>
+                            <a href="/cover-letter-maker/"><span class="nav-dd-label">Cover Letter Builder</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+                            <div class="dropdown-divider"></div>
+                            <div class="dropdown-group-title">HR &amp; Recruitment</div>
+                            <a href="/hr-helper/"><span class="nav-dd-label">HR Bulk Screener</span><span class="nav-dd-right"><span class="nav-tag-badge">300+ CVs</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span></a>
+                        </div>
+                    </div>
+
+                    <!-- 3. Resources Dropdown -->
+                    <div class="nav-item-dropdown">
+                        <a href="/blogs/" class="nav-link ">Resources <span class="nav-chevron">▾</span></a>
+                        <div class="nav-dropdown-content">
+                            <a href="/blogs/"><span class="nav-dd-label">Career &amp; Tech Blogs</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></a>
+                            <a href="/about/"><span class="nav-dd-label">About AuraToolkit360</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg></a>
+                            <a href="/about/#privacy"><span class="nav-dd-label">Privacy Architecture</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></a>
+                            <a href="/contact/"><span class="nav-dd-label">Help &amp; Support</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></a>
+                        </div>
                     </div>
                 </div>
-                <a href="/blogs/" class="nav-link ">Blogs</a>
-                <a href="/about/" class="nav-link ">About</a>
-            </div>
 
-            <div class="nav-right-actions">
-
-                <button class="btn-bookmark-nav" onclick="bookmarkSite()" title="Bookmark AuraToolkit360 (Ctrl+D)" aria-label="Bookmark site">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
-                    </svg>
-                    <span class="bm-text">Bookmark</span>
-                </button>
-                <div class="lang-switcher" id="langSwitcherContainer">
-                    <button class="lang-switcher-btn" id="langSwitcherBtn" onclick="toggleLangDropdown(event)" aria-label="Select Language" aria-expanded="false" aria-haspopup="true">
-                        <span class="lang-globe">🌐</span>
-                        <span class="lang-current-label">EN</span>
-                        <span class="lang-arrow">▾</span>
+                <div class="nav-right-actions">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C47D52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                            <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                            <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                            <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                        </svg>
+                    </a>
+                    <button class="btn-bookmark-nav" onclick="bookmarkSite()" title="Bookmark AuraToolkit360 (Ctrl+D)" aria-label="Bookmark site">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                        <span class="bm-text">Bookmark</span>
                     </button>
-                    <div class="lang-dropdown-menu" id="langDropdownMenu" role="menu" style="display: none;">
-                        <a href="/" class="lang-option active" data-lang="en" role="menuitem"><span class="flag">🇺🇸</span> English</a>
-                        <a href="/es/" class="lang-option " data-lang="es" role="menuitem"><span class="flag">🇪🇸</span> Español</a>
-                        <a href="/fr/" class="lang-option " data-lang="fr" role="menuitem"><span class="flag">🇫🇷</span> Français</a>
-                        <a href="/de/" class="lang-option " data-lang="de" role="menuitem"><span class="flag">🇩🇪</span> Deutsch</a>
-                        <a href="/pt/" class="lang-option " data-lang="pt" role="menuitem"><span class="flag">🇧🇷</span> Português</a>
-                        <a href="/ar/" class="lang-option " data-lang="ar" role="menuitem"><span class="flag">🇸🇦</span> العربية</a>
+                    <div class="lang-switcher" id="langSwitcherContainer">
+                        <button class="lang-switcher-btn" id="langSwitcherBtn" onclick="toggleLangDropdown(event)" aria-label="Select Language" aria-expanded="false" aria-haspopup="true">
+                            <span class="lang-globe">🌐</span>
+                            <span class="lang-current-label">EN</span>
+                            <span class="lang-arrow">▾</span>
+                        </button>
+                        <div class="lang-dropdown-menu" id="langDropdownMenu" role="menu" style="display: none;">
+                            <a href="/" class="lang-option active" data-lang="en" role="menuitem"><span class="flag">🇺🇸</span> English</a>
+                            <a href="/es/" class="lang-option " data-lang="es" role="menuitem"><span class="flag">🇪🇸</span> Español</a>
+                            <a href="/fr/" class="lang-option " data-lang="fr" role="menuitem"><span class="flag">🇫🇷</span> Français</a>
+                            <a href="/de/" class="lang-option " data-lang="de" role="menuitem"><span class="flag">🇩🇪</span> Deutsch</a>
+                            <a href="/pt/" class="lang-option " data-lang="pt" role="menuitem"><span class="flag">🇧🇷</span> Português</a>
+                            <a href="/ar/" class="lang-option " data-lang="ar" role="menuitem"><span class="flag">🇸🇦</span> العربية</a>
+                        </div>
                     </div>
-                </div>
-                <button class="nav-hamburger" id="navHamburger" onclick="toggleMobileMenu()" aria-label="Toggle mobile navigation menu" aria-expanded="false">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
-        </div>
-        <!-- Mobile Navigation Drawer -->
-        <div class="mobile-nav-drawer" id="mobileNavDrawer">
-            <div class="mobile-nav-links">
-
-                <a href="/" class="mobile-nav-item "><span>🏠</span> Home</a>
-                <a href="/converter/" class="mobile-nav-item "><span>🔄</span> File Converter Suite</a>
-                <a href="/resume-cv-maker/" class="mobile-nav-item "><span>📄</span> ATS Resume CV Maker</a>
-                <a href="/cover-letter-maker/" class="mobile-nav-item "><span>📝</span> ATS Cover Letter Builder</a>
-                <a href="/resume-score-checker/" class="mobile-nav-item "><span>🎯</span> Resume ATS Checker</a>
-                <a href="/hr-helper/" class="mobile-nav-item active"><span>👥</span> HR Bulk Screener</a>
-                <a href="/blogs/" class="mobile-nav-item "><span>📚</span> Career & Tech Blogs</a>
-                <a href="/about/" class="mobile-nav-item "><span>ℹ️</span> About AuraToolkit360</a>
-                <a href="/contact/" class="mobile-nav-item"><span>✉️</span> Help & Support</a>
-                <button type="button" class="mobile-nav-item pwa-install-btn" style="display:none; color:#10b981; width:100%; border:none; text-align:left; background:rgba(16,185,129,0.08); font-size:0.95rem; font-weight:600; cursor:pointer;" onclick="installPwaApp()"><span>📲</span> Install AuraToolkit360 App</button>
-                <div class="mobile-lang-container">
-                    <div class="mobile-lang-title">🌐 Language / Idioma / Sprache</div>
-                    <div class="mobile-lang-grid">
-                        <a href="/" class="mobile-lang-item active" data-lang="en"><span class="flag">🇺🇸</span> EN</a>
-                        <a href="/es/" class="mobile-lang-item " data-lang="es"><span class="flag">🇪🇸</span> ES</a>
-                        <a href="/fr/" class="mobile-lang-item " data-lang="fr"><span class="flag">🇫🇷</span> FR</a>
-                        <a href="/de/" class="mobile-lang-item " data-lang="de"><span class="flag">🇩🇪</span> DE</a>
-                        <a href="/pt/" class="mobile-lang-item " data-lang="pt"><span class="flag">🇧🇷</span> PT</a>
-                        <a href="/ar/" class="mobile-lang-item " data-lang="ar"><span class="flag">🇸🇦</span> AR</a>
-                    </div>
+                    <button class="nav-hamburger" id="navHamburger" onclick="toggleMobileMenu()" aria-label="Toggle mobile navigation menu" aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
                 </div>
             </div>
-        </div>
-    </nav>
+            <!-- Mobile Navigation Drawer -->
+            <div class="mobile-nav-drawer" id="mobileNavDrawer">
+                <div class="mobile-nav-links">
+                    <a href="/" class="mobile-nav-item active"><span>🏠</span> Home</a>
+                    <div class="mobile-group-label">Tools &amp; Converters</div>
+                    <a href="/converter/" class="mobile-nav-item "><span>🔄</span> File Converter Suite (59+ Tools)</a>
+                    <a href="/converter/pdf-to-word/" class="mobile-nav-sub-item"><span>📄</span> PDF to Word</a>
+                    <a href="/converter/word-to-pdf/" class="mobile-nav-sub-item"><span>📝</span> Word to PDF</a>
+                    <a href="/converter/merge-pdf/" class="mobile-nav-sub-item"><span>📑</span> Merge PDF</a>
+                    <a href="/converter/compress-pdf/" class="mobile-nav-sub-item"><span>🗜️</span> Compress PDF</a>
+                    
+                    <div class="mobile-group-label">Career &amp; HR Tools</div>
+                    <a href="/resume-cv-maker/" class="mobile-nav-item "><span>📝</span> ATS Resume Builder (12 Templates)</a>
+                    <a href="/resume-score-checker/" class="mobile-nav-item"><span>🎯</span> Resume ATS Checker</a>
+                    <a href="/cover-letter-maker/" class="mobile-nav-item"><span>✉️</span> ATS Cover Letter Builder</a>
+                    <a href="/hr-helper/" class="mobile-nav-item"><span>👥</span> HR Bulk Screener</a>
+                    
+                    <div class="mobile-group-label">Resources</div>
+                    <a href="/blogs/" class="mobile-nav-item "><span>📚</span> Career &amp; Tech Blogs</a>
+                    <a href="/about/" class="mobile-nav-item"><span>ℹ️</span> About AuraToolkit360</a>
+                    <a href="/contact/" class="mobile-nav-item"><span>✉️</span> Help &amp; Support</a>
+                    <button type="button" class="mobile-nav-item pwa-install-btn" style="display:none; color:#10b981; width:100%; border:none; text-align:left; background:rgba(16,185,129,0.08); font-size:0.95rem; font-weight:600; cursor:pointer;" onclick="installPwaApp()"><span>📲</span> Install AuraToolkit360 App</button>
+                    <div class="mobile-lang-container">
+                        <div class="mobile-lang-title">🌐 Language / Idioma / Sprache</div>
+                        <div class="mobile-lang-grid">
+                            <a href="/" class="mobile-lang-item active" data-lang="en"><span class="flag">🇺🇸</span> EN</a>
+                            <a href="/es/" class="mobile-lang-item " data-lang="es"><span class="flag">🇪🇸</span> ES</a>
+                            <a href="/fr/" class="mobile-lang-item " data-lang="fr"><span class="flag">🇫🇷</span> FR</a>
+                            <a href="/de/" class="mobile-lang-item " data-lang="de"><span class="flag">🇩🇪</span> DE</a>
+                            <a href="/pt/" class="mobile-lang-item " data-lang="pt"><span class="flag">🇧🇷</span> PT</a>
+                            <a href="/ar/" class="mobile-lang-item " data-lang="ar"><span class="flag">🇸🇦</span> AR</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
 
     <!-- ===== MAIN CONTENT CONTAINER ===== -->
     <main class="container">
@@ -1270,7 +1283,8 @@
                 </div>
             </div>
             <div>
-
+                    <span>→</span>
+                </a>
             </div>
         </div>
 
@@ -1324,69 +1338,168 @@
             <div id="processingInfo" style="text-align:center; font-size:0.84rem; color:var(--text-secondary); margin-top:0.6rem; display:none;"></div>
         </div>
 
-        <!-- Results Card -->
-        <div class="card" id="resultsDiv" style="display:none;">
-            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.8rem; margin-bottom:1.5rem;">
+                <!-- Results Card (Executive Analytics Dashboard matching Image 4) -->
+        <div class="card hr-dashboard-card" id="resultsDiv" style="display:none; padding: 2rem 2.2rem; background: #FFFFFF; border: 1px solid #E3DED7; border-radius: 14px; box-shadow: 0 4px 20px rgba(0,0,0,0.04); margin-top: 2rem;">
+            
+            <!-- Dashboard Top Action Bar -->
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; border-bottom: 1px solid #E3DED7; padding-bottom: 1.5rem; margin-bottom: 1.8rem;">
                 <div>
-                    <h3 id="resultsTitle" style="font-size:1.35rem; font-weight:800; color:#0f172a;">Candidate Screening Results</h3>
-                    <div id="screeningMeta" style="font-size:0.84rem; color:var(--text-secondary); margin-top:0.25rem;"></div>
+                    <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.78rem; font-weight: 700; color: #C47D52; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem;">
+                        <span>HR INTELLIGENCE</span>
+                        <span>•</span>
+                        <span id="screeningRoleBadge">CANDIDATE COHORT</span>
+                    </div>
+                    <h2 id="resultsTitle" style="font-size: 1.55rem; font-weight: 700; color: #22252B; margin: 0; letter-spacing: -0.3px;">Screening &amp; ATS Analytics</h2>
+                    <div id="screeningMeta" style="font-size: 0.88rem; color: #68666A; margin-top: 0.25rem;"></div>
                 </div>
-                <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-                    <button class="btn btn-success btn-sm" onclick="exportShortlistedCSV()">⭐ Export Shortlisted CSV</button>
-                    <button class="btn btn-primary btn-sm" onclick="downloadShortlistedZIP()">📦 Download Shortlisted (ZIP)</button>
-                    <button class="btn btn-outline btn-sm" onclick="exportCSV()">⬇️ Export Full CSV Report</button>
-                </div>
-            </div>
-
-            <!-- Summary Stats Counter Grid -->
-            <div class="stats-summary-grid">
-                <div class="stat-card">
-                    <div class="stat-num" id="statTotal">0</div>
-                    <div class="stat-label">Total Resumes</div>
-                </div>
-                <div class="stat-card stat-shortlisted">
-                    <div class="stat-num" id="statShortlisted">0</div>
-                    <div class="stat-label">⭐ Shortlisted</div>
-                </div>
-                <div class="stat-card stat-pending">
-                    <div class="stat-num" id="statPending">0</div>
-                    <div class="stat-label">⏳ Pending</div>
-                </div>
-                <div class="stat-card stat-rejected">
-                    <div class="stat-num" id="statRejected">0</div>
-                    <div class="stat-label">❌ Rejected</div>
+                <div style="display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: center;">
+                    <button class="btn btn-sm" style="background:#FFFFFF; border:1px solid #E3DED7; color:#202127; font-weight:600; padding:0.55rem 1rem; border-radius:8px; display:inline-flex; align-items:center; gap:0.45rem; cursor:pointer;" onclick="exportCSV()">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                        <span>Export CSV</span>
+                    </button>
+                    <button class="btn btn-sm" style="background:#FFFFFF; border:1px solid #E3DED7; color:#202127; font-weight:600; padding:0.55rem 1rem; border-radius:8px; display:inline-flex; align-items:center; gap:0.45rem; cursor:pointer;" onclick="downloadShortlistedZIP()">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                        <span>Download ZIP</span>
+                    </button>
+                    <button class="btn btn-sm" style="background:#C47D52; border:1px solid #C47D52; color:#FFFFFF; font-weight:600; padding:0.55rem 1.15rem; border-radius:8px; display:inline-flex; align-items:center; gap:0.45rem; cursor:pointer;" onclick="exportShortlistedCSV()">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        <span>Export Shortlisted</span>
+                    </button>
                 </div>
             </div>
 
-            <!-- Score Slider & Status Filter Bar -->
-            <div class="filter-toolbar">
-                <div>
-                    <label for="scoreFilter" style="font-size:0.86rem; font-weight:700; color:#0f172a; display:flex; justify-content:space-between; align-items:center;">
-                        <span>🎯 Min Match Score Filter:</span>
-                        <span id="scoreFilterVal" style="color:var(--accent-cyan); font-weight:800;">Show All (≥ 0%)</span>
-                    </label>
-                    <input type="range" id="scoreFilter" aria-label="Min Match Score Filter" min="0" max="100" value="0" style="width:100%; margin-top:0.5rem; cursor:pointer;" oninput="applyFilters()">
+            <!-- Top 3 Executive KPI Metric Cards -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; margin-bottom: 2rem;">
+                <!-- KPI 1: Total Candidates -->
+                <div style="background: #FFFFFF; border: 1px solid #E3DED7; border-radius: 12px; padding: 1.35rem 1.5rem; display: flex; align-items: center; justify-content: space-between;">
+                    <div>
+                        <div style="font-size: 0.78rem; font-weight: 700; color: #68666A; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.4rem;">Candidates Screened</div>
+                        <div id="statTotal" style="font-size: 2.2rem; font-weight: 700; color: #22252B; line-height: 1;">0</div>
+                        <div style="font-size: 0.8rem; color: #267653; font-weight: 600; margin-top: 0.5rem; display: flex; align-items: center; gap: 0.3rem;">
+                            <span>●</span>
+                            <span>100% In-Browser Parsed</span>
+                        </div>
+                    </div>
+                    <div style="width: 52px; height: 52px; border-radius: 10px; background: #F0EDE8; border: 1px solid #E3DED7; display: flex; align-items: center; justify-content: center; color: #22252B;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
                 </div>
 
-                <div class="status-chips">
-                    <span class="chip active" onclick="setStatusFilter('all', this)">All Candidates</span>
-                    <span class="chip" onclick="setStatusFilter('shortlisted', this)">⭐ Shortlisted</span>
-                    <span class="chip" onclick="setStatusFilter('pending', this)">⏳ Pending</span>
-                    <span class="chip" onclick="setStatusFilter('rejected', this)">❌ Rejected</span>
+                <!-- KPI 2: Average ATS Match -->
+                <div style="background: #FFFFFF; border: 1px solid #E3DED7; border-radius: 12px; padding: 1.35rem 1.5rem; display: flex; align-items: center; justify-content: space-between;">
+                    <div>
+                        <div style="font-size: 0.78rem; font-weight: 700; color: #68666A; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.4rem;">Average ATS Match</div>
+                        <div id="statAvgScore" style="font-size: 2.2rem; font-weight: 700; color: #22252B; line-height: 1;">0%</div>
+                        <div id="statAvgPill" style="font-size: 0.8rem; color: #C47D52; font-weight: 600; margin-top: 0.5rem;">Cohort Benchmark</div>
+                    </div>
+                    <div style="width: 52px; height: 52px; border-radius: 10px; background: #F0EDE8; border: 1px solid #E3DED7; display: flex; align-items: center; justify-content: center; color: #C47D52;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    </div>
+                </div>
+
+                <!-- KPI 3: Qualification Rate & Gauge -->
+                <div style="background: #FFFFFF; border: 1px solid #E3DED7; border-radius: 12px; padding: 1.35rem 1.5rem; display: flex; align-items: center; justify-content: space-between;">
+                    <div>
+                        <div style="font-size: 0.78rem; font-weight: 700; color: #68666A; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.4rem;">Qualification Rate</div>
+                        <div id="statQualRate" style="font-size: 2.2rem; font-weight: 700; color: #267653; line-height: 1;">0%</div>
+                        <div id="statQualSub" style="font-size: 0.8rem; color: #68666A; font-weight: 500; margin-top: 0.5rem;">0 Shortlisted candidates</div>
+                    </div>
+                    <!-- Circular Arc Gauge SVG -->
+                    <div style="position: relative; width: 62px; height: 62px;">
+                        <svg width="62" height="62" viewBox="0 0 36 36">
+                            <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#F0EDE8" stroke-width="3.5" />
+                            <path id="gaugeCircle" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="#C47D52" stroke-width="3.5" stroke-linecap="round" />
+                        </svg>
+                        <div id="gaugeText" style="position: absolute; top:0; left:0; width:62px; height:62px; display:flex; align-items:center; justify-content:center; font-size:0.75rem; font-weight:700; color:#22252B;">0%</div>
+                    </div>
                 </div>
             </div>
 
-            <div class="table-responsive">
-                <table>
+            <!-- Middle Section: Score Analytics Chart & Priority Intelligence -->
+            <div style="display: grid; grid-template-columns: 1.6fr 1fr; gap: 1.5rem; margin-bottom: 2rem;">
+                
+                <!-- Left: Score Analytics Distribution Chart Card -->
+                <div style="background: #FFFFFF; border: 1px solid #E3DED7; border-radius: 12px; padding: 1.5rem 1.6rem;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem;">
+                        <div>
+                            <h3 style="font-size: 1.05rem; font-weight: 700; color: #22252B; margin: 0;">Score Analytics</h3>
+                            <p style="font-size: 0.8rem; color: #68666A; margin: 0.2rem 0 0;">Distribution across ATS match tiers</p>
+                        </div>
+                        <div style="display: flex; gap: 0.75rem; font-size: 0.75rem; font-weight: 600;">
+                            <span style="display: flex; align-items: center; gap: 0.35rem; color: #267653;"><span style="width:8px; height:8px; border-radius:2px; background:#267653;"></span> ≥ 75% High</span>
+                            <span style="display: flex; align-items: center; gap: 0.35rem; color: #C47D52;"><span style="width:8px; height:8px; border-radius:2px; background:#C47D52;"></span> 60-74% Mid</span>
+                            <span style="display: flex; align-items: center; gap: 0.35rem; color: #8A8785;"><span style="width:8px; height:8px; border-radius:2px; background:#8A8785;"></span> &lt; 60% Low</span>
+                        </div>
+                    </div>
+
+                    <!-- SVG Bar / Histogram Chart Container -->
+                    <div id="chartContainer" style="height: 170px; display: flex; align-items: flex-end; justify-content: space-between; gap: 1.2rem; padding: 1rem 0.5rem 0.5rem; border-bottom: 1px solid #E3DED7;">
+                        <!-- Dynamically filled by JS -->
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin-top: 0.5rem; font-size: 0.78rem; font-weight: 600; color: #68666A;">
+                        <span style="text-align:center; width:22%;">90 - 100% (Top Tier)</span>
+                        <span style="text-align:center; width:22%;">75 - 89% (Strong Match)</span>
+                        <span style="text-align:center; width:22%;">60 - 74% (Moderate)</span>
+                        <span style="text-align:center; width:22%;">&lt; 60% (Low Relevance)</span>
+                    </div>
+                </div>
+
+                <!-- Right: Screening Intelligence & Recommendations -->
+                <div style="background: #FFFFFF; border: 1px solid #E3DED7; border-radius: 12px; padding: 1.5rem 1.6rem; display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <h3 style="font-size: 1.05rem; font-weight: 700; color: #22252B; margin: 0 0 0.3rem;">Top Matched Skills</h3>
+                        <p style="font-size: 0.8rem; color: #68666A; margin: 0 0 1rem;">Most prominent competencies found across resumes</p>
+                        
+                        <div id="topSkillsCloud" style="display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1.4rem;">
+                            <!-- Dynamically populated -->
+                        </div>
+                    </div>
+
+                    <div style="background: #F0EDE8; border: 1px solid #E3DED7; border-radius: 8px; padding: 0.85rem 1rem;">
+                        <div style="font-size: 0.75rem; font-weight: 700; color: #68666A; text-transform: uppercase; margin-bottom: 0.25rem;">Top Ranked Candidate</div>
+                        <div id="topCandidateDisplay" style="font-size: 0.92rem; font-weight: 700; color: #22252B; display: flex; justify-content: space-between; align-items: center;">
+                            <span>None</span>
+                            <span class="score-badge score-excellent">0%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Search, Status Filter & Table Bar -->
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem;">
+                <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+                    <div style="position: relative; min-width: 280px;">
+                        <input type="search" id="candidateSearchInput" placeholder="Filter by candidate name or keyword..." oninput="applyFilters()" style="width: 100%; padding: 0.55rem 0.9rem 0.55rem 2.2rem; background: #FFFFFF; border: 1px solid #E3DED7; border-radius: 8px; font-size: 0.88rem; color: #202127; outline: none;">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8A8785" stroke-width="2" style="position: absolute; left: 0.75rem; top: 50%; transform: translateY(-50%);"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    </div>
+
+                    <div class="status-chips" style="display:flex; gap:0.4rem;">
+                        <span class="chip active" onclick="setStatusFilter('all', this)">All (<span id="countChipAll">0</span>)</span>
+                        <span class="chip" onclick="setStatusFilter('shortlisted', this)">Shortlisted (<span id="countChipShort">0</span>)</span>
+                        <span class="chip" onclick="setStatusFilter('pending', this)">Pending (<span id="countChipPending">0</span>)</span>
+                        <span class="chip" onclick="setStatusFilter('rejected', this)">Rejected (<span id="countChipRej">0</span>)</span>
+                    </div>
+                </div>
+
+                <div style="display: flex; align-items: center; gap: 0.6rem;">
+                    <span style="font-size: 0.82rem; font-weight: 600; color: #68666A;">Min Score:</span>
+                    <input type="range" id="scoreFilter" aria-label="Min Match Score Filter" min="0" max="100" value="0" style="width: 120px; cursor: pointer; accent-color: #C47D52;" oninput="applyFilters()">
+                    <span id="scoreFilterVal" style="font-size: 0.82rem; font-weight: 700; color: #22252B; min-width: 32px;">0%</span>
+                </div>
+            </div>
+
+            <!-- Candidate Roster Table -->
+            <div class="table-responsive" style="border: 1px solid #E3DED7; border-radius: 10px; overflow: hidden; background: #FFFFFF;">
+                <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.88rem;">
                     <thead>
-                        <tr>
-                            <th class="col-num">#</th>
-                            <th class="col-candidate">Candidate File</th>
-                            <th class="col-score">ATS Match Score</th>
-                            <th class="col-skills">Key Matched Skills</th>
-                            <th class="col-missing">Missing Terms</th>
-                            <th class="col-status">Status</th>
-                            <th class="col-actions">Actions</th>
+                        <tr style="background: #F0EDE8; border-bottom: 1px solid #E3DED7;">
+                            <th class="col-num" style="padding: 0.85rem 0.75rem; font-weight: 700; font-size: 0.75rem; color: #22252B; text-transform: uppercase;">#</th>
+                            <th class="col-candidate" style="padding: 0.85rem 0.75rem; font-weight: 700; font-size: 0.75rem; color: #22252B; text-transform: uppercase;">Candidate</th>
+                            <th class="col-score" style="padding: 0.85rem 0.75rem; font-weight: 700; font-size: 0.75rem; color: #22252B; text-transform: uppercase; text-align: center;">Match Score</th>
+                            <th class="col-skills" style="padding: 0.85rem 0.75rem; font-weight: 700; font-size: 0.75rem; color: #22252B; text-transform: uppercase;">Matched Skills</th>
+                            <th class="col-missing" style="padding: 0.85rem 0.75rem; font-weight: 700; font-size: 0.75rem; color: #22252B; text-transform: uppercase; text-align: center;">Missing</th>
+                            <th class="col-status" style="padding: 0.85rem 0.75rem; font-weight: 700; font-size: 0.75rem; color: #22252B; text-transform: uppercase; text-align: center;">Status</th>
+                            <th class="col-actions" style="padding: 0.85rem 0.75rem; font-weight: 700; font-size: 0.75rem; color: #22252B; text-transform: uppercase; text-align: center;">Actions</th>
                         </tr>
                     </thead>
                     <tbody id="tableBody"></tbody>
@@ -1447,37 +1560,20 @@
 
         <div class="info-card">
             
-    <!-- AuraToolkit360 - Compliant AdSense Educational Guide Unit -->
-    <div class="atk-ad-container" style="margin: 3rem auto; text-align: center; max-width: 1100px; clear: both; overflow: hidden; padding: 1rem 0;">
-        <div style="font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: #64748b; margin-bottom: 0.5rem; font-weight: 600;">Advertisement</div>
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-1373118680696037"
-             data-ad-slot="auto"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>
-             (adsbygoogle = window.adsbygoogle || []).push({});
-        </script>
-    </div>
-
-    <h2>Frequently Asked Questions (FAQ)</h2>
+<h2>Frequently Asked Questions (FAQ)</h2>
             <div class="faq-item">
-                <div class="faq-question">❓ Is this tool free for recruiters and small HR teams?</div>
+                <div class="faq-question">Is this tool free for recruiters and small HR teams? <span class="faq-icon-arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span></div>
                 <div class="faq-answer">Yes! AuraToolkit360 HR Bulk Helper is 100% free with no candidate processing limits or fees.</div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">❓ How are candidate resumes ranked?</div>
+                <div class="faq-question">How are candidate resumes ranked? <span class="faq-icon-arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span></div>
                 <div class="faq-answer">Resumes are scored based on skill keyword matching, title relevance, and formatting quality against your specified job description.</div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">❓ Are candidate resumes stored on your servers?</div>
+                <div class="faq-question">Are candidate resumes stored on your servers? <span class="faq-icon-arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span></div>
                 <div class="faq-answer">No. All file extraction and keyword matching runs 100% locally in your web browser via WebAssembly and JavaScript. Zero resumes are uploaded or saved.</div>
             </div>
         </div>
-
-        <!-- 1-Click Viral Social Sharing Container -->
-        <div class="aura-share-container" data-title="AuraToolkit360 Free HR Bulk Candidate Screener" data-subtitle="Know recruiters, founders, or HR hiring managers? Share this free, private candidate screening tool!"></div>
     </section>
 
         <!-- ===== FOOTER ===== -->
@@ -1495,7 +1591,9 @@
                     <h4 style="font-size: 1.02rem; font-weight: 800; margin-bottom: 0.35rem; color: #0f172a;">ATS Resume Builder</h4>
                     <p style="font-size: 0.85rem; color: #64748b; line-height: 1.45; margin: 0;">Create 100% compliant resume templates</p>
                 </a>
-
+                    <div style="font-size: 2.2rem; margin-bottom: 0.5rem;">⚡🏢</div>
+                    <p style="font-size: 0.85rem; color: #64748b; line-height: 1.45; margin: 0;">Local HR, payroll &amp; attendance portal</p>
+                </a>
                 <a href="/converter/pdf-to-word/" style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 16px; padding: 1.5rem 1.2rem; text-decoration: none; color: #0f172a; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#2563eb'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='#cbd5e1'; this.style.transform='none'">
                     <div style="font-size: 2.2rem; margin-bottom: 0.5rem;">📕➔📝</div>
                     <h4 style="font-size: 1.02rem; font-weight: 800; margin-bottom: 0.35rem; color: #0f172a;">PDF to Word</h4>
@@ -1504,31 +1602,37 @@
             </div>
         </div>
 
+    <!-- ===== FOOTER ===== -->
     <footer class="aura-footer-v2">
         <div class="footer-inner">
             <!-- Col 1: Brand Info & Status -->
             <div class="footer-col footer-col-brand">
                 <a href="/" class="footer-brand-logo" aria-label="AuraToolkit360 Home">
-                    <span class="footer-logo-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="36" height="36" role="img" aria-hidden="true">
-                            <defs>
-                                <linearGradient id="footerAtkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" stop-color="#4F46E5"/>
-                                    <stop offset="100%" stop-color="#06B6D4"/>
-                                </linearGradient>
-                            </defs>
-                            <rect width="64" height="64" rx="16" fill="url(#footerAtkGrad)"/>
-                            <circle cx="32" cy="32" r="18" fill="rgba(255,255,255,0.18)"/>
-                            <path d="M22 42L32 20l10 22h-5l-2.1-5h-5.8L27 42h-5zm9.9-8h4.2L34 25.7 31.9 34z" fill="#fff"/>
-                        </svg>
-                    </span>
-                    <span class="footer-brand-name">AuraToolkit<span>360</span></span>
+                    <img src="/assets/auratoolkit-logo-white-text.png" alt="AuraToolkit360" class="footer-brand-logo-img" height="34" style="height:34px; width:auto; max-width:210px; object-fit:contain; display:block;">
                 </a>
                 <p class="footer-brand-desc">
                     Private, lightning-fast digital toolkit for HR leaders, job seekers, and digital creators. Built for confidential, in-browser execution with zero tracking.
                 </p>
                 <div class="footer-status-pill">
-                    <span class="status-green-dot">●</span> All 40+ Tools Operational
+                    <span class="status-green-dot">●</span> All 59+ Tools Operational
+                </div>
+                <div class="footer-share-row">
+                    <button type="button" class="footer-share-btn btn-share-wa" onclick="AuraShare.whatsapp()" title="Share on WhatsApp" aria-label="Share on WhatsApp">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                        <span>WhatsApp</span>
+                    </button>
+                    <button type="button" class="footer-share-btn btn-share-li" onclick="AuraShare.linkedin()" title="Share on LinkedIn" aria-label="Share on LinkedIn">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        <span>LinkedIn</span>
+                    </button>
+                    <button type="button" class="footer-share-btn btn-share-x" onclick="AuraShare.twitter()" title="Share on X" aria-label="Share on X">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        <span>Post on X</span>
+                    </button>
+                    <button type="button" class="footer-share-btn btn-share-copy" onclick="AuraShare.copyLink(this)" title="Copy Link to Clipboard" aria-label="Copy Link">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                        <span>Copy Link</span>
+                    </button>
                 </div>
             </div>
 
@@ -1540,7 +1644,6 @@
                     <li><a href="/resume-score-checker/">ATS Score Checker</a></li>
                     <li><a href="/resume-cv-maker/">ATS Resume Builder</a></li>
                     <li><a href="/cover-letter-maker/">Cover Letter Generator</a></li>
-                    <li><a href="/resume-score-checker/#job-match">Job Description Matcher</a></li>
                 </ul>
             </div>
 
@@ -1558,13 +1661,13 @@
 
             <!-- Col 4: DATA & MEDIA -->
             <div class="footer-col">
-                <h5 class="footer-col-title">DAILY TOOLS &amp; DATA</h5>
+                <h5 class="footer-col-title">DATA &amp; MEDIA</h5>
                 <ul class="footer-links-list">
-                    <li><a href="/converter/age-calculator/">Age Calculator</a></li>
-                    <li><a href="/converter/currency-converter/">Currency Converter</a></li>
+                    <li><a href="/converter/compress-image/">Image Compressor</a></li>
+                    <li><a href="/converter/ocr-to-text/">OCR Text Extractor</a></li>
                     <li><a href="/converter/time-converter/">Time Converter</a></li>
-                    <li><a href="/converter/unit-converter/">Unit Converter</a></li>
-                    <li><a href="/converter/percentage-calculator/">Percentage Calculator</a></li>
+                    <li><a href="/converter/bmi-calculator/">BMI Calculator</a></li>
+                    <li><a href="/converter/passport-photo-maker/">Passport Photo Maker</a></li>
                 </ul>
             </div>
         </div>
@@ -1740,6 +1843,8 @@
 
             bulkResults.sort((a, b) => b.score - a.score);
             document.getElementById('screeningMeta').textContent = `Screened ${bulkResults.length} candidates for: "${activeJobTitle}"`;
+            const roleBadge = document.getElementById('screeningRoleBadge');
+            if (roleBadge) roleBadge.textContent = (activeJobTitle || 'GENERAL COHORT').toUpperCase();
             document.getElementById('resultsDiv').style.display = 'block';
 
             // Auto-log to Recent Activity (LocalStorage)
@@ -1788,11 +1893,151 @@
             updateSummaryStats();
         }
 
-        function updateSummaryStats() {
-            document.getElementById('statTotal').textContent = bulkResults.length;
-            document.getElementById('statShortlisted').textContent = bulkResults.filter(r => r.status === 'shortlisted').length;
-            document.getElementById('statPending').textContent = bulkResults.filter(r => r.status === 'pending').length;
-            document.getElementById('statRejected').textContent = bulkResults.filter(r => r.status === 'rejected').length;
+                function updateSummaryStats() {
+            const total = bulkResults.length;
+            const shortlisted = bulkResults.filter(r => r.status === 'shortlisted').length;
+            const pending = bulkResults.filter(r => r.status === 'pending').length;
+            const rejected = bulkResults.filter(r => r.status === 'rejected').length;
+
+            const avg = total > 0 ? Math.round(bulkResults.reduce((acc, r) => acc + r.score, 0) / total) : 0;
+            const qualRate = total > 0 ? Math.round((shortlisted / total) * 100) : 0;
+
+            const elTotal = document.getElementById('statTotal');
+            if (elTotal) elTotal.textContent = total;
+
+            const elAvg = document.getElementById('statAvgScore');
+            if (elAvg) elAvg.textContent = `${avg}%`;
+
+            const elQual = document.getElementById('statQualRate');
+            if (elQual) elQual.textContent = `${qualRate}%`;
+
+            const elQualSub = document.getElementById('statQualSub');
+            if (elQualSub) elQualSub.textContent = `${shortlisted} of ${total} shortlisted`;
+
+            // Update Arc Gauge SVG
+            const gaugeCircle = document.getElementById('gaugeCircle');
+            if (gaugeCircle) {
+                gaugeCircle.setAttribute('stroke-dasharray', `${qualRate}, 100`);
+            }
+            const gaugeText = document.getElementById('gaugeText');
+            if (gaugeText) gaugeText.textContent = `${qualRate}%`;
+
+            // Update Counts in Filter Chips
+            const chipAll = document.getElementById('countChipAll');
+            if (chipAll) chipAll.textContent = total;
+            const chipShort = document.getElementById('countChipShort');
+            if (chipShort) chipShort.textContent = shortlisted;
+            const chipPending = document.getElementById('countChipPending');
+            if (chipPending) chipPending.textContent = pending;
+            const chipRej = document.getElementById('countChipRej');
+            if (chipRej) chipRej.textContent = rejected;
+
+            // Render Score Analytics Histogram Bars
+            const tier1 = bulkResults.filter(r => r.score >= 90).length;
+            const tier2 = bulkResults.filter(r => r.score >= 75 && r.score < 90).length;
+            const tier3 = bulkResults.filter(r => r.score >= 60 && r.score < 75).length;
+            const tier4 = bulkResults.filter(r => r.score < 60).length;
+            const maxTier = Math.max(tier1, tier2, tier3, tier4, 1);
+
+            const chart = document.getElementById('chartContainer');
+            if (chart) {
+                const h1 = Math.max(12, Math.round((tier1 / maxTier) * 135));
+                const h2 = Math.max(12, Math.round((tier2 / maxTier) * 135));
+                const h3 = Math.max(12, Math.round((tier3 / maxTier) * 135));
+                const h4 = Math.max(12, Math.round((tier4 / maxTier) * 135));
+
+                chart.innerHTML = `
+                    <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:0.4rem; height:100%; justify-content:flex-end;">
+                        <span style="font-size:0.75rem; font-weight:700; color:#267653;">${tier1}</span>
+                        <div style="width:100%; max-width:54px; height:${h1}px; background:#267653; border-radius:6px 6px 0 0; transition:height 0.4s ease;"></div>
+                    </div>
+                    <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:0.4rem; height:100%; justify-content:flex-end;">
+                        <span style="font-size:0.75rem; font-weight:700; color:#22252B;">${tier2}</span>
+                        <div style="width:100%; max-width:54px; height:${h2}px; background:#22252B; border-radius:6px 6px 0 0; transition:height 0.4s ease;"></div>
+                    </div>
+                    <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:0.4rem; height:100%; justify-content:flex-end;">
+                        <span style="font-size:0.75rem; font-weight:700; color:#C47D52;">${tier3}</span>
+                        <div style="width:100%; max-width:54px; height:${h3}px; background:#C47D52; border-radius:6px 6px 0 0; transition:height 0.4s ease;"></div>
+                    </div>
+                    <div style="flex:1; display:flex; flex-direction:column; align-items:center; gap:0.4rem; height:100%; justify-content:flex-end;">
+                        <span style="font-size:0.75rem; font-weight:700; color:#8A8785;">${tier4}</span>
+                        <div style="width:100%; max-width:54px; height:${h4}px; background:#E3DED7; border-radius:6px 6px 0 0; transition:height 0.4s ease;"></div>
+                    </div>
+                `;
+            }
+
+            // Top Matched Skills Cloud
+            const skillsMap = {};
+            bulkResults.forEach(r => {
+                r.matched.forEach(s => {
+                    skillsMap[s] = (skillsMap[s] || 0) + 1;
+                });
+            });
+            const sortedSkills = Object.entries(skillsMap).sort((a, b) => b[1] - a[1]).slice(0, 8);
+            const skillsCloud = document.getElementById('topSkillsCloud');
+            if (skillsCloud) {
+                if (sortedSkills.length === 0) {
+                    skillsCloud.innerHTML = '<span style="color:#8A8785; font-size:0.8rem;">No target skills analyzed</span>';
+                } else {
+                    skillsCloud.innerHTML = sortedSkills.map(([skill, count]) => `
+                        <span style="background:#F0EDE8; border:1px solid #E3DED7; color:#22252B; font-size:0.76rem; font-weight:600; padding:0.25rem 0.65rem; border-radius:6px; display:inline-flex; align-items:center; gap:0.35rem;">
+                            <span>${escapeHtml(skill)}</span>
+                            <span style="background:#C47D52; color:#FFFFFF; border-radius:999px; padding:0.05rem 0.35rem; font-size:0.68rem; font-weight:700;">${count}</span>
+                        </span>
+                    `).join('');
+                }
+            }
+
+            // Top Candidate Display
+            const topCand = bulkResults[0];
+            const topDisp = document.getElementById('topCandidateDisplay');
+            if (topDisp) {
+                if (topCand) {
+                    topDisp.innerHTML = `
+                        <span style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap; max-width:180px;">${escapeHtml(topCand.name)}</span>
+                        <span class="score-badge ${topCand.score >= 80 ? 'score-excellent' : 'score-good'}">${topCand.score}%</span>
+                    `;
+                } else {
+                    topDisp.innerHTML = `<span>None</span><span class="score-badge score-good">0%</span>`;
+                }
+            }
+        }
+
+        function applyFilters() {
+            const minScore = parseInt(document.getElementById('scoreFilter').value, 10) || 0;
+            const filterLabel = document.getElementById('scoreFilterVal');
+            if (filterLabel) filterLabel.textContent = `${minScore}%`;
+
+            const searchInput = document.getElementById('candidateSearchInput');
+            const searchKeyword = (searchInput ? searchInput.value : '').toLowerCase().trim();
+
+            let filtered = bulkResults.filter(r => r.score >= minScore);
+
+            if (activeStatusFilter !== 'all') {
+                filtered = filtered.filter(r => r.status === activeStatusFilter);
+            }
+
+            if (searchKeyword) {
+                filtered = filtered.filter(r => {
+                    const nameMatch = r.name.toLowerCase().includes(searchKeyword);
+                    const skillMatch = r.matched.some(s => s.toLowerCase().includes(searchKeyword));
+                    return nameMatch || skillMatch;
+                });
+            }
+
+            renderTable(filtered);
+            updateSummaryStats();
+        }
+
+        function getCandidateInitials(name) {
+            const clean = name.replace(/\.[^/.]+$/, "").replace(/[^a-zA-Z\s]/g, " ").trim();
+            const parts = clean.split(/\s+/);
+            if (parts.length >= 2) {
+                return (parts[0][0] + parts[1][0]).toUpperCase();
+            } else if (parts.length === 1 && parts[0].length >= 2) {
+                return parts[0].slice(0, 2).toUpperCase();
+            }
+            return "CV";
         }
 
         function renderTable(listToRender) {
@@ -1800,43 +2045,48 @@
             const tbody = document.getElementById('tableBody');
 
             if (!list.length) {
-                tbody.innerHTML = `<tr><td colspan="7" style="text-align:center; padding:2rem; color:var(--text-muted);">No candidate resumes match the selected score slider or status filter.</td></tr>`;
+                tbody.innerHTML = `<tr><td colspan="7" style="text-align:center; padding:2.5rem; color:#8A8785; font-size:0.9rem;">No candidate resumes match the active search or filters.</td></tr>`;
                 return;
             }
 
             tbody.innerHTML = list.map((r, index) => {
                 const sClass = r.score >= 80 ? 'score-excellent' : r.score >= 60 ? 'score-good' : 'score-low';
                 const stClass = r.status === 'shortlisted' ? 'status-shortlisted' : r.status === 'rejected' ? 'status-rejected' : 'status-pending';
-                const stText = r.status === 'shortlisted' ? '⭐ Shortlisted' : r.status === 'rejected' ? '❌ Rejected' : '⏳ Pending';
+                const stText = r.status === 'shortlisted' ? 'Shortlisted' : r.status === 'rejected' ? 'Rejected' : 'Pending';
+                const initials = getCandidateInitials(r.name);
 
                 return `
-                    <tr>
-                        <td class="col-num" style="color:var(--text-muted); font-weight:700;">${index + 1}</td>
-                        <td class="col-candidate">
-                            <div style="display:flex; align-items:center; gap:0.45rem; min-width:0;" title="${escapeHtml(r.name)}">
-                                <span style="flex-shrink:0;">📄</span>
-                                <span style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:800; color:#0f172a;">${escapeHtml(r.name)}</span>
+                    <tr style="border-bottom: 1px solid #F0EDE8; transition: background 0.15s ease;">
+                        <td class="col-num" style="padding:0.85rem 0.75rem; color:#8A8785; font-weight:600; text-align:center;">${index + 1}</td>
+                        <td class="col-candidate" style="padding:0.85rem 0.75rem;">
+                            <div style="display:flex; align-items:center; gap:0.65rem; min-width:0;" title="${escapeHtml(r.name)}">
+                                <div style="width:32px; height:32px; border-radius:50%; background:#E9D7C8; color:#22252B; font-weight:700; font-size:0.75rem; display:flex; align-items:center; justify-content:center; flex-shrink:0;">${initials}</div>
+                                <span style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:600; color:#22252B;">${escapeHtml(r.name)}</span>
                             </div>
                         </td>
-                        <td class="col-score"><span class="score-badge ${sClass}">${r.score}%</span></td>
-                        <td class="col-skills">
-                            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.25rem;">
-                                <span style="font-weight:800; color:#047857; font-size:0.8rem;">${r.matched.length} Matched</span>
-                                <button class="btn btn-outline btn-sm" style="padding:0.15rem 0.45rem; font-size:0.68rem;" onclick="showResumeModal(${r.id})">🔍 Skills</button>
-                            </div>
-                            <div style="font-size:0.75rem; color:var(--text-secondary); overflow:hidden; text-overflow:ellipsis; white-space:nowrap;" title="${escapeHtml(r.matched.join(', '))}">
-                                ${escapeHtml(r.matched.slice(0, 3).join(', '))}${r.matched.length > 3 ? '...' : ''}
+                        <td class="col-score" style="padding:0.85rem 0.75rem; text-align:center;">
+                            <span class="score-badge ${sClass}">${r.score}%</span>
+                        </td>
+                        <td class="col-skills" style="padding:0.85rem 0.75rem;">
+                            <div style="display:flex; flex-wrap:wrap; gap:0.25rem;">
+                                ${r.matched.slice(0, 3).map(m => `<span style="background:#F0EDE8; color:#22252B; border:1px solid #E3DED7; padding:0.12rem 0.45rem; border-radius:4px; font-size:0.72rem; font-weight:600;">${escapeHtml(m)}</span>`).join('')}
+                                ${r.matched.length > 3 ? `<span style="color:#8A8785; font-size:0.72rem; font-weight:600; align-self:center;">+${r.matched.length - 3}</span>` : ''}
                             </div>
                         </td>
-                        <td class="col-missing"><span style="color:#b91c1c; font-weight:800;">${r.missing.length} terms</span></td>
-                        <td class="col-status"><span class="status-badge ${stClass}">${stText}</span></td>
-                        <td class="col-actions" style="white-space:nowrap;">
-                            <div style="display:inline-flex; gap:0.3rem; align-items:center; justify-content:center; flex-wrap:nowrap;">
-                                <button class="btn btn-info btn-sm" style="padding:0.3rem 0.52rem; font-size:0.73rem;" aria-label="View Candidate Resume" onclick="showResumeModal(${r.id})" title="View Resume & Skills">👁️ View</button>
-                                <button class="btn btn-success btn-sm" style="padding:0.3rem 0.48rem; font-size:0.73rem;" aria-label="Shortlist Candidate" onclick="updateStatus(${r.id}, 'shortlisted')" title="Shortlist Candidate">⭐</button>
-                                <button class="btn btn-warning btn-sm" style="padding:0.3rem 0.48rem; font-size:0.73rem;" aria-label="Pending Candidate" onclick="updateStatus(${r.id}, 'pending')" title="Mark Pending">⏳</button>
-                                <button class="btn btn-danger btn-sm" style="padding:0.3rem 0.48rem; font-size:0.73rem;" aria-label="Reject Candidate" onclick="updateStatus(${r.id}, 'rejected')" title="Reject Candidate">❌</button>
-                            </div>
+                        <td class="col-missing" style="padding:0.85rem 0.75rem; text-align:center;">
+                            <span style="color:#68666A; font-size:0.8rem; font-weight:600;">${r.missing.length}</span>
+                        </td>
+                        <td class="col-status" style="padding:0.85rem 0.75rem; text-align:center;">
+                            <select onchange="updateStatus(${r.id}, this.value)" style="background:#FFFFFF; border:1px solid #E3DED7; border-radius:6px; font-size:0.78rem; font-weight:600; color:#22252B; padding:0.25rem 0.5rem; cursor:pointer;">
+                                <option value="shortlisted" ${r.status === 'shortlisted' ? 'selected' : ''}>⭐ Shortlisted</option>
+                                <option value="pending" ${r.status === 'pending' ? 'selected' : ''}>⏳ Pending</option>
+                                <option value="rejected" ${r.status === 'rejected' ? 'selected' : ''}>✕ Rejected</option>
+                            </select>
+                        </td>
+                        <td class="col-actions" style="padding:0.85rem 0.75rem; text-align:center; white-space:nowrap;">
+                            <button class="btn btn-sm" style="background:#FFFFFF; border:1px solid #E3DED7; color:#22252B; font-weight:600; padding:0.35rem 0.75rem; border-radius:6px; font-size:0.78rem; cursor:pointer;" onclick="showResumeModal(${r.id})">
+                                View Analysis
+                            </button>
                         </td>
                     </tr>
                 `;

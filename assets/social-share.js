@@ -90,7 +90,7 @@
                 <div class="aura-share-card">
                     <div class="aura-share-header">
                         <div>
-                            <span class="aura-share-badge">❤️ 100% Free &amp; Private</span>
+                            <span class="aura-share-badge"><span style="color:#ef4444; margin-right:4px;">❤️</span> 100% FREE &amp; PRIVATE</span>
                             <div class="aura-share-title">${shareTitle}</div>
                             <p class="aura-share-subtitle">${shareSubtitle}</p>
                         </div>

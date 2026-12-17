@@ -239,7 +239,7 @@
         const path = window.location.pathname;
         const normalized = path.replace(/\/$/, '') || '/';
 
-        document.querySelectorAll('.navbar .nav-link, .mobile-nav-item').forEach(link => {
+        document.querySelectorAll('.navbar .nav-link, .mobile-nav-item, .mobile-nav-sub-item').forEach(link => {
             const href = link.getAttribute('href');
             if (!href) return;
             const linkNorm = href.replace(/\/$/, '') || '/';
@@ -251,13 +251,157 @@
                 link.classList.remove('active');
             }
         });
+
+        // Also highlight parent dropdown triggers
+        document.querySelectorAll('.nav-item-dropdown').forEach(dropdown => {
+            const childLinks = dropdown.querySelectorAll('.nav-dropdown-content a');
+            let isChildActive = false;
+            childLinks.forEach(cl => {
+                const href = cl.getAttribute('href');
+                if (!href) return;
+                const linkNorm = href.replace(/\/$/, '') || '/';
+                if (linkNorm !== '/' && (normalized === linkNorm || normalized.startsWith(linkNorm + '/'))) {
+                    isChildActive = true;
+                }
+            });
+            const trigger = dropdown.querySelector(':scope > .nav-link');
+            if (trigger && isChildActive) {
+                trigger.classList.add('active');
+            }
+        });
     }
 
+    /**
+     * Universal FAQ Accordion Handler (Graphite & Copper Design System)
+     * Rules: 1st open by default, all others closed, one open at a time (accordion loop),
+     * smooth arrow rotation.
+     */
+    function initAuraFAQs() {
+        const containers = document.querySelectorAll('.faq-accordion, .faq-list, .faq-container');
+        const groups = [];
+
+        if (containers.length > 0) {
+            containers.forEach(c => groups.push(c));
+        } else {
+            const allItems = Array.from(document.querySelectorAll('.faq-item'));
+            const parentSet = new Set(allItems.map(it => it.parentElement).filter(Boolean));
+            parentSet.forEach(p => groups.push(p));
+        }
+
+        groups.forEach(group => {
+            const items = Array.from(group.querySelectorAll(':scope > .faq-item, .faq-item'));
+            if (items.length === 0) return;
+
+            items.forEach((item, idx) => {
+                const q = item.querySelector('.faq-question, .faq-q');
+                if (!q) return;
+
+                // Remove any question mark icons or emojis
+                const oldIcons = q.querySelectorAll('.faq-q-icon, .q-mark, .faq-mark');
+                oldIcons.forEach(el => el.remove());
+                for (let node of Array.from(q.childNodes)) {
+                    if (node.nodeType === 3) { // TEXT_NODE
+                        node.textContent = node.textContent.replace(/^[❓\?]\s*/, '');
+                    }
+                }
+
+                // Ensure arrow down icon is present on the right
+                let arrow = q.querySelector('.faq-icon-arrow');
+                if (!arrow) {
+                    arrow = document.createElement('span');
+                    arrow.className = 'faq-icon-arrow';
+                    arrow.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>';
+                    q.appendChild(arrow);
+                }
+
+                // 1st open by default, others closed
+                if (idx === 0) {
+                    item.classList.add('active');
+                } else {
+                    item.classList.remove('active', 'open');
+                }
+
+                // Accordion click handler: one open at a time (loop)
+                if (!q._auraFaqBound) {
+                    q._auraFaqBound = true;
+                    q.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        const wasActive = item.classList.contains('active');
+                        // Close all other items in this group
+                        items.forEach(it => it.classList.remove('active', 'open'));
+                        // Toggle this item
+                        if (!wasActive) {
+                            item.classList.add('active');
+                        }
+                    });
+                }
+            });
+        });
+    }
+
+    // Universal AuraShare helper for footer buttons across all pages
+    if (!window.AuraShare) {
+        window.AuraShare = {
+            getDefaultUrl: function() {
+                var canonical = document.querySelector('link[rel="canonical"]');
+                return canonical ? canonical.href : window.location.href.split('#')[0];
+            },
+            getDefaultText: function() {
+                var title = document.title.split('|')[0].trim();
+                return "Check out " + title + " on AuraToolkit360 — 100% Free, Private In-Browser Tools:";
+            },
+            whatsapp: function() {
+                var text = this.getDefaultText() + " " + this.getDefaultUrl();
+                window.open("https://api.whatsapp.com/send?text=" + encodeURIComponent(text), '_blank', 'noopener,noreferrer');
+            },
+            linkedin: function() {
+                window.open("https://www.linkedin.com/sharing/share-offsite/?url=" + encodeURIComponent(this.getDefaultUrl()), '_blank', 'noopener,noreferrer,width=600,height=600');
+            },
+            twitter: function() {
+                window.open("https://twitter.com/intent/tweet?text=" + encodeURIComponent(this.getDefaultText()) + "&url=" + encodeURIComponent(this.getDefaultUrl()), '_blank', 'noopener,noreferrer,width=600,height=500');
+            },
+            copyLink: function(btn) {
+                var url = this.getDefaultUrl();
+                var originalHtml = btn ? btn.innerHTML : '';
+                var showCopied = function() {
+                    if (btn) {
+                        btn.classList.add('copied');
+                        btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Copied!</span>';
+                        setTimeout(function() {
+                            btn.classList.remove('copied');
+                            btn.innerHTML = originalHtml;
+                        }, 2500);
+                    }
+                };
+                if (navigator.clipboard && window.isSecureContext) {
+                    navigator.clipboard.writeText(url).then(showCopied).catch(function() {
+                        fallbackCopy(url, showCopied);
+                    });
+                } else {
+                    fallbackCopy(url, showCopied);
+                }
+                function fallbackCopy(text, cb) {
+                    var ta = document.createElement('textarea');
+                    ta.value = text;
+                    ta.style.position = 'fixed';
+                    ta.style.left = '-9999px';
+                    document.body.appendChild(ta);
+                    ta.focus();
+                    ta.select();
+                    try { document.execCommand('copy'); cb(); } catch (e) { prompt("Copy link:", text); }
+                    document.body.removeChild(ta);
+                }
+            }
+        };
+    }
+
+    window.initAuraFAQs = initAuraFAQs;
     window.AuraFX = AuraFX;
 
     document.addEventListener('DOMContentLoaded', () => {
         AuraFX.initCardGlow();
         highlightActiveNav();
+        initAuraFAQs();
     });
 })(window);
 

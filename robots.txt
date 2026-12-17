@@ -2,10 +2,14 @@ User-agent: *
 Allow: /
 Disallow: /templates/
 Disallow: /scratch/
+Disallow: /widget.html
+Disallow: /resume-score-checker/widget/
+Disallow: /resume-ats/
 
 # Google AdSense Crawler
 User-agent: Mediapartners-Google
 Allow: /
+Disallow: /resume-ats/
 
 Sitemap: https://auratoolkit360.com/sitemap.xml
 # LLM Context: https://auratoolkit360.com/llms.txt

@@ -40,7 +40,10 @@
     <meta name="twitter:image" content="https://auratoolkit360.com/assets/og-image.png">
     <meta name="twitter:image:alt" content="AuraToolkit360 | ATS Resume CV Maker — 12 Modern Templates & Styling Customizer">
     
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
@@ -49,19 +52,23 @@
     
     <style>
         :root {
-            --bg-base: #f1f5f9;
-            --bg-card: rgba(18, 24, 38, 0.7);
-            --bg-card-hover: rgba(28, 36, 56, 0.85);
-            --border-card: rgba(255, 255, 255, 0.08);
-            --border-highlight: rgba(99, 102, 241, 0.35);
-            --accent-cyan: #38bdf8;
-            --accent-purple: #8b5cf6;
-            --accent-green: #10b981;
-            --accent-blue: #3b82f6;
-            --accent-orange: #f59e0b;
-            --text-primary: #f8fafc;
-            --text-secondary: #94a3b8;
-            --text-muted: #64748b;
+            --bg-base: #F7F5F2;
+            --bg-card: #FFFFFF;
+            --bg-card-hover: #F0EDE8;
+            --border-card: #E3DED7;
+            --border-highlight: #C47D52;
+            --accent-cyan: #C47D52;
+            --accent-purple: #22252B;
+            --accent-green: #267653;
+            --accent-blue: #C47D52;
+            --accent-orange: #C47D52;
+            --text-primary: #202127;
+            --text-secondary: #68666A;
+            --text-muted: #8A8785;
+            --brand-graphite: #22252B;
+            --brand-copper: #C47D52;
+            --brand-copper-hover: #A9653F;
+            --brand-soft-copper: #E9D7C8;
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -346,80 +353,94 @@
 
 /* MAIN CONTAINER */
         .container {
-            max-width: 1360px;
+            max-width: 1600px;
+            width: 96%;
             margin: 0 auto;
-            padding: 1.8rem 1.2rem 4rem;
+            padding: 2rem 1.5rem 5rem;
+            box-sizing: border-box;
         }
 
         /* PAGE HERO HEADER */
         .page-header {
             text-align: center;
-            margin-bottom: 2rem;
+            margin-bottom: 2.2rem;
             padding: 0 1rem;
         }
         .pill-badge {
             display: inline-flex;
             align-items: center;
-            gap: 0.4rem;
-            background: rgba(16, 185, 129, 0.12);
-            color: #34d399;
-            padding: 0.35rem 1.1rem;
+            gap: 0.45rem;
+            background: #ecfdf5;
+            color: #047857;
+            padding: 0.4rem 1.15rem;
             border-radius: 999px;
-            font-size: 0.8rem;
+            font-size: 0.82rem;
             font-weight: 700;
-            border: 1px solid rgba(16, 185, 129, 0.25);
+            border: 1px solid #a7f3d0;
             margin-bottom: 0.85rem;
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
         }
         .page-header h1 {
-            font-size: 2.5rem;
+            font-size: 2.6rem;
             font-weight: 800;
-            background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 60%, #94a3b8 100%);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
+            color: #0f172a;
             letter-spacing: -0.8px;
             line-height: 1.2;
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.6rem;
         }
         @media (max-width: 768px) {
-            .page-header h1 { font-size: 1.9rem; }
+            .page-header h1 { font-size: 1.95rem; }
         }
         .page-header p {
-            color: var(--text-secondary);
-            font-size: 0.98rem;
-            max-width: 680px;
+            color: #475569;
+            font-size: 1.05rem;
+            max-width: 740px;
             margin: 0 auto;
-            line-height: 1.55;
+            line-height: 1.6;
         }
 
         /* Feature Pills Row */
         .resume-feature-pills {
             display: flex;
             justify-content: center;
-            gap: 0.6rem;
+            gap: 0.65rem;
             flex-wrap: wrap;
-            margin-top: 1rem;
+            margin-top: 1.2rem;
         }
         .res-pill {
-            background: rgba(18, 24, 38, 0.6);
-            border: 1px solid var(--border-card);
-            color: var(--text-secondary);
-            font-size: 0.78rem;
-            font-weight: 600;
-            padding: 0.3rem 0.85rem;
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            color: #334155;
+            font-size: 0.82rem;
+            font-weight: 700;
+            padding: 0.35rem 0.95rem;
             border-radius: 999px;
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
         }
 
         /* RESUME BUILDER 2-COLUMN LAYOUT */
         .layout {
             display: grid;
-            grid-template-columns: 1.05fr 0.95fr;
-            gap: 1.5rem;
+            grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+            gap: 1.8rem;
             align-items: start;
             position: relative;
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+            box-sizing: border-box;
         }
-        @media (max-width: 960px) {
-            .layout { grid-template-columns: 1fr; }
+        @media (min-width: 1440px) {
+            .layout {
+                grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+                gap: 2rem;
+            }
+        }
+        @media (max-width: 1100px) {
+            .layout {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 1.8rem;
+            }
             .sticky-preview {
                 position: static !important;
                 max-height: none !important;
@@ -428,141 +449,465 @@
         }
 
         .card {
-            background: var(--bg-card);
-            backdrop-filter: blur(14px);
-            border: 1px solid var(--border-card);
-            border-radius: 20px;
-            padding: 1.6rem;
-            color: var(--text-primary);
-            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 18px;
+            padding: 1.5rem 1.6rem;
+            color: #0f172a;
+            box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.08), 0 2px 8px -1px rgba(15, 23, 42, 0.04);
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+            min-width: 0;
+            max-width: 100%;
+            box-sizing: border-box;
+        }
+        @media (max-width: 768px) {
+            .card {
+                padding: 1.2rem 1rem;
+                border-radius: 14px;
+            }
         }
 
-        .section { margin-top: 1.4rem; }
+        .section { margin-top: 1.2rem; }
         .section-head {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            gap: 0.8rem;
+            gap: 0.6rem;
             flex-wrap: wrap;
-            margin-bottom: 0.6rem;
-            padding-bottom: 0.4rem;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            margin-bottom: 0.85rem;
+            padding-bottom: 0.45rem;
+            border-bottom: 1.5px solid #e2e8f0;
         }
-        .section-head h3 {
-            font-size: 1.02rem;
-            color: #ffffff;
-            font-weight: 700;
+        .section-head h3, .section h3 {
+            font-size: 0.98rem;
+            color: #0f172a;
+            font-weight: 800;
             margin-bottom: 0;
             display: flex;
             align-items: center;
             gap: 0.45rem;
-        }
-        .section h3 {
-            font-size: 1.02rem;
-            color: #ffffff;
-            font-weight: 700;
-            margin-bottom: 0.6rem;
+            letter-spacing: -0.2px;
         }
 
-        .field { margin-bottom: 0.8rem; }
+        .field { margin-bottom: 0.65rem; width: 100%; min-width: 0; }
         .field label {
-            display: block;
-            font-size: 0.8rem;
-            font-weight: 600;
-            color: var(--text-secondary);
-            margin-bottom: 0.35rem;
+            display: flex;
+            align-items: center;
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: #334155;
+            margin-bottom: 0.28rem;
+            letter-spacing: 0.1px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            min-height: 18px;
+            line-height: 18px;
         }
-        .field input, .field textarea, .field select {
+        .field input, .field select {
             width: 100%;
-            background: rgba(11, 15, 25, 0.8);
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            border-radius: 10px;
-            padding: 0.6rem 0.8rem;
-            font-size: 0.86rem;
-            color: #ffffff;
+            height: 36px;
+            line-height: 36px;
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 0 0.65rem;
+            font-size: 0.80rem;
+            color: #0f172a;
             font-family: inherit;
             outline: none;
+            box-sizing: border-box;
             transition: border-color 0.2s, box-shadow 0.2s;
         }
-        .field input:focus, .field textarea:focus, .field select:focus {
-            border-color: var(--accent-cyan);
-            box-shadow: 0 0 16px rgba(56, 189, 248, 0.25);
+        .field textarea {
+            width: 100%;
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 0.5rem 0.65rem;
+            font-size: 0.80rem;
+            color: #0f172a;
+            font-family: inherit;
+            outline: none;
+            box-sizing: border-box;
+            transition: border-color 0.2s, box-shadow 0.2s;
+            min-height: 72px;
+            resize: vertical;
+            line-height: 1.5;
         }
-        .field textarea { min-height: 85px; resize: vertical; }
+        .field input:focus, .field textarea:focus, .field select:focus {
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+        }
+
+        /* Responsive Grid Rows for Wide Form Editing */
+        .form-row-grid {
+            display: grid;
+            gap: 0.75rem;
+            margin-bottom: 0.65rem;
+            width: 100%;
+            align-items: end;
+        }
+        .form-row-grid.grid-2 {
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        }
+        .form-row-grid.grid-3 {
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.3fr) minmax(0, 110px);
+        }
+        .form-row-grid.grid-item-cert,
+        .form-row-grid.grid-item-award {
+            grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.3fr) minmax(0, 85px);
+        }
+        .form-row-grid.grid-item-edu {
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.3fr) minmax(0, 110px);
+        }
+        .form-row-grid.grid-item-exp {
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.3fr) minmax(0, 120px);
+        }
+        @media (max-width: 768px) {
+            .form-row-grid.grid-2,
+            .form-row-grid.grid-3,
+            .form-row-grid.grid-item-cert,
+            .form-row-grid.grid-item-award,
+            .form-row-grid.grid-item-edu,
+            .form-row-grid.grid-item-exp {
+                grid-template-columns: 1fr;
+                gap: 0.55rem;
+            }
+        }
 
         .btn-row {
             display: flex;
-            gap: 0.6rem;
+            gap: 0.55rem;
             flex-wrap: wrap;
-            margin-top: 1rem;
+            margin-top: 0.9rem;
         }
         button, .btn-link {
             border: none;
-            border-radius: 10px;
-            padding: 0.6rem 1rem;
+            border-radius: 8px;
+            padding: 0.45rem 0.85rem;
             cursor: pointer;
-            font-size: 0.84rem;
+            font-size: 0.78rem;
             font-weight: 700;
             text-decoration: none;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 0.4rem;
-            transition: all 0.25s;
+            gap: 0.35rem;
+            transition: all 0.2s;
             font-family: inherit;
+            line-height: 1;
+            box-sizing: border-box;
         }
         .btn-primary {
-            background: linear-gradient(135deg, #0284c7, #6366f1);
+            background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 100%);
             color: #ffffff;
-            box-shadow: 0 4px 15px rgba(2, 132, 199, 0.35);
+            border: 1px solid #1d4ed8;
+            box-shadow: 0 2px 6px rgba(37, 99, 235, 0.24);
         }
         .btn-primary:hover {
+            background: linear-gradient(135deg, #1e40af 0%, #1d4ed8 100%);
             transform: translateY(-1px);
-            box-shadow: 0 6px 20px rgba(2, 132, 199, 0.55);
-        }
-        .btn-outline {
-            background: rgba(56, 189, 248, 0.1);
-            color: var(--accent-cyan);
-            border: 1px solid rgba(56, 189, 248, 0.3);
-        }
-        .btn-outline:hover {
-            background: rgba(56, 189, 248, 0.2);
-            border-color: var(--accent-cyan);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
             color: #ffffff;
         }
+        .btn-outline {
+            background: #ffffff;
+            color: #1d4ed8;
+            border: 1.5px solid #bfdbfe;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+        }
+        .btn-outline:hover {
+            background: #eff6ff;
+            border-color: #2563eb;
+            color: #1e40af;
+            transform: translateY(-1px);
+        }
         .btn-danger {
-            background: rgba(239, 68, 68, 0.15);
-            color: #fca5a5;
-            border: 1px solid rgba(239, 68, 68, 0.3);
+            background: #fef2f2;
+            color: #b91c1c;
+            border: 1.5px solid #fecaca;
         }
         .btn-danger:hover {
-            background: rgba(239, 68, 68, 0.3);
+            background: #fee2e2;
+            border-color: #ef4444;
+            color: #991b1b;
+        }
+        .section-head button {
+            height: 30px;
+            padding: 0 0.7rem;
+            font-size: 0.74rem;
+            border-radius: 7px;
+        }
+
+        /* Workspace Multi-Profile Bar Clean Layout */
+        .resume-workspace-bar {
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 0.75rem 0.9rem;
+            margin-bottom: 1.15rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+        .profile-bar-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+            box-sizing: border-box;
+        }
+        @media (max-width: 680px) {
+            .profile-bar-row {
+                display: flex !important;
+                align-items: center !important;
+                justify-content: flex-start !important;
+                gap: 0.5rem !important;
+                flex-wrap: nowrap !important;
+                overflow-x: auto !important;
+                -webkit-overflow-scrolling: touch !important;
+                touch-action: pan-x !important;
+                padding-bottom: 6px !important;
+                scrollbar-width: thin !important;
+                scrollbar-color: #38bdf8 #e2e8f0 !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                min-width: 0 !important;
+                box-sizing: border-box !important;
+            }
+            .profile-bar-row::-webkit-scrollbar {
+                height: 5px !important;
+            }
+            .profile-bar-row::-webkit-scrollbar-track {
+                background: #f1f5f9 !important;
+                border-radius: 9999px !important;
+            }
+            .profile-bar-row::-webkit-scrollbar-thumb {
+                background: linear-gradient(90deg, #38bdf8 0%, #2563eb 100%) !important;
+                border-radius: 9999px !important;
+            }
+            .profile-select-group {
+                flex-shrink: 0 !important;
+                min-width: 220px !important;
+            }
+            .profile-btn-group {
+                flex-shrink: 0 !important;
+                display: inline-flex !important;
+                gap: 0.35rem !important;
+            }
+            .profile-btn-group button {
+                flex-shrink: 0 !important;
+            }
+        }
+        .profile-select-group {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            flex: 1;
+            min-width: 180px;
+        }
+        .profile-bar-label {
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: #0f172a;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            white-space: nowrap;
+        }
+        #resumeProfileSelect {
+            flex: 1;
+            min-width: 120px;
+            height: 34px !important;
+            line-height: normal !important;
+            padding: 2px 8px !important;
+            font-size: 0.76rem !important;
+            border-radius: 8px;
+            border: 1.5px solid #cbd5e1;
+            font-weight: 700;
+            background: #ffffff;
+            color: #0f172a;
+            outline: none;
+            box-sizing: border-box;
+            cursor: pointer;
+        }
+        .profile-btn-group {
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+            flex-shrink: 0;
+        }
+        .profile-btn-group button {
+            height: 34px;
+            padding: 0 0.65rem;
+            font-size: 0.76rem;
+            line-height: 1;
+            border-radius: 8px;
+            box-sizing: border-box;
+            white-space: nowrap;
+        }
+        .profile-tools-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem;
+            padding-top: 0.55rem;
+            border-top: 1px dashed #cbd5e1;
+        }
+        @media (max-width: 580px) {
+            .profile-tools-row { grid-template-columns: 1fr; }
+        }
+        .btn-compact-tool {
+            height: 34px;
+            padding: 0 0.75rem;
+            font-size: 0.76rem;
+            font-weight: 700;
+            line-height: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.35rem;
+            box-sizing: border-box;
+            border-radius: 8px;
+            width: 100%;
+            white-space: nowrap !important;
+        }
+
+        /* Preview Action Toolbar Buttons Sizing */
+        .preview-action-btn {
+            height: 32px !important;
+            padding: 0 0.75rem !important;
+            font-size: 0.76rem !important;
+            font-weight: 700 !important;
+            border-radius: 8px !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            line-height: 1 !important;
+            box-sizing: border-box !important;
+            margin: 0 !important;
+        }
+        .btn-autofit.preview-action-btn {
+            background: linear-gradient(135deg, #10b981, #059669) !important;
+            color: #ffffff !important;
+            border: 1px solid #059669 !important;
+            box-shadow: 0 1px 3px rgba(16, 185, 129, 0.25) !important;
+        }
+        .btn-primary.preview-action-btn {
+            background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 100%) !important;
+            color: #ffffff !important;
+            border: 1px solid #1d4ed8 !important;
+            box-shadow: 0 1px 3px rgba(37, 99, 235, 0.25) !important;
+        }
+        .btn-outline.preview-action-btn {
+            background: #ffffff !important;
+            color: #1d4ed8 !important;
+            border: 1.5px solid #bfdbfe !important;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04) !important;
+        }
+
+        /* Step 3 Export Grid Layout */
+        .export-grid-primary {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.55rem;
+            margin-bottom: 0.55rem;
+        }
+        .export-grid-secondary {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.5rem;
+            margin-bottom: 0.55rem;
+        }
+        .export-grid-tools {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.55rem;
+        }
+        @media (max-width: 700px) {
+            .export-grid-primary { grid-template-columns: 1fr; }
+            .export-grid-secondary { grid-template-columns: 1fr 1fr; }
+            .export-grid-tools { grid-template-columns: 1fr; }
+        }
+        .export-btn-main {
+            height: 38px !important;
+            padding: 0 0.85rem !important;
+            font-size: 0.80rem !important;
+            font-weight: 700 !important;
+            border-radius: 8px !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 100% !important;
+            box-sizing: border-box !important;
+        }
+        .export-btn-sub {
+            height: 35px !important;
+            padding: 0 0.45rem !important;
+            font-size: 0.76rem !important;
+            font-weight: 700 !important;
+            border-radius: 8px !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 100% !important;
+            box-sizing: border-box !important;
+            white-space: nowrap !important;
+        }
+        .export-btn-companion {
+            height: 38px !important;
+            padding: 0 0.75rem !important;
+            font-size: 0.78rem !important;
+            font-weight: 700 !important;
+            border-radius: 8px !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 100% !important;
+            box-sizing: border-box !important;
+            white-space: nowrap !important;
+            text-align: center !important;
         }
 
         .entry {
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1.5px solid #cbd5e1;
             border-radius: 12px;
-            padding: 0.85rem;
-            margin-bottom: 0.75rem;
-            background: rgba(11, 15, 25, 0.5);
-            transition: border-color 0.2s;
+            padding: 0.95rem 1.05rem;
+            margin-bottom: 0.85rem;
+            background: #f8fafc;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
         }
         .entry:hover {
-            border-color: rgba(255, 255, 255, 0.16);
+            border-color: #94a3b8;
+            box-shadow: 0 3px 10px rgba(15, 23, 42, 0.06);
         }
         .entry-head {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.65rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid #e2e8f0;
         }
         .entry-head strong {
-            font-size: 0.84rem;
-            color: var(--accent-cyan);
+            font-size: 0.86rem;
+            color: #1d4ed8;
+            font-weight: 800;
         }
         .small {
-            font-size: 0.75rem;
-            color: var(--text-muted);
+            font-size: 0.76rem;
+            color: #64748b;
+            font-weight: 600;
         }
 
         /* Photo Picker */
@@ -570,24 +915,24 @@
             display: flex;
             align-items: center;
             gap: 1rem;
-            background: rgba(11, 15, 25, 0.5);
-            border: 1px dashed rgba(255, 255, 255, 0.15);
-            border-radius: 14px;
-            padding: 0.85rem;
+            background: #f8fafc;
+            border: 1.5px dashed #94a3b8;
+            border-radius: 12px;
+            padding: 0.85rem 1.1rem;
             margin-bottom: 1rem;
         }
         .photo-preview-box {
-            width: 68px;
-            height: 68px;
+            width: 58px;
+            height: 58px;
             border-radius: 50%;
-            border: 2px solid var(--accent-cyan);
+            border: 2px solid #2563eb;
             overflow: hidden;
-            background: rgba(30, 41, 59, 0.8);
+            background: #ffffff;
             display: flex;
             align-items: center;
             justify-content: center;
             flex-shrink: 0;
-            box-shadow: 0 0 15px rgba(56, 189, 248, 0.2);
+            box-shadow: 0 2px 8px rgba(37, 99, 235, 0.2);
         }
         .photo-preview-box img {
             width: 100%;
@@ -595,25 +940,25 @@
             object-fit: cover;
         }
         .photo-placeholder {
-            font-size: 1.6rem;
-            color: var(--text-muted);
+            font-size: 1.4rem;
+            color: #94a3b8;
         }
 
         /* Template Selector & Customizer Bar */
         .template-top-card {
-            background: var(--bg-card);
-            backdrop-filter: blur(14px);
-            border: 1px solid var(--border-card);
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
             border-radius: 20px;
-            padding: 1.35rem 1.6rem;
-            margin-bottom: 1.5rem;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            padding: 1.8rem 2.2rem;
+            margin-bottom: 2rem;
+            color: #0f172a;
+            box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.08), 0 2px 8px -1px rgba(15, 23, 42, 0.04);
         }
         .template-grid {
             display: grid;
             grid-template-columns: repeat(6, minmax(0, 1fr));
-            gap: 0.65rem;
-            margin-top: 0.6rem;
+            gap: 0.8rem;
+            margin-top: 0.8rem;
         }
         @media (max-width: 1200px) {
             .template-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -621,37 +966,64 @@
         @media (max-width: 768px) {
             .template-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
         }
-        @media (max-width: 520px) {
-            .template-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        @media (max-width: 640px) {
+            .template-grid {
+                display: flex !important;
+                overflow-x: auto !important;
+                -webkit-overflow-scrolling: touch !important;
+                touch-action: pan-x !important;
+                gap: 0.65rem !important;
+                padding-bottom: 8px !important;
+                scrollbar-width: thin !important;
+                scrollbar-color: #38bdf8 #e2e8f0 !important;
+                width: 100% !important;
+            }
+            .template-grid::-webkit-scrollbar {
+                height: 5px !important;
+            }
+            .template-grid::-webkit-scrollbar-track {
+                background: #f1f5f9 !important;
+                border-radius: 9999px !important;
+            }
+            .template-grid::-webkit-scrollbar-thumb {
+                background: linear-gradient(90deg, #38bdf8 0%, #2563eb 100%) !important;
+                border-radius: 9999px !important;
+            }
+            .template-chip {
+                flex: 0 0 135px !important;
+                min-width: 135px !important;
+            }
         }
         .template-chip {
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            background: rgba(11, 15, 25, 0.6);
+            border: 1.5px solid #cbd5e1;
+            background: #ffffff;
             border-radius: 12px;
-            padding: 0.6rem;
+            padding: 0.65rem;
             text-align: left;
-            color: #cbd5e1;
+            color: #1e293b;
             min-height: 88px;
             cursor: pointer;
             transition: all 0.22s;
             position: relative;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
         }
         .template-chip:hover {
-            border-color: rgba(56, 189, 248, 0.4);
+            border-color: #2563eb;
             transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(37, 99, 235, 0.12);
         }
         .template-chip.active {
-            border-color: var(--accent-cyan);
-            background: rgba(56, 189, 248, 0.12);
-            color: #ffffff;
-            box-shadow: 0 0 16px rgba(56, 189, 248, 0.25);
+            border-color: #2563eb;
+            background: #eff6ff;
+            color: #1d4ed8;
+            box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
         }
         .template-thumb {
             display: block;
             height: 38px;
             border-radius: 6px;
             margin-bottom: 0.4rem;
-            border: 1px solid rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(0, 0, 0, 0.12);
             background: #ffffff;
             overflow: hidden;
             position: relative;
@@ -685,12 +1057,12 @@
 
         /* Customizer Controls Bar */
         .customizer-toolbar {
-            margin-top: 1.2rem;
-            padding-top: 1rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            margin-top: 1.4rem;
+            padding-top: 1.2rem;
+            border-top: 1.5px solid #e2e8f0;
             display: grid;
             grid-template-columns: 1.3fr 1.1fr 1fr 1.2fr;
-            gap: 1.2rem;
+            gap: 1.3rem;
             align-items: start;
         }
         @media (max-width: 1100px) {
@@ -702,23 +1074,50 @@
         .customizer-group {
             display: flex;
             flex-direction: column;
-            gap: 0.4rem;
+            gap: 0.45rem;
         }
         .customizer-label {
-            font-size: 0.76rem;
-            font-weight: 700;
-            color: #94a3b8;
+            font-size: 0.78rem;
+            font-weight: 800;
+            color: #475569;
             text-transform: uppercase;
             letter-spacing: 0.04em;
             display: flex;
             align-items: center;
             gap: 0.35rem;
         }
-        .color-palette {
+        .color-palette,
+        .paper-palette {
             display: flex;
             align-items: center;
             gap: 0.45rem;
             flex-wrap: wrap;
+        }
+        @media (max-width: 640px) {
+            .color-palette,
+            .paper-palette {
+                display: flex !important;
+                overflow-x: auto !important;
+                -webkit-overflow-scrolling: touch !important;
+                touch-action: pan-x !important;
+                flex-wrap: nowrap !important;
+                padding-bottom: 6px !important;
+                scrollbar-width: thin !important;
+                scrollbar-color: #38bdf8 #e2e8f0 !important;
+                width: 100% !important;
+            }
+            .color-palette::-webkit-scrollbar,
+            .paper-palette::-webkit-scrollbar {
+                height: 4px !important;
+            }
+            .color-palette::-webkit-scrollbar-thumb,
+            .paper-palette::-webkit-scrollbar-thumb {
+                background: linear-gradient(90deg, #38bdf8 0%, #2563eb 100%) !important;
+                border-radius: 9999px !important;
+            }
+            .color-dot, .custom-color-btn, .paper-dot {
+                flex-shrink: 0 !important;
+            }
         }
         .color-dot {
             width: 24px;
@@ -733,16 +1132,16 @@
             transform: scale(1.18);
         }
         .color-dot.active {
-            border-color: #ffffff;
-            box-shadow: 0 0 10px rgba(255,255,255,0.7);
+            border-color: #0f172a;
+            box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #2563eb;
             transform: scale(1.18);
         }
         .custom-color-btn {
             width: 26px;
             height: 26px;
             border-radius: 50%;
-            border: 1px dashed rgba(255,255,255,0.4);
-            background: rgba(255,255,255,0.06);
+            border: 1.5px dashed #94a3b8;
+            background: #f1f5f9;
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -759,12 +1158,13 @@
             cursor: pointer;
         }
         .customizer-select {
-            background: rgba(11, 15, 25, 0.8);
-            border: 1px solid rgba(255, 255, 255, 0.14);
-            color: #f8fafc;
-            padding: 0.45rem 0.75rem;
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            color: #0f172a;
+            padding: 0.55rem 0.85rem;
             border-radius: 10px;
-            font-size: 0.82rem;
+            font-size: 0.88rem;
+            font-weight: 600;
             font-family: inherit;
             outline: none;
             cursor: pointer;
@@ -772,96 +1172,263 @@
             width: 100%;
         }
         .customizer-select:focus {
-            border-color: var(--accent-cyan);
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
         }
         .segmented-control {
             display: inline-flex;
-            background: rgba(11, 15, 25, 0.8);
-            border: 1px solid rgba(255, 255, 255, 0.12);
+            background: #f1f5f9;
+            border: 1.5px solid #cbd5e1;
             border-radius: 10px;
-            padding: 2px;
-            gap: 2px;
+            padding: 3px;
+            gap: 3px;
             width: fit-content;
+        }
+        @media (max-width: 640px) {
+            .segmented-control {
+                max-width: 100% !important;
+                overflow-x: auto !important;
+                -webkit-overflow-scrolling: touch !important;
+                touch-action: pan-x !important;
+                flex-wrap: nowrap !important;
+                scrollbar-width: none !important;
+            }
+            .segmented-control::-webkit-scrollbar {
+                display: none !important;
+            }
+            .seg-btn {
+                flex-shrink: 0 !important;
+                white-space: nowrap !important;
+            }
         }
         .seg-btn {
             background: transparent;
             border: none;
-            color: #94a3b8;
-            padding: 0.35rem 0.65rem;
+            color: #475569;
+            padding: 0.4rem 0.75rem;
             border-radius: 8px;
-            font-size: 0.76rem;
-            font-weight: 600;
+            font-size: 0.8rem;
+            font-weight: 700;
             cursor: pointer;
             transition: all 0.2s;
             font-family: inherit;
         }
         .seg-btn:hover {
-            color: #f8fafc;
+            color: #0f172a;
+            background: rgba(255, 255, 255, 0.6);
         }
         .seg-btn.active {
-            background: linear-gradient(135deg, #0284c7, #6366f1);
-            color: #ffffff;
-            box-shadow: 0 2px 8px rgba(2, 132, 199, 0.4);
+            background: #ffffff;
+            color: #1d4ed8;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
         }
 
-        /* Sticky Preview Pane */
+        /* Mobile Swipe / Drag Hint Badge Matching SpeedTest 360 System */
+        .mobile-scroll-hint {
+            display: none;
+            align-items: center;
+            justify-content: center;
+            gap: 0.45rem;
+            padding: 0.45rem 0.85rem;
+            margin-bottom: 0.75rem;
+            background: rgba(37, 99, 235, 0.08);
+            border: 1px dashed rgba(37, 99, 235, 0.35);
+            border-radius: 9999px;
+            color: #1d4ed8;
+            font-size: 0.76rem;
+            font-weight: 700;
+            text-align: center;
+            user-select: none;
+            box-sizing: border-box;
+            animation: hintPulse 2.5s infinite ease-in-out;
+        }
+        @keyframes hintPulse {
+            0%, 100% { opacity: 0.85; }
+            50% { opacity: 1; }
+        }
+        @media (max-width: 768px) {
+            .mobile-scroll-hint {
+                display: flex !important;
+            }
+        }
+
+        /* Sticky Preview Pane & Smooth Horizontal Slide Wrapper */
         .sticky-preview {
             position: -webkit-sticky;
             position: sticky;
-            top: 90px;
+            top: 86px;
             z-index: 40;
-            max-height: calc(100vh - 110px);
+            max-height: calc(100vh - 105px);
             overflow-y: auto;
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            box-shadow: 0 20px 45px rgba(0,0,0,0.5);
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+            padding: 1.2rem 1.4rem;
+            min-width: 0;
+            max-width: 100%;
+            box-sizing: border-box;
+        }
+        .preview-scroll-wrapper {
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+            box-sizing: border-box;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            touch-action: pan-x;
+            padding-bottom: 0.85rem;
+            scrollbar-width: thin;
+            scrollbar-color: #38bdf8 #e2e8f0;
+        }
+        .preview-scroll-wrapper::-webkit-scrollbar {
+            height: 7px;
+        }
+        .preview-scroll-wrapper::-webkit-scrollbar-track {
+            background: #f1f5f9;
+            border-radius: 9999px;
+            border: 1px solid #cbd5e1;
+        }
+        .preview-scroll-wrapper::-webkit-scrollbar-thumb {
+            background: linear-gradient(90deg, #38bdf8 0%, #2563eb 100%);
+            border-radius: 9999px;
+            box-shadow: 0 0 8px rgba(37, 99, 235, 0.4);
+        }
+        @media (max-width: 680px) {
+            .preview-action-row {
+                display: flex !important;
+                overflow-x: auto !important;
+                -webkit-overflow-scrolling: touch !important;
+                touch-action: pan-x !important;
+                flex-wrap: nowrap !important;
+                gap: 0.45rem !important;
+                padding-bottom: 4px !important;
+                width: 100% !important;
+                scrollbar-width: thin !important;
+                scrollbar-color: #38bdf8 #e2e8f0 !important;
+            }
+            .preview-action-row::-webkit-scrollbar {
+                height: 4px !important;
+            }
+            .preview-action-row::-webkit-scrollbar-thumb {
+                background: linear-gradient(90deg, #38bdf8 0%, #2563eb 100%) !important;
+                border-radius: 9999px !important;
+            }
+            .preview-action-btn {
+                flex-shrink: 0 !important;
+                white-space: nowrap !important;
+            }
         }
         .preview-paper {
             background: #ffffff;
-            border: 1px solid #cbd5e1;
+            border: 1.5px solid #cbd5e1;
             border-radius: 12px;
-            padding: 1.4rem;
-            min-height: 600px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            padding: 2.2rem 2.4rem;
+            min-height: 720px;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
             color: #1e293b;
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            box-sizing: border-box;
+            user-select: text !important;
+            -webkit-user-select: text !important;
+            -moz-user-select: text !important;
+            -ms-user-select: text !important;
         }
 
-        /* Print Media Styles */
+        /* Ensure Preview Text is 100% Selectable & Copyable, and Links Clickable */
+        .sticky-preview,
+        #preview,
+        #preview * {
+            user-select: text !important;
+            -webkit-user-select: text !important;
+            -moz-user-select: text !important;
+            -ms-user-select: text !important;
+        }
+        #preview a,
+        .preview-paper a {
+            cursor: pointer !important;
+            pointer-events: auto !important;
+            user-select: text !important;
+            -webkit-user-select: text !important;
+            transition: opacity 0.2s;
+        }
+        #preview a:hover,
+        .preview-paper a:hover {
+            opacity: 0.8;
+            text-decoration: underline;
+        }
+
+        /* Print Media Styles for 100% Vector, Selectable & Clickable PDF */
         @media print {
-            body * { visibility: hidden; }
-            #preview, #preview * { visibility: visible; }
-            #preview {
-                position: absolute;
-                left: 0;
-                top: 0;
+            @page {
+                size: A4;
+                margin: 1cm;
+            }
+            body {
+                background: #ffffff !important;
+                color: #000000 !important;
+            }
+            nav, footer, .page-header, .template-top-card, .layout > .card:first-child, .info-section, .btn-row, #linkedInModal, #aiAssistantModal, #smartImportModal, .action-toolbar, .sticky-preview > *:not(#preview) {
+                display: none !important;
+            }
+            .layout {
+                display: block !important;
                 width: 100% !important;
                 margin: 0 !important;
-                padding: 1.2cm !important;
+                padding: 0 !important;
+            }
+            .sticky-preview {
+                position: static !important;
+                max-height: none !important;
+                overflow: visible !important;
                 border: none !important;
                 box-shadow: none !important;
+                padding: 0 !important;
+                background: transparent !important;
+                width: 100% !important;
+            }
+            #preview {
+                position: static !important;
+                width: 100% !important;
+                max-width: 100% !important;
+                border: none !important;
+                box-shadow: none !important;
+                padding: 0 !important;
+                margin: 0 !important;
+                background: #ffffff !important;
+            }
+            #preview a {
+                color: inherit !important;
+                text-decoration: underline !important;
+            }
+            .page-break-line, .page-number-tag {
+                display: none !important;
             }
         }
 
         /* DETAILED GUIDELINES & FAQ SECTION */
-        .info-section { max-width: 1360px; margin: 3.5rem auto 1rem; padding: 0; }
+        .info-section { max-width: 1600px; width: 96%; margin: 3.5rem auto 1rem; padding: 0; }
         .info-card {
-            background: var(--bg-card);
-            backdrop-filter: blur(14px);
-            border: 1px solid var(--border-card);
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
             border-radius: 20px;
-            padding: 2.2rem;
-            color: var(--text-primary);
+            padding: 2.4rem;
+            color: #0f172a;
+            box-shadow: 0 4px 16px -2px rgba(15, 23, 42, 0.08);
             margin-bottom: 2rem;
         }
         .info-card h2 {
             font-size: 1.45rem;
-            color: #ffffff;
+            color: #0f172a;
             margin-bottom: 1rem;
-            border-left: 4px solid var(--accent-cyan);
+            border-left: 4px solid #2563eb;
             padding-left: 0.8rem;
             font-weight: 800;
         }
         .info-card p {
-            color: var(--text-secondary);
+            color: #334155;
             line-height: 1.7;
             font-size: 0.94rem;
             margin-bottom: 1.2rem;
@@ -1072,6 +1639,7 @@
             .navbar { padding: 0.65rem 1rem !important; }
             .btn-bookmark-nav { display: none !important; }
             .btn-try-hr { display: none !important; }
+            .btn-aurahr-pill { display: none !important; }
             .nav-search-trigger { padding: 0.45rem 0.75rem !important; font-size: 0.82rem !important; }
             .nav-search-trigger .search-text { display: none; }
         }
@@ -1116,90 +1684,105 @@
         .btn-autofit {
             background: linear-gradient(135deg, #10b981, #059669);
             color: #ffffff;
-            border: none;
-            border-radius: 7px;
-            padding: 0.35rem 0.75rem;
+            border: 1px solid #059669;
+            border-radius: 8px;
+            height: 32px;
+            padding: 0 0.75rem;
             font-size: 0.76rem;
             font-weight: 700;
             cursor: pointer;
             transition: transform 0.15s, box-shadow 0.15s;
             display: inline-flex;
             align-items: center;
+            justify-content: center;
             gap: 0.35rem;
+            box-sizing: border-box;
+            line-height: 1;
         }
         .btn-autofit:hover {
             transform: translateY(-1px);
             box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
         }
 
-        /* Visual Page Break Marker */
+        /* Clean A4 Page Break Guide & Corner Numbering */
         .preview-paper {
             position: relative !important;
             transition: background-color 0.25s ease, max-width 0.25s ease;
         }
-        .page-break-marker {
-            position: absolute;
-            left: -1px;
-            right: -1px;
-            border-top: 2px dashed #f59e0b;
-            z-index: 25;
-            pointer-events: none;
-            display: flex;
-            justify-content: center;
-            transform: translateY(-50%);
+        .preview-paper h1,
+        .preview-paper h2,
+        .preview-paper h3,
+        .preview-paper .section,
+        .preview-paper > div {
+            break-inside: avoid;
+            page-break-inside: avoid;
         }
-        .page-break-tag {
-            background: #78350f;
-            color: #fef3c7;
-            border: 1px solid #f59e0b;
-            font-size: 0.72rem;
-            font-weight: 700;
-            padding: 0.2rem 0.65rem;
-            border-radius: 999px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.35);
-            white-space: nowrap;
+        .page-break-line {
+            position: absolute;
+            left: 0;
+            right: 0;
+            border-top: 1px dashed #cbd5e1;
+            z-index: 15;
+            pointer-events: none;
+        }
+        .page-number-tag {
+            position: absolute;
+            font-size: 0.74rem;
+            font-weight: 600;
+            color: #94a3b8;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 0.18rem 0.55rem;
+            border-radius: 6px;
+            border: 1px solid #e2e8f0;
+            pointer-events: none;
+            z-index: 20;
+            letter-spacing: 0.3px;
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+            user-select: none;
         }
         @media print {
-            .page-break-marker { display: none !important; }
+            .page-break-line, .page-number-tag, .page-break-marker { display: none !important; }
             #templateModal { display: none !important; }
         }
 
         /* 12 Templates Showcase Gallery */
         .templates-showcase-section {
-            max-width: 1360px;
+            max-width: 1600px;
+            width: 96%;
             margin: 3.5rem auto 1.5rem;
             padding: 0;
         }
         .showcase-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(285px, 1fr));
-            gap: 1.5rem;
+            grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
+            gap: 1.6rem;
             margin-top: 1.5rem;
         }
         .showcase-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border-card);
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
             border-radius: 16px;
             overflow: hidden;
             display: flex;
             flex-direction: column;
+            box-shadow: 0 4px 16px -2px rgba(15, 23, 42, 0.08);
             transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
         }
         .showcase-card:hover {
             transform: translateY(-5px);
-            border-color: rgba(56, 189, 248, 0.4);
-            box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+            border-color: #2563eb;
+            box-shadow: 0 16px 36px rgba(37, 99, 235, 0.14);
         }
         .showcase-thumb-wrap {
             position: relative;
-            background: #0f172a;
+            background: #f8fafc;
             padding: 0.75rem;
             display: flex;
             align-items: center;
             justify-content: center;
             cursor: pointer;
             overflow: hidden;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            border-bottom: 1.5px solid #e2e8f0;
         }
         .showcase-thumb-wrap img {
             width: 100%;
@@ -1208,13 +1791,13 @@
             object-position: top;
             border-radius: 8px;
             transition: transform 0.3s ease;
-            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12);
         }
         .showcase-thumb-wrap:hover img {
             transform: scale(1.03);
         }
         .showcase-body {
-            padding: 1.25rem;
+            padding: 1.3rem;
             display: flex;
             flex-direction: column;
             flex: 1;
@@ -1228,23 +1811,23 @@
         .showcase-title {
             font-size: 1.05rem;
             font-weight: 800;
-            color: #ffffff;
+            color: #0f172a;
             margin: 0;
         }
         .showcase-score {
             font-size: 0.72rem;
             font-weight: 700;
-            background: rgba(16, 185, 129, 0.15);
-            color: #10b981;
-            border: 1px solid rgba(16, 185, 129, 0.3);
+            background: #ecfdf5;
+            color: #047857;
+            border: 1px solid #a7f3d0;
             padding: 0.2rem 0.55rem;
             border-radius: 6px;
         }
         .showcase-desc {
-            font-size: 0.83rem;
-            color: var(--text-secondary);
-            line-height: 1.45;
-            margin-bottom: 1.1rem;
+            font-size: 0.86rem;
+            color: #475569;
+            line-height: 1.5;
+            margin-bottom: 1.2rem;
             flex: 1;
         }
         .showcase-actions {
@@ -1253,12 +1836,12 @@
         }
         .showcase-btn-use {
             flex: 2;
-            background: linear-gradient(135deg, #0284c7, #38bdf8);
+            background: linear-gradient(135deg, #1d4ed8, #2563eb);
             color: #ffffff;
             border: none;
             border-radius: 8px;
-            padding: 0.6rem 0.8rem;
-            font-size: 0.84rem;
+            padding: 0.65rem 0.85rem;
+            font-size: 0.86rem;
             font-weight: 700;
             cursor: pointer;
             text-align: center;
@@ -1266,25 +1849,127 @@
             text-decoration: none;
         }
         .showcase-btn-use:hover {
-            background: linear-gradient(135deg, #0369a1, #0ea5e9);
+            background: linear-gradient(135deg, #1e40af, #1d4ed8);
             transform: translateY(-1px);
         }
         .showcase-btn-preview {
             flex: 1;
-            background: rgba(255, 255, 255, 0.08);
-            color: #cbd5e1;
-            border: 1px solid rgba(255, 255, 255, 0.12);
+            background: #ffffff;
+            color: #1e293b;
+            border: 1.5px solid #cbd5e1;
             border-radius: 8px;
-            padding: 0.6rem 0.8rem;
-            font-size: 0.82rem;
-            font-weight: 600;
+            padding: 0.65rem 0.85rem;
+            font-size: 0.84rem;
+            font-weight: 700;
             cursor: pointer;
             text-align: center;
             transition: all 0.2s;
         }
         .showcase-btn-preview:hover {
-            background: rgba(255, 255, 255, 0.15);
-            color: #ffffff;
+            background: #f1f5f9;
+            border-color: #94a3b8;
+            color: #0f172a;
+        }
+
+    
+        /* Prominent Outlines & High-Contrast Visual Separation */
+        .info-card,
+        .tool-card,
+        .resume-card,
+        .template-card,
+        .score-card,
+        .upload-card,
+        .checker-card,
+        .related-card {
+            border: 1.5px solid #cbd5e1 !important;
+            box-shadow: 0 4px 16px -2px rgba(15, 23, 42, 0.08), 0 2px 6px -1px rgba(15, 23, 42, 0.04) !important;
+        }
+
+    
+        /* ===== GRAPHITE & COPPER DESIGN SYSTEM REFINEMENTS ===== */
+        body {
+            background-color: #F7F5F2 !important;
+            color: #202127 !important;
+        }
+        .card, .template-top-card, .info-card {
+            background: #FFFFFF !important;
+            border: 1px solid #E3DED7 !important;
+            border-radius: 14px !important;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03) !important;
+        }
+        .btn-primary {
+            background: #C47D52 !important;
+            border-color: #C47D52 !important;
+            color: #FFFFFF !important;
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            transition: all 0.2s ease !important;
+        }
+        .btn-primary:hover {
+            background: #A9653F !important;
+            border-color: #A9653F !important;
+            transform: translateY(-1px) !important;
+            box-shadow: 0 4px 12px rgba(196, 125, 82, 0.25) !important;
+        }
+        .btn-outline, .btn-secondary {
+            background: #FFFFFF !important;
+            border: 1px solid #E3DED7 !important;
+            color: #22252B !important;
+            border-radius: 8px !important;
+            font-weight: 600 !important;
+            transition: all 0.2s ease !important;
+        }
+        .btn-outline:hover, .btn-secondary:hover {
+            background: #F0EDE8 !important;
+            border-color: #C47D52 !important;
+            color: #22252B !important;
+        }
+        .btn-dark {
+            background: #22252B !important;
+            border-color: #22252B !important;
+            color: #FFFFFF !important;
+            border-radius: 8px !important;
+        }
+        .btn-dark:hover {
+            background: #383B42 !important;
+            border-color: #383B42 !important;
+        }
+        .input-field, .customizer-select, select, input[type="text"], input[type="email"], textarea {
+            background: #FFFFFF !important;
+            border: 1px solid #E3DED7 !important;
+            border-radius: 8px !important;
+            color: #202127 !important;
+        }
+        .input-field:focus, .customizer-select:focus, select:focus, input[type="text"]:focus, input[type="email"]:focus, textarea:focus {
+            border-color: #C47D52 !important;
+            outline: none !important;
+            box-shadow: 0 0 0 3px rgba(196, 125, 82, 0.15) !important;
+        }
+        .seg-btn {
+            background: #FFFFFF !important;
+            border: 1px solid #E3DED7 !important;
+            color: #68666A !important;
+            border-radius: 6px !important;
+            font-weight: 600 !important;
+        }
+        .seg-btn.active {
+            background: #22252B !important;
+            border-color: #22252B !important;
+            color: #FFFFFF !important;
+        }
+        .template-item {
+            border: 1.5px solid #E3DED7 !important;
+            border-radius: 10px !important;
+            background: #FFFFFF !important;
+            transition: all 0.2s ease !important;
+        }
+        .template-item:hover {
+            border-color: #C47D52 !important;
+            box-shadow: 0 4px 14px rgba(196, 125, 82, 0.12) !important;
+        }
+        .template-item.active {
+            border-color: #C47D52 !important;
+            box-shadow: 0 0 0 2px #C47D52 !important;
         }
 
     </style>
@@ -1322,6 +2007,7 @@
     <script defer src="/assets/pwa-install.js"></script>
     <link rel="stylesheet" href="/assets/lang-switcher.css">
     <script defer src="/assets/lang-switcher.js"></script>
+    <link rel="stylesheet" href="/assets/saas-ui.css">
     <link rel="stylesheet" href="/assets/aura-fx.css">
     <script defer src="/assets/aura-fx.js"></script>
 </head>
@@ -1333,136 +2019,147 @@
     <div class="ambient-glow-mid"></div>
 
     <!-- ===== TOP NAVIGATION ===== -->
-    <nav class="navbar" aria-label="Main Navigation">
-        <div class="nav-container">
-            <a href="/" class="logo" aria-label="AuraToolkit360 Home">
-                <div class="logo-symbol">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="22" height="22" role="img" aria-hidden="true">
-                        <circle cx="32" cy="32" r="20" fill="rgba(255,255,255,0.22)"/>
-                        <path d="M22 42L32 20l10 22h-5l-2.1-5h-5.8L27 42h-5zm9.9-8h4.2L34 25.7 31.9 34z" fill="#fff"/>
-                    </svg>
-                </div>
-                <div class="logo-text">AuraToolkit<span>360</span></div>
-            </a>
-            
-            <div class="nav-center">
-                <a href="/" class="nav-link ">Home</a>
-                <div class="nav-item-dropdown">
-                    <a href="/converter/" class="nav-link ">Converter <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/converter/#pdf-to-word"><span>📄</span> PDF to Word</a>
-                        <a href="/converter/#word-to-pdf"><span>📝</span> Word to PDF</a>
-                        <a href="/converter/#merge-pdf"><span>📑</span> Merge PDF</a>
-                        <a href="/converter/#compress-pdf"><span>🗜️</span> Compress PDF</a>
-                        <a href="/converter/" class="dropdown-view-all">View All 59+ Tools →</a>
+    <header class="site-header-sticky">
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="nav-container">
+                <a href="/" class="logo" aria-label="AuraToolkit360 Home">
+                    <img src="/assets/auratoolkit-logo.png" alt="AuraToolkit360" class="site-header-logo" width="180" height="30">
+                </a>
+                
+                <div class="nav-center">
+                    <a href="/" class="nav-link active">Home</a>
+                    
+                                        <!-- 1. Tools & Converters Dropdown -->
+                    <div class="nav-item-dropdown">
+                        <a href="/converter/" class="nav-link ">Tools &amp; Converters <span class="nav-chevron">▾</span></a>
+                        <div class="nav-dropdown-content">
+                            <div class="dropdown-group-title">Popular Converters</div>
+                            <a href="/converter/pdf-to-word/"><span class="nav-dd-label">PDF to Word</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></a>
+                            <a href="/converter/word-to-pdf/"><span class="nav-dd-label">Word to PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg></a>
+                            <a href="/converter/merge-pdf/"><span class="nav-dd-label">Merge PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="13" height="13" rx="2"></rect><path d="M4 8v12a2 2 0 0 0 2 2h12"></path></svg></a>
+                            <a href="/converter/compress-pdf/"><span class="nav-dd-label">Compress PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h6m0 0v6m0-6L3 21m17-7h-6m0 0v6m0-6l7 7M14 4h6m0 0v6m0-6l-7 7M4 10h6m0 0V4m0 6L3 3"></path></svg></a>
+                            <a href="/converter/split-pdf/"><span class="nav-dd-label">Split PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><line x1="20" y1="4" x2="8.12" y2="15.88"></line><line x1="14.47" y1="14.48" x2="20" y2="20"></line><line x1="8.12" y1="8.12" x2="12" y2="12"></line></svg></a>
+                            <a href="/converter/ocr-to-text/"><span class="nav-dd-label">OCR to Text</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></a>
+                            <a href="/converter/" class="dropdown-view-all">Explore All 59+ In-Browser Tools →</a>
+                        </div>
                     </div>
-                </div>
-                <div class="nav-item-dropdown">
-                    <a href="/resume-cv-maker/" class="nav-link active">Resume <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/resume-cv-maker/"><span>📝</span> Resume CV Maker</a>
-                        <a href="/resume-cv-maker/#templates"><span>🎨</span> 12 ATS Templates</a>
-                        <a href="/resume-cv-maker/"><span>⚡</span> 1-Page Resume Fit</a>
-                    </div>
-                </div>
-                <div class="nav-item-dropdown">
-                    <a href="/cover-letter-maker/" class="nav-link ">Cover Letter <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/cover-letter-maker/"><span>✉️</span> Cover Letter Builder</a>
-                        <a href="/cover-letter-maker/"><span>🎯</span> Targeted Cover Letter</a>
-                    </div>
-                </div>
-                <div class="nav-item-dropdown">
-                    <a href="/resume-score-checker/" class="nav-link ">Score Checker <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/resume-score-checker/"><span>🎯</span> ATS Score Checker</a>
-                        <a href="/resume-score-checker/"><span>🔍</span> Keyword Matcher</a>
-                    </div>
-                </div>
-                <div class="nav-item-dropdown">
-                    <a href="/hr-helper/" class="nav-link ">HR Bulk New <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/hr-helper/"><span>👥</span> HR Bulk Screener</a>
 
+                    <!-- 2. Career & HR Suite Dropdown -->
+                    <div class="nav-item-dropdown">
+                        <a href="/resume-cv-maker/" class="nav-link ">Career &amp; HR <span class="nav-chevron">▾</span></a>
+                        <div class="nav-dropdown-content">
+                            <div class="dropdown-group-title">Job Seeker Tools</div>
+                            <a href="/resume-cv-maker/"><span class="nav-dd-label">ATS Resume Builder</span><span class="nav-dd-right"><span class="nav-tag-badge">12 Templates</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></span></a>
+                            <a href="/resume-score-checker/"><span class="nav-dd-label">ATS Score Checker</span><span class="nav-dd-right"><span class="nav-tag-badge">Match</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg></span></a>
+                            <a href="/cover-letter-maker/"><span class="nav-dd-label">Cover Letter Builder</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+                            <div class="dropdown-divider"></div>
+                            <div class="dropdown-group-title">HR &amp; Recruitment</div>
+                            <a href="/hr-helper/"><span class="nav-dd-label">HR Bulk Screener</span><span class="nav-dd-right"><span class="nav-tag-badge">300+ CVs</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span></a>
+                        </div>
+                    </div>
+
+                    <!-- 3. Resources Dropdown -->
+                    <div class="nav-item-dropdown">
+                        <a href="/blogs/" class="nav-link ">Resources <span class="nav-chevron">▾</span></a>
+                        <div class="nav-dropdown-content">
+                            <a href="/blogs/"><span class="nav-dd-label">Career &amp; Tech Blogs</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></a>
+                            <a href="/about/"><span class="nav-dd-label">About AuraToolkit360</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg></a>
+                            <a href="/about/#privacy"><span class="nav-dd-label">Privacy Architecture</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></a>
+                            <a href="/contact/"><span class="nav-dd-label">Help &amp; Support</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></a>
+                        </div>
                     </div>
                 </div>
-                <a href="/blogs/" class="nav-link ">Blogs</a>
-                <a href="/about/" class="nav-link ">About</a>
-            </div>
 
-            <div class="nav-right-actions">
-
-                <button class="btn-bookmark-nav" onclick="bookmarkSite()" title="Bookmark AuraToolkit360 (Ctrl+D)" aria-label="Bookmark site">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
-                    </svg>
-                    <span class="bm-text">Bookmark</span>
-                </button>
-                <div class="lang-switcher" id="langSwitcherContainer">
-                    <button class="lang-switcher-btn" id="langSwitcherBtn" onclick="toggleLangDropdown(event)" aria-label="Select Language" aria-expanded="false" aria-haspopup="true">
-                        <span class="lang-globe">🌐</span>
-                        <span class="lang-current-label">EN</span>
-                        <span class="lang-arrow">▾</span>
+                <div class="nav-right-actions">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C47D52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                            <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                            <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                            <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                        </svg>
+                    </a>
+                    <button class="btn-bookmark-nav" onclick="bookmarkSite()" title="Bookmark AuraToolkit360 (Ctrl+D)" aria-label="Bookmark site">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                        <span class="bm-text">Bookmark</span>
                     </button>
-                    <div class="lang-dropdown-menu" id="langDropdownMenu" role="menu" style="display: none;">
-                        <a href="/" class="lang-option active" data-lang="en" role="menuitem"><span class="flag">🇺🇸</span> English</a>
-                        <a href="/es/" class="lang-option " data-lang="es" role="menuitem"><span class="flag">🇪🇸</span> Español</a>
-                        <a href="/fr/" class="lang-option " data-lang="fr" role="menuitem"><span class="flag">🇫🇷</span> Français</a>
-                        <a href="/de/" class="lang-option " data-lang="de" role="menuitem"><span class="flag">🇩🇪</span> Deutsch</a>
-                        <a href="/pt/" class="lang-option " data-lang="pt" role="menuitem"><span class="flag">🇧🇷</span> Português</a>
-                        <a href="/ar/" class="lang-option " data-lang="ar" role="menuitem"><span class="flag">🇸🇦</span> العربية</a>
+                    <div class="lang-switcher" id="langSwitcherContainer">
+                        <button class="lang-switcher-btn" id="langSwitcherBtn" onclick="toggleLangDropdown(event)" aria-label="Select Language" aria-expanded="false" aria-haspopup="true">
+                            <span class="lang-globe">🌐</span>
+                            <span class="lang-current-label">EN</span>
+                            <span class="lang-arrow">▾</span>
+                        </button>
+                        <div class="lang-dropdown-menu" id="langDropdownMenu" role="menu" style="display: none;">
+                            <a href="/" class="lang-option active" data-lang="en" role="menuitem"><span class="flag">🇺🇸</span> English</a>
+                            <a href="/es/" class="lang-option " data-lang="es" role="menuitem"><span class="flag">🇪🇸</span> Español</a>
+                            <a href="/fr/" class="lang-option " data-lang="fr" role="menuitem"><span class="flag">🇫🇷</span> Français</a>
+                            <a href="/de/" class="lang-option " data-lang="de" role="menuitem"><span class="flag">🇩🇪</span> Deutsch</a>
+                            <a href="/pt/" class="lang-option " data-lang="pt" role="menuitem"><span class="flag">🇧🇷</span> Português</a>
+                            <a href="/ar/" class="lang-option " data-lang="ar" role="menuitem"><span class="flag">🇸🇦</span> العربية</a>
+                        </div>
                     </div>
-                </div>
-                <button class="nav-hamburger" id="navHamburger" onclick="toggleMobileMenu()" aria-label="Toggle mobile navigation menu" aria-expanded="false">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
-        </div>
-        <!-- Mobile Navigation Drawer -->
-        <div class="mobile-nav-drawer" id="mobileNavDrawer">
-            <div class="mobile-nav-links">
-
-                <a href="/" class="mobile-nav-item "><span>🏠</span> Home</a>
-                <a href="/converter/" class="mobile-nav-item "><span>🔄</span> File Converter Suite</a>
-                <a href="/resume-cv-maker/" class="mobile-nav-item active"><span>📄</span> ATS Resume CV Maker</a>
-                <a href="/cover-letter-maker/" class="mobile-nav-item "><span>📝</span> ATS Cover Letter Builder</a>
-                <a href="/resume-score-checker/" class="mobile-nav-item "><span>🎯</span> Resume ATS Checker</a>
-                <a href="/hr-helper/" class="mobile-nav-item "><span>👥</span> HR Bulk Screener</a>
-                <a href="/blogs/" class="mobile-nav-item "><span>📚</span> Career & Tech Blogs</a>
-                <a href="/about/" class="mobile-nav-item "><span>ℹ️</span> About AuraToolkit360</a>
-                <a href="/contact/" class="mobile-nav-item"><span>✉️</span> Help & Support</a>
-                <button type="button" class="mobile-nav-item pwa-install-btn" style="display:none; color:#10b981; width:100%; border:none; text-align:left; background:rgba(16,185,129,0.08); font-size:0.95rem; font-weight:600; cursor:pointer;" onclick="installPwaApp()"><span>📲</span> Install AuraToolkit360 App</button>
-                <div class="mobile-lang-container">
-                    <div class="mobile-lang-title">🌐 Language / Idioma / Sprache</div>
-                    <div class="mobile-lang-grid">
-                        <a href="/" class="mobile-lang-item active" data-lang="en"><span class="flag">🇺🇸</span> EN</a>
-                        <a href="/es/" class="mobile-lang-item " data-lang="es"><span class="flag">🇪🇸</span> ES</a>
-                        <a href="/fr/" class="mobile-lang-item " data-lang="fr"><span class="flag">🇫🇷</span> FR</a>
-                        <a href="/de/" class="mobile-lang-item " data-lang="de"><span class="flag">🇩🇪</span> DE</a>
-                        <a href="/pt/" class="mobile-lang-item " data-lang="pt"><span class="flag">🇧🇷</span> PT</a>
-                        <a href="/ar/" class="mobile-lang-item " data-lang="ar"><span class="flag">🇸🇦</span> AR</a>
-                    </div>
+                    <button class="nav-hamburger" id="navHamburger" onclick="toggleMobileMenu()" aria-label="Toggle mobile navigation menu" aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
                 </div>
             </div>
-        </div>
-    </nav>
+            <!-- Mobile Navigation Drawer -->
+            <div class="mobile-nav-drawer" id="mobileNavDrawer">
+                <div class="mobile-nav-links">
+                    <a href="/" class="mobile-nav-item active"><span>🏠</span> Home</a>
+                    <div class="mobile-group-label">Tools &amp; Converters</div>
+                    <a href="/converter/" class="mobile-nav-item "><span>🔄</span> File Converter Suite (59+ Tools)</a>
+                    <a href="/converter/pdf-to-word/" class="mobile-nav-sub-item"><span>📄</span> PDF to Word</a>
+                    <a href="/converter/word-to-pdf/" class="mobile-nav-sub-item"><span>📝</span> Word to PDF</a>
+                    <a href="/converter/merge-pdf/" class="mobile-nav-sub-item"><span>📑</span> Merge PDF</a>
+                    <a href="/converter/compress-pdf/" class="mobile-nav-sub-item"><span>🗜️</span> Compress PDF</a>
+                    
+                    <div class="mobile-group-label">Career &amp; HR Tools</div>
+                    <a href="/resume-cv-maker/" class="mobile-nav-item "><span>📝</span> ATS Resume Builder (12 Templates)</a>
+                    <a href="/resume-score-checker/" class="mobile-nav-item"><span>🎯</span> Resume ATS Checker</a>
+                    <a href="/cover-letter-maker/" class="mobile-nav-item"><span>✉️</span> ATS Cover Letter Builder</a>
+                    <a href="/hr-helper/" class="mobile-nav-item"><span>👥</span> HR Bulk Screener</a>
+                    
+                    <div class="mobile-group-label">Resources</div>
+                    <a href="/blogs/" class="mobile-nav-item "><span>📚</span> Career &amp; Tech Blogs</a>
+                    <a href="/about/" class="mobile-nav-item"><span>ℹ️</span> About AuraToolkit360</a>
+                    <a href="/contact/" class="mobile-nav-item"><span>✉️</span> Help &amp; Support</a>
+                    <button type="button" class="mobile-nav-item pwa-install-btn" style="display:none; color:#10b981; width:100%; border:none; text-align:left; background:rgba(16,185,129,0.08); font-size:0.95rem; font-weight:600; cursor:pointer;" onclick="installPwaApp()"><span>📲</span> Install AuraToolkit360 App</button>
+                    <div class="mobile-lang-container">
+                        <div class="mobile-lang-title">🌐 Language / Idioma / Sprache</div>
+                        <div class="mobile-lang-grid">
+                            <a href="/" class="mobile-lang-item active" data-lang="en"><span class="flag">🇺🇸</span> EN</a>
+                            <a href="/es/" class="mobile-lang-item " data-lang="es"><span class="flag">🇪🇸</span> ES</a>
+                            <a href="/fr/" class="mobile-lang-item " data-lang="fr"><span class="flag">🇫🇷</span> FR</a>
+                            <a href="/de/" class="mobile-lang-item " data-lang="de"><span class="flag">🇩🇪</span> DE</a>
+                            <a href="/pt/" class="mobile-lang-item " data-lang="pt"><span class="flag">🇧🇷</span> PT</a>
+                            <a href="/ar/" class="mobile-lang-item " data-lang="ar"><span class="flag">🇸🇦</span> AR</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
 
     <!-- ===== MAIN CONTENT CONTAINER ===== -->
     <main class="container">
         
-        <div class="page-header">
-            <div class="pill-badge">🛡️ 100% Client-Side Privacy — Zero Server Uploads</div>
-            <h1>ATS Resume CV Maker</h1>
-            <p>Build, style, and customize professional ATS-friendly resumes in real-time. Choose from 12 templates, customize accent colors, fonts, and spacing, add photos, certifications, and export pixel-perfect PDF or editable DOCX.</p>
+                <div class="page-header" style="text-align:center; margin-bottom:2.2rem;">
+            <div style="display:flex; justify-content:center; gap:0.6rem; flex-wrap:wrap; margin-bottom:0.85rem;">
+                <span class="pill-badge" style="background:#F0EDE8; color:#C47D52; border:1px solid #E3DED7; font-weight:700; font-size:0.75rem; padding:0.35rem 0.9rem; border-radius:999px;">100% Free • No Sign-up • Zero Server Storage</span>
+                <span class="pill-badge" style="background:#F0EDE8; color:#267653; border:1px solid #E3DED7; font-weight:700; font-size:0.75rem; padding:0.35rem 0.9rem; border-radius:999px;">ATS Friendly (Passes Taleo, Workday, Greenhouse)</span>
+            </div>
+            <h1 class="hero-title" style="font-size: 2.8rem; font-weight: 700; color: #22252B; letter-spacing: -0.5px; margin: 0.5rem 0 0.85rem;">Create an <span style="color:#C47D52;">ATS-Friendly Resume</span> in 5 Minutes</h1>
+            <p class="hero-desc" style="font-size: 1.05rem; color: #68666A; max-width: 720px; margin: 0 auto 1.5rem; line-height: 1.6;">Build recruiter-approved, 100% ATS-compliant resumes with 12 modern templates. Instant PDF &amp; Word DOCX download with real-time keystroke preview and client-side privacy.</p>
             
-            <div class="resume-feature-pills">
-                <span class="res-pill">🎨 12 Modern Templates & Styling Customizer</span>
-                <span class="res-pill">📸 Photo Upload Support</span>
-                <span class="res-pill">📌 Real-Time Live Preview</span>
-                <span class="res-pill">💾 Auto-Save Drafts</span>
-                <span class="res-pill">📄 1-Click PDF &amp; DOCX</span>
+            <div class="resume-feature-pills" style="display:flex; justify-content:center; gap:0.6rem; flex-wrap:wrap;">
+                <span class="res-pill" style="background:#FFFFFF; border:1px solid #E3DED7; color:#202127; font-weight:600; font-size:0.8rem; padding:0.35rem 0.85rem; border-radius:8px;">12 Modern Formats</span>
+                <span class="res-pill" style="background:#FFFFFF; border:1px solid #E3DED7; color:#202127; font-weight:600; font-size:0.8rem; padding:0.35rem 0.85rem; border-radius:8px;">Live Keystroke Preview</span>
+                <span class="res-pill" style="background:#FFFFFF; border:1px solid #E3DED7; color:#202127; font-weight:600; font-size:0.8rem; padding:0.35rem 0.85rem; border-radius:8px;">Word DOCX &amp; PDF Export</span>
+                <span class="res-pill" style="background:#FFFFFF; border:1px solid #E3DED7; color:#202127; font-weight:600; font-size:0.8rem; padding:0.35rem 0.85rem; border-radius:8px;">100% In-Browser Privacy</span>
             </div>
         </div>
 
@@ -1472,16 +2169,19 @@
                 <div style="display:flex; align-items:center; gap:0.65rem;">
                     <span style="font-size:1.4rem;">🎨</span>
                     <div>
-                        <h2 style="font-size:1.15rem; font-weight:800; color:#f8fafc; margin:0; line-height:1.3;">Step 1: Choose Resume Template &amp; Styling</h2>
-                        <p style="font-size:0.82rem; color:#94a3b8; margin:0;">Select from 12 ATS formats, customize accent colors, typography, and 1-page fit spacing in real-time.</p>
+                        <h2 style="font-size:1.15rem; font-weight:800; color:#0f172a; margin:0; line-height:1.3;">Step 1: Choose Resume Template &amp; Styling</h2>
+                        <p style="font-size:0.85rem; color:#475569; margin:0;">Select from 12 ATS formats, customize accent colors, typography, and 1-page fit spacing in real-time.</p>
                     </div>
                 </div>
                 <div style="display:flex; align-items:center; gap:0.5rem;">
-                    <span class="pill-badge" style="margin:0; font-size:0.74rem; padding:0.25rem 0.75rem;">12 Pro Formats</span>
+                    <span class="pill-badge" style="margin:0; font-size:0.76rem; padding:0.3rem 0.85rem;">12 Pro Formats</span>
                 </div>
             </div>
 
             <!-- Templates Grid (12 Formats) -->
+            <div class="mobile-scroll-hint template-scroll-hint">
+                <span>↔️ Swipe sideways to preview all 12 ATS Resume Formats</span>
+            </div>
             <div class="template-grid" id="templateGrid"></div>
 
             <!-- Customizer Controls Bar -->
@@ -1562,22 +2262,27 @@
                 </div>
 
                 <!-- ===== RESUME MULTI-PROFILE WORKSPACE BAR ===== -->
-                <div class="resume-workspace-bar" style="background:rgba(79,70,229,0.06); border:1px solid rgba(99,102,241,0.2); border-radius:12px; padding:0.65rem 0.85rem; margin-bottom:1rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.6rem;">
-                    <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;">
-                        <span style="font-size:0.8rem; font-weight:700; color:var(--text-primary); display:flex; align-items:center; gap:0.3rem;">
-                            <span>📂</span> Profile:
-                        </span>
-                        <select id="resumeProfileSelect" onchange="switchResumeProfile(this.value)" style="padding:0.2rem 0.5rem; font-size:0.78rem; border-radius:8px; border:1px solid #cbd5e1; font-weight:600; background:#ffffff; color:#0f172a; min-width:160px; height:34px; line-height:normal;"></select>
-                        <button type="button" class="btn-outline" style="padding:0.28rem 0.55rem; font-size:0.75rem;" onclick="createNewResumeProfile()">+ New</button>
-                        <button type="button" class="btn-outline" style="padding:0.28rem 0.55rem; font-size:0.75rem;" onclick="renameResumeProfile()">✏️ Rename</button>
-                        <button type="button" class="btn-danger" style="padding:0.28rem 0.55rem; font-size:0.75rem;" onclick="deleteResumeProfile()" title="Delete Profile">🗑️</button>
+                <div class="resume-workspace-bar">
+                    <div class="mobile-scroll-hint profile-scroll-hint" style="margin-bottom:0.45rem; font-size:0.72rem; padding:0.3rem 0.65rem;">
+                        <span>↔️ Slide sideways to manage profiles (+New, Rename, Delete)</span>
                     </div>
-                    <div style="display:flex; align-items:center; gap:0.45rem;">
-                        <button type="button" class="btn-primary" style="padding:0.35rem 0.8rem; font-size:0.75rem; background:linear-gradient(135deg, #4f46e5, #06b6d4); border:none; display:inline-flex; align-items:center; gap:0.35rem; cursor:pointer; white-space:nowrap;" onclick="openSmartImportModal()">
-                            <span>⚡</span> Import CV (PDF/Text)
+                    <div class="profile-bar-row">
+                        <div class="profile-select-group">
+                            <span class="profile-bar-label"><span>📂</span> Profile:</span>
+                            <select id="resumeProfileSelect" onchange="switchResumeProfile(this.value)" aria-label="Select Resume Profile"></select>
+                        </div>
+                        <div class="profile-btn-group">
+                            <button type="button" class="btn-outline" onclick="createNewResumeProfile()">+ New</button>
+                            <button type="button" class="btn-outline" onclick="renameResumeProfile()">✏️ Rename</button>
+                            <button type="button" class="btn-danger" onclick="deleteResumeProfile()" title="Delete Profile">🗑️</button>
+                        </div>
+                    </div>
+                    <div class="profile-tools-row">
+                        <button type="button" class="btn-primary btn-compact-tool" onclick="openSmartImportModal()">
+                            <span>⚡</span> Import CV (PDF / Text)
                         </button>
-                        <button type="button" class="btn-outline" style="padding:0.35rem 0.8rem; font-size:0.75rem; display:inline-flex; align-items:center; gap:0.35rem; cursor:pointer; white-space:nowrap;" onclick="suggestSummary()">
-                            <span>✨</span> AI Assistant
+                        <button type="button" class="btn-outline btn-compact-tool" onclick="suggestSummary()">
+                            <span>✨</span> AI Content Assistant
                         </button>
                     </div>
                 </div>
@@ -1588,26 +2293,32 @@
                         <img id="photoImg" style="display:none;" alt="Candidate Photo">
                     </div>
                     <div style="flex:1;">
-                        <label style="font-size:0.78rem; font-weight:600; color:#475569; display:block; margin-bottom:0.25rem;">Candidate Photo / Avatar (Optional)</label>
-                        <input type="file" id="photoInput" accept="image/*" aria-label="Candidate Photo" style="font-size:0.75rem;" onchange="handlePhotoUpload(event)">
-                        <button type="button" id="removePhotoBtn" class="btn-danger" style="display:none; padding:0.2rem 0.5rem; font-size:0.7rem; margin-top:0.3rem;" onclick="removePhoto()">Remove Photo</button>
+                        <label style="font-size:0.84rem; font-weight:700; color:#1e293b; display:block; margin-bottom:0.35rem;">Candidate Photo / Avatar (Optional)</label>
+                        <input type="file" id="photoInput" accept="image/*" aria-label="Candidate Photo" style="font-size:0.8rem;" onchange="handlePhotoUpload(event)">
+                        <button type="button" id="removePhotoBtn" class="btn-danger" style="display:none; padding:0.25rem 0.6rem; font-size:0.72rem; margin-top:0.4rem;" onclick="removePhoto()">Remove Photo</button>
                     </div>
                 </div>
 
-                <div class="field"><label for="name">Full Name</label><input type="text" id="name" aria-label="name" placeholder="John Doe" oninput="updatePreview()"></div>
-                <div class="field"><label for="targetRole">Target Role / Title</label><input type="text" id="targetRole" aria-label="targetRole" placeholder="Senior Software Engineer" oninput="updatePreview()"></div>
-                <div class="field"><label for="email">Email</label><input type="email" id="email" aria-label="email" placeholder="john@example.com" oninput="updatePreview()"></div>
-                <div class="field"><label for="phone">Phone</label><input type="text" id="phone" aria-label="phone" placeholder="+1 555-0199" oninput="updatePreview()"></div>
-                <div class="field"><label for="location">Location</label><input type="text" id="location" aria-label="location" placeholder="San Francisco, CA" oninput="updatePreview()"></div>
-                <div class="field">
-                    <label for="links">LinkedIn / Portfolio / Website Links</label>
-                    <div id="linksContainer" style="display:flex; flex-direction:column; gap:0.35rem;">
-                        <input type="text" id="links" aria-label="links" placeholder="linkedin.com/in/johndoe | github.com/johndoe" oninput="updatePreview()">
-                        <div id="additionalLinksList" style="display:flex; flex-direction:column; gap:0.35rem;"></div>
+                <div class="form-row-grid grid-2">
+                    <div class="field"><label for="name">Full Name</label><input type="text" id="name" aria-label="name" placeholder="John Doe" oninput="updatePreview()"></div>
+                    <div class="field"><label for="targetRole">Target Role / Title</label><input type="text" id="targetRole" aria-label="targetRole" placeholder="Senior Software Engineer" oninput="updatePreview()"></div>
+                </div>
+                <div class="form-row-grid grid-2">
+                    <div class="field"><label for="email">Email Address</label><input type="email" id="email" aria-label="email" placeholder="john@example.com" oninput="updatePreview()"></div>
+                    <div class="field"><label for="phone">Phone Number</label><input type="text" id="phone" aria-label="phone" placeholder="+1 555-0199" oninput="updatePreview()"></div>
+                </div>
+                <div class="form-row-grid grid-2">
+                    <div class="field"><label for="location">Location (City, Country)</label><input type="text" id="location" aria-label="location" placeholder="San Francisco, CA" oninput="updatePreview()"></div>
+                    <div class="field">
+                        <label for="links" title="LinkedIn / GitHub / Portfolio Links">LinkedIn / GitHub / Portfolio</label>
+                        <div id="linksContainer" style="display:flex; flex-direction:column; gap:0.35rem;">
+                            <input type="text" id="links" aria-label="links" placeholder="linkedin.com/in/... | github.com/..." oninput="updatePreview()">
+                            <div id="additionalLinksList" style="display:flex; flex-direction:column; gap:0.35rem;"></div>
+                        </div>
+                        <button type="button" class="btn-outline" style="margin-top:0.4rem; width:100%; height:28px; font-size:0.72rem; font-weight:700; border:1px dashed #2563eb; color:#2563eb; background:#eff6ff; border-radius:6px; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; gap:0.25rem;" onclick="addAnotherLinkField()">
+                            <span>➕</span> Add Another Link
+                        </button>
                     </div>
-                    <button type="button" class="btn-outline" style="margin-top:0.4rem; width:100%; height:28px; font-size:0.72rem; font-weight:700; border:1px dashed #2563eb; color:#2563eb; background:#eff6ff; border-radius:6px; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; gap:0.25rem;" onclick="addAnotherLinkField()">
-                        <span>➕</span> Add Another Link
-                    </button>
                 </div>
 
                 <div class="section">
@@ -1627,15 +2338,15 @@
                     </div>
 
                     <!-- ATS STAR Bullet Helper -->
-                    <div style="background:rgba(56, 189, 248, 0.07); border:1px solid rgba(56, 189, 248, 0.22); border-radius:10px; padding:0.65rem 0.9rem; margin-bottom:1rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
-                        <div style="display:flex; align-items:center; gap:0.45rem;">
-                            <span style="font-size:1.1rem;">⚡</span>
+                    <div style="background:#eff6ff; border:1.5px solid #bfdbfe; border-radius:12px; padding:0.85rem 1.1rem; margin-bottom:1.1rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.6rem;">
+                        <div style="display:flex; align-items:center; gap:0.5rem;">
+                            <span style="font-size:1.2rem;">⚡</span>
                             <div>
-                                <strong style="font-size:0.82rem; color:#f8fafc;">Pre-Written ATS Bullet Inspo (STAR Method):</strong>
-                                <span style="font-size:0.75rem; color:#94a3b8; display:block;">Select your role to insert quantified, high-impact achievements</span>
+                                <strong style="font-size:0.86rem; color:#0f172a;">Pre-Written ATS Bullet Inspo (STAR Method):</strong>
+                                <span style="font-size:0.78rem; color:#475569; display:block;">Select your role to insert quantified, high-impact achievements</span>
                             </div>
                         </div>
-                        <select id="roleInspoSelect" class="customizer-select" style="padding:0.35rem 0.7rem; font-size:0.78rem; max-width:240px;" onchange="insertRoleBullets(this.value)">
+                        <select id="roleInspoSelect" class="customizer-select" style="padding:0.45rem 0.8rem; font-size:0.82rem; max-width:250px;" onchange="insertRoleBullets(this.value)">
                             <option value="">-- Choose Role &amp; Insert --</option>
                             <option value="software">💻 Software / Web Engineer</option>
                             <option value="marketing">📈 Digital Marketing &amp; SEO</option>
@@ -1700,57 +2411,72 @@
                 </div>
 
                 <!-- Export & Action Toolbar -->
-                <div class="action-toolbar" style="margin-top: 1.5rem; padding-top: 1.2rem; border-top: 1px solid rgba(255, 255, 255, 0.08);">
+                <div class="action-toolbar">
                     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem; flex-wrap:wrap; gap:0.5rem;">
-                        <h3 style="font-size:1.02rem; color:#ffffff; font-weight:700; margin:0; display:flex; align-items:center; gap:0.45rem;">
+                        <h3 style="font-size:0.95rem; color:#0f172a; font-weight:800; margin:0; display:flex; align-items:center; gap:0.45rem;">
                             <span>💾</span> Step 3: Export &amp; Save Resume
                         </h3>
                         <span class="small">100% In-Browser · No Signup</span>
                     </div>
-                    <div class="btn-row">
-                        <button class="btn-primary" aria-label="Download PDF" onclick="downloadPDF()">📄 Download PDF</button>
-                        <button class="btn-outline" aria-label="Download DOCX" onclick="downloadDOCX()">📝 Download DOCX</button>
-                        <button class="btn-outline" aria-label="Save JSON Draft" onclick="exportJSON()">💾 Save JSON Draft</button>
-                        <button class="btn-outline" aria-label="Load JSON Draft" onclick="document.getElementById('importFile').click()">📂 Load JSON Draft</button>
-                        <input type="file" id="importFile" aria-label="importFile" accept=".json" style="display:none" onchange="importJSON(event)">
-                        <button class="btn-danger" aria-label="Reset All" onclick="resetForm()">Reset All</button>
+
+                    <!-- Primary Export (PDF & Vector PDF) -->
+                    <div class="export-grid-primary">
+                        <button class="btn-primary export-btn-main" aria-label="Download PDF" onclick="downloadPDF()">📄 Download PDF</button>
+                        <button type="button" class="btn-outline export-btn-main" aria-label="Vector PDF" onclick="window.print()" title="Print or save as 100% Vector PDF with selectable & copyable text">🖨️ Vector PDF (Selectable)</button>
                     </div>
-                    <div style="margin-top:0.75rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-                        <a href="/cover-letter-maker/" class="btn-outline" style="border-color:#10b981; color:#10b981; font-weight:700; text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; padding:0.6rem 1rem;">📝 1-Click Matching Cover Letter</a>
-                        <button type="button" class="btn-outline" style="border-color:#0284c7; color:#38bdf8; font-weight:700; padding:0.6rem 1rem;" onclick="openLinkedInOptimizer()">💼 LinkedIn Profile Optimizer</button>
+
+                    <!-- Secondary Formats & Draft Actions -->
+                    <div class="export-grid-secondary">
+                        <button class="btn-outline export-btn-sub" aria-label="Download DOCX" onclick="downloadDOCX()">📝 Download Word</button>
+                        <button class="btn-outline export-btn-sub" aria-label="Save JSON Draft" onclick="exportJSON()">💾 Save Draft</button>
+                        <button class="btn-outline export-btn-sub" aria-label="Load JSON Draft" onclick="document.getElementById('importFile').click()">📂 Load Draft</button>
+                        <button class="btn-danger export-btn-sub" aria-label="Reset All" onclick="resetForm()">🔄 Reset All</button>
+                    </div>
+                    <input type="file" id="importFile" aria-label="importFile" accept=".json" style="display:none" onchange="importJSON(event)">
+
+                    <!-- Companion Career Tools -->
+                    <div class="export-grid-tools">
+                        <a href="/cover-letter-maker/" class="btn-outline export-btn-companion" style="border-color:#10b981; color:#059669; font-weight:700; text-decoration:none;">📝 1-Click Matching Cover Letter</a>
+                        <button type="button" class="btn-outline export-btn-companion" style="border-color:#0284c7; color:#0284c7; font-weight:700;" onclick="openLinkedInOptimizer()">💼 LinkedIn Profile Optimizer</button>
                     </div>
                 </div>
             </div>
 
 <div class="card sticky-preview">
                 <!-- Target Job Matcher Collapsible Bar -->
-                <div style="background:rgba(18, 24, 38, 0.9); border:1px solid rgba(255, 255, 255, 0.1); border-radius:10px; padding:0.65rem 0.85rem; margin-bottom:0.75rem;">
+                <div style="background:#f8fafc; border:1.5px solid #cbd5e1; border-radius:12px; padding:0.75rem 1rem; margin-bottom:0.85rem;">
                     <div style="display:flex; justify-content:space-between; align-items:center; cursor:pointer;" onclick="toggleJobMatcher()">
-                        <div style="display:flex; align-items:center; gap:0.45rem;">
-                            <span style="font-size:0.95rem;">🎯</span>
-                            <span style="font-size:0.82rem; font-weight:700; color:#f8fafc;">Target Job Description Matcher</span>
-                            <span id="matchScoreBadge" style="font-size:0.7rem; background:rgba(56, 189, 248, 0.15); color:#38bdf8; padding:0.12rem 0.5rem; border-radius:6px; font-weight:600;">Optional</span>
+                        <div style="display:flex; align-items:center; gap:0.5rem;">
+                            <span style="font-size:1rem;">🎯</span>
+                            <span style="font-size:0.86rem; font-weight:800; color:#0f172a;">Target Job Description Matcher</span>
+                            <span id="matchScoreBadge" style="font-size:0.72rem; background:#eff6ff; color:#1d4ed8; padding:0.15rem 0.55rem; border-radius:6px; font-weight:700; border:1px solid #bfdbfe;">Optional</span>
                         </div>
-                        <span id="matcherToggleIcon" style="color:#94a3b8; font-size:0.78rem;">▼ Click to expand</span>
+                        <span id="matcherToggleIcon" style="color:#64748b; font-size:0.8rem; font-weight:600;">▼ Click to expand</span>
                     </div>
-                    <div id="jobMatcherBody" style="display:none; margin-top:0.65rem;">
-                        <textarea id="targetJobDescInput" placeholder="Paste the job requirements or target job description here to check live keyword matches in real time..." rows="3" style="width:100%; background:rgba(0,0,0,0.35); border:1px solid rgba(255,255,255,0.12); border-radius:8px; color:#f8fafc; padding:0.55rem; font-size:0.78rem; resize:vertical; font-family:inherit;" oninput="runLiveJobMatch()"></textarea>
+                    <div id="jobMatcherBody" style="display:none; margin-top:0.75rem;">
+                        <textarea id="targetJobDescInput" placeholder="Paste the job requirements or target job description here to check live keyword matches in real time..." rows="3" style="width:100%; background:#ffffff; border:1.5px solid #cbd5e1; border-radius:10px; color:#0f172a; padding:0.65rem 0.85rem; font-size:0.80rem; resize:vertical; font-family:inherit; box-sizing:border-box;" oninput="runLiveJobMatch()"></textarea>
                         <div id="jobKeywordChips" style="display:flex; flex-wrap:wrap; gap:0.35rem; margin-top:0.5rem;"></div>
                     </div>
                 </div>
 
-                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.6rem; flex-wrap:wrap; gap:0.4rem;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem; flex-wrap:wrap; gap:0.5rem;">
                     <div style="display:flex; align-items:center; gap:0.5rem; flex-wrap:wrap;">
-                        <h3 style="margin:0; font-size:1.02rem; color:#ffffff;">Live Preview</h3>
-                        <span id="pageCountBadge" style="font-size:0.72rem; background:rgba(16, 185, 129, 0.15); color:#10b981; padding:0.18rem 0.55rem; border-radius:999px; font-weight:700; border:1px solid rgba(16, 185, 129, 0.3);">📄 1 Page (Clean Fit ✅)</span>
+                        <h3 style="margin:0; font-size:1.15rem; color:#0f172a; font-weight:800;">Live Preview</h3>
+                        <span id="pageCountBadge" style="font-size:0.74rem; background:#ecfdf5; color:#047857; padding:0.2rem 0.6rem; border-radius:999px; font-weight:700; border:1px solid #a7f3d0;">📄 1 Page (Clean Fit ✅)</span>
                     </div>
-                    <div style="display:flex; gap:0.4rem; align-items:center; flex-wrap:wrap;">
-                        <button type="button" class="btn-autofit" onclick="autoFitToOnePage()" title="Automatically adjusts spacing and typography to fit content onto exactly 1 page">✨ Auto-Fit 1 Page</button>
-                        <button type="button" class="btn-primary" style="padding:0.35rem 0.75rem; font-size:0.75rem;" onclick="downloadPDF()">📄 PDF</button>
-                        <button type="button" class="btn-outline" style="padding:0.35rem 0.75rem; font-size:0.75rem;" onclick="downloadDOCX()">📝 Word</button>
+                    <div class="preview-action-row" style="display:flex; gap:0.45rem; align-items:center; flex-wrap:wrap;">
+                        <button type="button" class="btn-autofit preview-action-btn" onclick="autoFitToOnePage()" title="Automatically adjusts spacing and typography to fit content onto exactly 1 page">✨ Auto-Fit 1 Page</button>
+                        <button type="button" class="btn-primary preview-action-btn" onclick="downloadPDF()" title="Download PDF with preserved links">📄 PDF</button>
+                        <button type="button" class="btn-outline preview-action-btn" onclick="window.print()" title="Print or save as 100% Vector PDF with selectable & copyable text">🖨️ Vector PDF</button>
+                        <button type="button" class="btn-outline preview-action-btn" onclick="downloadDOCX()">📝 Word</button>
                     </div>
                 </div>
-                <div id="preview" class="preview-paper"></div>
+                <div class="mobile-scroll-hint preview-scroll-hint" id="previewScrollHint">
+                    <span>↔️ Swipe / Drag sideways to view full resume layout (Portrait &amp; Landscape)</span>
+                </div>
+                <div class="preview-scroll-wrapper" id="previewScrollWrapper">
+                    <div id="preview" class="preview-paper"></div>
+                </div>
             </div>
         </div>
     
@@ -2219,53 +2945,84 @@
         </div>
     
         <div class="info-card">
-            <h2>Frequently Asked Questions (FAQ)</h2>
+            
+<h2>Frequently Asked Questions (FAQ)</h2>
             <div class="faq-item">
-                <div class="faq-question">❓ How does client-side resume building protect my personal info?</div>
+                <div class="faq-question">How does client-side resume building protect my personal info? <span class="faq-icon-arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span></div>
                 <div class="faq-answer">Unlike typical resume builders that store your phone number, email, and work history in remote databases, AuraToolkit360 runs entirely in your browser. Your data never touches a server.</div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">❓ Are the resume templates ATS (Applicant Tracking System) friendly?</div>
+                <div class="faq-question">Are the resume templates ATS (Applicant Tracking System) friendly? <span class="faq-icon-arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span></div>
                 <div class="faq-answer">Yes! All templates use clean typography, clear section headings, and standard text structures easily parsed by ATS screening software.</div>
             </div>
             <div class="faq-item">
-                <div class="faq-question">❓ Can I save my resume draft and edit it later?</div>
+                <div class="faq-question">Can I save my resume draft and edit it later? <span class="faq-icon-arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span></div>
                 <div class="faq-answer">Yes! Use the "Save JSON Draft" button to download your data file, and click "Load JSON Draft" anytime to restore your resume for quick edits.</div>
             </div>
         </div>
-
-        <!-- 1-Click Viral Social Sharing Container -->
-        <div class="aura-share-container" data-title="Share AuraToolkit360 Free ATS Resume CV Maker" data-subtitle="Help fellow job seekers and friends build high-scoring ATS resumes without paywalls or hidden subscriptions!"></div>
     </section>
 
     
 
         <!-- ===== FOOTER ===== -->
+    <!-- Related Tools Section -->
+        <div class="info-card" style="margin-top: 2.5rem; max-width: 1200px; margin-left: auto; margin-right: auto; padding: 2rem; background: rgba(30, 41, 59, 0.7); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 20px;">
+            <h2 style="font-size: 1.45rem; font-weight: 800; color: #38bdf8; margin-bottom: 1.2rem; border-left: 4px solid #38bdf8; padding-left: 0.75rem;">Explore Related Career &amp; Writing Tools</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-top: 1.2rem;">
+                <a href="/resume-score-checker/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">🎯</div>
+                    <h4 style="font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; color: #fff;">ATS Score Checker</h4>
+                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Scan CV against ATS parsers &amp; keywords</p>
+                </a>
+                <a href="/cover-letter-maker/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">✉️</div>
+                    <h4 style="font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; color: #fff;">Cover Letter Maker</h4>
+                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Create matching ATS cover letters</p>
+                </a>
+                <a href="/paraphrasing-tool/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">✍️</div>
+                    <h4 style="font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; color: #fff;">Paraphrasing Tool</h4>
+                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Polish bullet points with strong action verbs</p>
+                </a>
+                <a href="/converter/pdf-to-word/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">📕➔📝</div>
+                    <h4 style="font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; color: #fff;">PDF to Word</h4>
+                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Convert resumes from PDF to DOCX</p>
+                </a>
+            </div>
+        </div>
+
+    <!-- ===== FOOTER ===== -->
     <footer class="aura-footer-v2">
         <div class="footer-inner">
             <!-- Col 1: Brand Info & Status -->
             <div class="footer-col footer-col-brand">
                 <a href="/" class="footer-brand-logo" aria-label="AuraToolkit360 Home">
-                    <span class="footer-logo-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="36" height="36" role="img" aria-hidden="true">
-                            <defs>
-                                <linearGradient id="footerAtkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" stop-color="#4F46E5"/>
-                                    <stop offset="100%" stop-color="#06B6D4"/>
-                                </linearGradient>
-                            </defs>
-                            <rect width="64" height="64" rx="16" fill="url(#footerAtkGrad)"/>
-                            <circle cx="32" cy="32" r="18" fill="rgba(255,255,255,0.18)"/>
-                            <path d="M22 42L32 20l10 22h-5l-2.1-5h-5.8L27 42h-5zm9.9-8h4.2L34 25.7 31.9 34z" fill="#fff"/>
-                        </svg>
-                    </span>
-                    <span class="footer-brand-name">AuraToolkit<span>360</span></span>
+                    <img src="/assets/auratoolkit-logo-white-text.png" alt="AuraToolkit360" class="footer-brand-logo-img" height="34" style="height:34px; width:auto; max-width:210px; object-fit:contain; display:block;">
                 </a>
                 <p class="footer-brand-desc">
                     Private, lightning-fast digital toolkit for HR leaders, job seekers, and digital creators. Built for confidential, in-browser execution with zero tracking.
                 </p>
                 <div class="footer-status-pill">
-                    <span class="status-green-dot">●</span> All 40+ Tools Operational
+                    <span class="status-green-dot">●</span> All 59+ Tools Operational
+                </div>
+                <div class="footer-share-row">
+                    <button type="button" class="footer-share-btn btn-share-wa" onclick="AuraShare.whatsapp()" title="Share on WhatsApp" aria-label="Share on WhatsApp">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                        <span>WhatsApp</span>
+                    </button>
+                    <button type="button" class="footer-share-btn btn-share-li" onclick="AuraShare.linkedin()" title="Share on LinkedIn" aria-label="Share on LinkedIn">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        <span>LinkedIn</span>
+                    </button>
+                    <button type="button" class="footer-share-btn btn-share-x" onclick="AuraShare.twitter()" title="Share on X" aria-label="Share on X">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        <span>Post on X</span>
+                    </button>
+                    <button type="button" class="footer-share-btn btn-share-copy" onclick="AuraShare.copyLink(this)" title="Copy Link to Clipboard" aria-label="Copy Link">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                        <span>Copy Link</span>
+                    </button>
                 </div>
             </div>
 
@@ -2277,7 +3034,6 @@
                     <li><a href="/resume-score-checker/">ATS Score Checker</a></li>
                     <li><a href="/resume-cv-maker/">ATS Resume Builder</a></li>
                     <li><a href="/cover-letter-maker/">Cover Letter Generator</a></li>
-                    <li><a href="/resume-score-checker/#job-match">Job Description Matcher</a></li>
                 </ul>
             </div>
 
@@ -2295,13 +3051,13 @@
 
             <!-- Col 4: DATA & MEDIA -->
             <div class="footer-col">
-                <h5 class="footer-col-title">DAILY TOOLS &amp; DATA</h5>
+                <h5 class="footer-col-title">DATA &amp; MEDIA</h5>
                 <ul class="footer-links-list">
-                    <li><a href="/converter/age-calculator/">Age Calculator</a></li>
-                    <li><a href="/converter/currency-converter/">Currency Converter</a></li>
+                    <li><a href="/converter/compress-image/">Image Compressor</a></li>
+                    <li><a href="/converter/ocr-to-text/">OCR Text Extractor</a></li>
                     <li><a href="/converter/time-converter/">Time Converter</a></li>
-                    <li><a href="/converter/unit-converter/">Unit Converter</a></li>
-                    <li><a href="/converter/percentage-calculator/">Percentage Calculator</a></li>
+                    <li><a href="/converter/bmi-calculator/">BMI Calculator</a></li>
+                    <li><a href="/converter/passport-photo-maker/">Passport Photo Maker</a></li>
                 </ul>
             </div>
         </div>
@@ -2489,16 +3245,18 @@
         function renderExperience() {
             document.getElementById('experienceList').innerHTML = experienceItems.map((item, idx) => `
                 <div class="entry">
-                    <div class="entry-head"><strong>Role #${idx + 1}</strong><button type="button" class="btn-danger" style="padding:0.2rem 0.5rem;font-size:0.7rem;" onclick="removeExperience(${idx})">Remove</button></div>
-                    <div class="field"><label>Job Title</label><input type="text" value="${escapeHtml(item.title)}" oninput="experienceItems[${idx}].title = this.value; updatePreview();"></div>
-                    <div class="field"><label>Company Name</label><input type="text" value="${escapeHtml(item.company)}" oninput="experienceItems[${idx}].company = this.value; updatePreview();"></div>
-                    <div class="field"><label>Dates / Duration</label><input type="text" value="${escapeHtml(item.years)}" oninput="experienceItems[${idx}].years = this.value; updatePreview();"></div>
+                    <div class="entry-head"><strong>Role #${idx + 1}</strong><button type="button" class="btn-danger" style="padding:0.25rem 0.6rem;font-size:0.75rem;" onclick="removeExperience(${idx})">Remove</button></div>
+                    <div class="form-row-grid grid-item-exp">
+                        <div class="field"><label>Job Title</label><input type="text" placeholder="e.g. Senior Software Engineer" value="${escapeHtml(item.title)}" oninput="experienceItems[${idx}].title = this.value; updatePreview();"></div>
+                        <div class="field"><label>Company Name</label><input type="text" placeholder="e.g. Google / Microsoft" value="${escapeHtml(item.company)}" oninput="experienceItems[${idx}].company = this.value; updatePreview();"></div>
+                        <div class="field"><label>Dates / Duration</label><input type="text" placeholder="e.g. 2021 - Present" value="${escapeHtml(item.years)}" oninput="experienceItems[${idx}].years = this.value; updatePreview();"></div>
+                    </div>
                     <div class="field">
-                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.25rem;">
-                            <label style="margin:0;">Key Responsibilities & Achievements</label>
-                            <button type="button" class="btn-outline" style="padding:0.18rem 0.55rem; font-size:0.72rem; border-color:#6366f1; color:#4f46e5; border-radius:6px; cursor:pointer;" onclick="openBulletEnhancer(${idx})">✨ Polish Bullets (XYZ)</button>
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.35rem;">
+                            <label style="margin:0;">Key Responsibilities & Achievements (STAR Bullets)</label>
+                            <button type="button" class="btn-outline" style="padding:0.2rem 0.6rem; font-size:0.74rem; border-color:#2563eb; color:#1d4ed8; border-radius:6px; cursor:pointer;" onclick="openBulletEnhancer(${idx})">✨ Polish Bullets (XYZ)</button>
                         </div>
-                        <textarea oninput="experienceItems[${idx}].bullets = this.value; updatePreview();">${escapeHtml(item.bullets)}</textarea>
+                        <textarea placeholder="• Spearheaded development of...&#10;• Increased performance by 40%...&#10;• Mentored 5 team members..." oninput="experienceItems[${idx}].bullets = this.value; updatePreview();">${escapeHtml(item.bullets)}</textarea>
                     </div>
                 </div>
             `).join('');
@@ -2509,10 +3267,12 @@
         function renderEducation() {
             document.getElementById('educationList').innerHTML = educationItems.map((item, idx) => `
                 <div class="entry">
-                    <div class="entry-head"><strong>Education #${idx + 1}</strong><button type="button" class="btn-danger" style="padding:0.2rem 0.5rem;font-size:0.7rem;" onclick="removeEducation(${idx})">Remove</button></div>
-                    <div class="field"><label>Degree / Certificate</label><input type="text" value="${escapeHtml(item.degree)}" oninput="educationItems[${idx}].degree = this.value; updatePreview();"></div>
-                    <div class="field"><label>School / University / College</label><input type="text" value="${escapeHtml(item.school)}" oninput="educationItems[${idx}].school = this.value; updatePreview();"></div>
-                    <div class="field"><label>Graduation Year / Duration</label><input type="text" value="${escapeHtml(item.years)}" oninput="educationItems[${idx}].years = this.value; updatePreview();"></div>
+                    <div class="entry-head"><strong>Education #${idx + 1}</strong><button type="button" class="btn-danger" style="padding:0.25rem 0.6rem;font-size:0.75rem;" onclick="removeEducation(${idx})">Remove</button></div>
+                    <div class="form-row-grid grid-item-edu">
+                        <div class="field"><label>Degree / Qualification</label><input type="text" placeholder="e.g. B.S. in Computer Science" value="${escapeHtml(item.degree)}" oninput="educationItems[${idx}].degree = this.value; updatePreview();"></div>
+                        <div class="field"><label>School / University</label><input type="text" placeholder="e.g. Stanford University" value="${escapeHtml(item.school)}" oninput="educationItems[${idx}].school = this.value; updatePreview();"></div>
+                        <div class="field"><label>Graduation Year</label><input type="text" placeholder="e.g. 2018 - 2022" value="${escapeHtml(item.years)}" oninput="educationItems[${idx}].years = this.value; updatePreview();"></div>
+                    </div>
                 </div>
             `).join('');
         }
@@ -2522,10 +3282,12 @@
         function renderCert() {
             document.getElementById('certList').innerHTML = certItems.map((item, idx) => `
                 <div class="entry">
-                    <div class="entry-head"><strong>Certification #${idx + 1}</strong><button type="button" class="btn-danger" style="padding:0.2rem 0.5rem;font-size:0.7rem;" onclick="removeCert(${idx})">Remove</button></div>
-                    <div class="field"><label>Certificate Name</label><input type="text" value="${escapeHtml(item.title)}" oninput="certItems[${idx}].title = this.value; updatePreview();"></div>
-                    <div class="field"><label>Issuing Organization</label><input type="text" value="${escapeHtml(item.issuer)}" oninput="certItems[${idx}].issuer = this.value; updatePreview();"></div>
-                    <div class="field"><label>Year</label><input type="text" value="${escapeHtml(item.year)}" oninput="certItems[${idx}].year = this.value; updatePreview();"></div>
+                    <div class="entry-head"><strong>Certification #${idx + 1}</strong><button type="button" class="btn-danger" style="padding:0.25rem 0.6rem;font-size:0.75rem;" onclick="removeCert(${idx})">Remove</button></div>
+                    <div class="form-row-grid grid-item-cert">
+                        <div class="field"><label>Certificate Name</label><input type="text" placeholder="e.g. AWS Solutions Architect" value="${escapeHtml(item.title)}" oninput="certItems[${idx}].title = this.value; updatePreview();"></div>
+                        <div class="field"><label>Issuing Organization</label><input type="text" placeholder="e.g. Amazon Web Services" value="${escapeHtml(item.issuer)}" oninput="certItems[${idx}].issuer = this.value; updatePreview();"></div>
+                        <div class="field"><label>Year</label><input type="text" placeholder="e.g. 2026" value="${escapeHtml(item.year)}" oninput="certItems[${idx}].year = this.value; updatePreview();"></div>
+                    </div>
                 </div>
             `).join('');
         }
@@ -2535,10 +3297,12 @@
         function renderAward() {
             document.getElementById('awardList').innerHTML = awardItems.map((item, idx) => `
                 <div class="entry">
-                    <div class="entry-head"><strong>Award #${idx + 1}</strong><button type="button" class="btn-danger" style="padding:0.2rem 0.5rem;font-size:0.7rem;" onclick="removeAward(${idx})">Remove</button></div>
-                    <div class="field"><label>Award Title</label><input type="text" value="${escapeHtml(item.title)}" oninput="awardItems[${idx}].title = this.value; updatePreview();"></div>
-                    <div class="field"><label>Grantor / Organization</label><input type="text" value="${escapeHtml(item.issuer)}" oninput="awardItems[${idx}].issuer = this.value; updatePreview();"></div>
-                    <div class="field"><label>Year</label><input type="text" value="${escapeHtml(item.year)}" oninput="awardItems[${idx}].year = this.value; updatePreview();"></div>
+                    <div class="entry-head"><strong>Award #${idx + 1}</strong><button type="button" class="btn-danger" style="padding:0.25rem 0.6rem;font-size:0.75rem;" onclick="removeAward(${idx})">Remove</button></div>
+                    <div class="form-row-grid grid-item-award">
+                        <div class="field"><label>Award Title</label><input type="text" placeholder="e.g. Best Innovator of the Year" value="${escapeHtml(item.title)}" oninput="awardItems[${idx}].title = this.value; updatePreview();"></div>
+                        <div class="field"><label>Grantor / Organization</label><input type="text" placeholder="e.g. Global Tech Forum" value="${escapeHtml(item.issuer)}" oninput="awardItems[${idx}].issuer = this.value; updatePreview();"></div>
+                        <div class="field"><label>Year</label><input type="text" placeholder="e.g. 2026" value="${escapeHtml(item.year)}" oninput="awardItems[${idx}].year = this.value; updatePreview();"></div>
+                    </div>
                 </div>
             `).join('');
         }
@@ -2548,10 +3312,12 @@
         function renderProject() {
             document.getElementById('projectList').innerHTML = projectItems.map((item, idx) => `
                 <div class="entry">
-                    <div class="entry-head"><strong>Project #${idx + 1}</strong><button type="button" class="btn-danger" style="padding:0.2rem 0.5rem;font-size:0.7rem;" onclick="removeProject(${idx})">Remove</button></div>
-                    <div class="field"><label>Project Name</label><input type="text" value="${escapeHtml(item.name)}" oninput="projectItems[${idx}].name = this.value; updatePreview();"></div>
-                    <div class="field"><label>Project Link / Tech Stack</label><input type="text" value="${escapeHtml(item.link || '')}" oninput="projectItems[${idx}].link = this.value; updatePreview();"></div>
-                    <div class="field"><label>Project Overview & Impact</label><textarea oninput="projectItems[${idx}].desc = this.value; updatePreview();">${escapeHtml(item.desc || '')}</textarea></div>
+                    <div class="entry-head"><strong>Project #${idx + 1}</strong><button type="button" class="btn-danger" style="padding:0.25rem 0.6rem;font-size:0.75rem;" onclick="removeProject(${idx})">Remove</button></div>
+                    <div class="form-row-grid grid-2">
+                        <div class="field"><label>Project Name</label><input type="text" placeholder="e.g. Real-Time Analytics Platform" value="${escapeHtml(item.name)}" oninput="projectItems[${idx}].name = this.value; updatePreview();"></div>
+                        <div class="field"><label>Project Link / Tech Stack</label><input type="text" placeholder="e.g. Node.js, React, Postgres | github.com/..." value="${escapeHtml(item.link || '')}" oninput="projectItems[${idx}].link = this.value; updatePreview();"></div>
+                    </div>
+                    <div class="field"><label>Project Overview & Impact</label><textarea placeholder="Architected scalable microservices handling 50k+ daily queries..." oninput="projectItems[${idx}].desc = this.value; updatePreview();">${escapeHtml(item.desc || '')}</textarea></div>
                 </div>
             `).join('');
         }
@@ -2561,16 +3327,18 @@
         function renderLang() {
             document.getElementById('langList').innerHTML = langItems.map((item, idx) => `
                 <div class="entry">
-                    <div class="entry-head"><strong>Language #${idx + 1}</strong><button type="button" class="btn-danger" style="padding:0.2rem 0.5rem;font-size:0.7rem;" onclick="removeLang(${idx})">Remove</button></div>
-                    <div class="field"><label>Language Name</label><input type="text" value="${escapeHtml(item.name)}" oninput="langItems[${idx}].name = this.value; updatePreview();"></div>
-                    <div class="field"><label>Proficiency Level</label>
-                        <select onchange="langItems[${idx}].level = this.value; updatePreview();">
-                            <option value="Native / Bilingual" ${item.level === 'Native / Bilingual' ? 'selected' : ''}>Native / Bilingual</option>
-                            <option value="Full Professional" ${item.level === 'Full Professional' ? 'selected' : ''}>Full Professional</option>
-                            <option value="Professional Working" ${item.level === 'Professional Working' ? 'selected' : ''}>Professional Working</option>
-                            <option value="Intermediate" ${item.level === 'Intermediate' ? 'selected' : ''}>Intermediate</option>
-                            <option value="Elementary" ${item.level === 'Elementary' ? 'selected' : ''}>Elementary</option>
-                        </select>
+                    <div class="entry-head"><strong>Language #${idx + 1}</strong><button type="button" class="btn-danger" style="padding:0.25rem 0.6rem;font-size:0.75rem;" onclick="removeLang(${idx})">Remove</button></div>
+                    <div class="form-row-grid grid-2">
+                        <div class="field"><label>Language Name</label><input type="text" placeholder="e.g. English, French, Spanish" value="${escapeHtml(item.name)}" oninput="langItems[${idx}].name = this.value; updatePreview();"></div>
+                        <div class="field"><label>Proficiency Level</label>
+                            <select onchange="langItems[${idx}].level = this.value; updatePreview();">
+                                <option value="Native / Bilingual" ${item.level === 'Native / Bilingual' ? 'selected' : ''}>Native / Bilingual</option>
+                                <option value="Full Professional" ${item.level === 'Full Professional' ? 'selected' : ''}>Full Professional</option>
+                                <option value="Professional Working" ${item.level === 'Professional Working' ? 'selected' : ''}>Professional Working</option>
+                                <option value="Intermediate" ${item.level === 'Intermediate' ? 'selected' : ''}>Intermediate</option>
+                                <option value="Elementary" ${item.level === 'Elementary' ? 'selected' : ''}>Elementary</option>
+                            </select>
+                        </div>
                     </div>
                 </div>
             `).join('');
@@ -2583,7 +3351,7 @@
             row.className = 'extra-link-row';
             row.style.cssText = 'display:flex; align-items:center; gap:0.35rem;';
             row.innerHTML = `
-                <input type="text" class="extra-link-input" placeholder="github.com/... or portfolio..." value="${escapeHtml(val)}" style="flex:1; height:34px; padding:0 0.65rem; font-size:0.8rem; border-radius:8px; border:1px solid #cbd5e1; background:#ffffff; color:#0f172a;" oninput="updatePreview()" aria-label="Additional Link">
+                <input type="text" class="extra-link-input" placeholder="github.com/... or portfolio..." value="${escapeHtml(val)}" style="flex:1; height:34px; padding:0 0.65rem; font-size:0.8rem; border-radius:8px; border:1.5px solid #cbd5e1; background:#ffffff; color:#0f172a;" oninput="updatePreview()" aria-label="Additional Link">
                 <button type="button" class="btn-danger" style="height:32px; width:32px; padding:0; display:inline-flex; align-items:center; justify-content:center; border-radius:6px; font-size:0.75rem; flex-shrink:0; cursor:pointer;" onclick="this.parentElement.remove(); updatePreview();" title="Remove link">🗑️</button>
             `;
             list.appendChild(row);
@@ -2766,6 +3534,55 @@
             return html;
         }
 
+        // ================= CONTACT & LINK PARSING HELPERS =================
+        function renderContactLinks(rawLinks, accentColor) {
+            if (!rawLinks || !rawLinks.trim()) return '';
+            const acc = accentColor || currentAccentColor || '#2563eb';
+            const items = rawLinks.split(/[|,\n;]+/).map(s => s.trim()).filter(Boolean);
+            if (!items.length) return '';
+
+            return items.map(item => {
+                let url = item;
+                let cleanLabel = item.replace(/^https?:\/\//i, '').replace(/^www\./i, '').replace(/\/$/, '');
+                if (!/^https?:\/\//i.test(url)) {
+                    url = 'https://' + url;
+                }
+                let icon = '🔗';
+                const lower = url.toLowerCase();
+                if (lower.includes('github.com')) icon = '🐙';
+                else if (lower.includes('linkedin.com')) icon = '💼';
+                else if (lower.includes('twitter.com') || lower.includes('x.com')) icon = '𝕏';
+                else if (lower.includes('gitlab.com')) icon = '🦊';
+                else if (lower.includes('portfolio') || lower.includes('.dev') || lower.includes('.me') || lower.includes('.io')) icon = '🌐';
+
+                return `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="resume-ext-link" style="color:${acc}; text-decoration:underline; text-underline-offset:2px; font-weight:600; cursor:pointer;" title="Open ${escapeHtml(url)}">${icon} ${escapeHtml(cleanLabel)}</a>`;
+            }).join(' <span style="color:#94a3b8; margin:0 3px;">•</span> ');
+        }
+
+        function renderContactEmail(email) {
+            if (!email || !email.trim()) return '';
+            const val = email.trim();
+            return `<a href="mailto:${escapeHtml(val)}" target="_blank" rel="noopener noreferrer" class="resume-contact-link" style="color:inherit; text-decoration:none; cursor:pointer;" title="Email ${escapeHtml(val)}">✉️ ${escapeHtml(val)}</a>`;
+        }
+
+        function renderContactPhone(phone) {
+            if (!phone || !phone.trim()) return '';
+            const val = phone.trim();
+            const num = val.replace(/[^\d+]/g, '');
+            return `<a href="tel:${escapeHtml(num)}" class="resume-contact-link" style="color:inherit; text-decoration:none; cursor:pointer;" title="Call ${escapeHtml(val)}">📞 ${escapeHtml(val)}</a>`;
+        }
+
+        function renderProjectLink(rawLink, accentColor) {
+            if (!rawLink || !rawLink.trim()) return '';
+            const acc = accentColor || currentAccentColor || '#2563eb';
+            let url = rawLink.trim();
+            let cleanLabel = url.replace(/^https?:\/\//i, '').replace(/^www\./i, '').replace(/\/$/, '');
+            if (!/^https?:\/\//i.test(url)) {
+                url = 'https://' + url;
+            }
+            return `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" class="resume-ext-link" style="font-size:0.74rem; color:${acc}; font-weight:600; text-decoration:underline; text-underline-offset:2px; cursor:pointer;" title="Visit ${escapeHtml(url)}">🔗 ${escapeHtml(cleanLabel)}</a>`;
+        }
+
         // ================= TEMPLATE RENDERERS =================
 
         // 1. Tech Matrix (Developer)
@@ -2778,10 +3595,10 @@
                         <h1 style="font-size:1.55rem; color:#ffffff; font-weight:800; margin:0 0 0.2rem; font-family:'JetBrains Mono',monospace;">${escapeHtml(data.name || 'Your Full Name')}</h1>
                         <div style="font-size:0.88rem; color:#7ee787; font-weight:600; font-family:'JetBrains Mono',monospace;">[${escapeHtml(data.targetRole || 'Software Engineer')}]</div>
                         <div style="font-size:0.75rem; color:#8b949e; margin-top:0.35rem; display:flex; gap:0.6rem; flex-wrap:wrap; font-family:'JetBrains Mono',monospace;">
-                            ${data.email ? `<span>✉️ ${escapeHtml(data.email)}</span>` : ''}
-                            ${data.phone ? `<span>📞 ${escapeHtml(data.phone)}</span>` : ''}
+                            ${data.email ? `<span>${renderContactEmail(data.email)}</span>` : ''}
+                            ${data.phone ? `<span>${renderContactPhone(data.phone)}</span>` : ''}
                             ${data.location ? `<span>📍 ${escapeHtml(data.location)}</span>` : ''}
-                            ${data.links ? `<span>🔗 ${escapeHtml(data.links)}</span>` : ''}
+                            ${data.links ? `<span>${renderContactLinks(data.links, '#7ee787')}</span>` : ''}
                         </div>
                     </div>
                 </div>
@@ -2830,7 +3647,7 @@
                             <div style="margin-bottom:0.5rem; background:#f8fafc; border:1px solid #e2e8f0; border-radius:6px; padding:0.6rem;">
                                 <div style="display:flex; justify-content:space-between; align-items:baseline;">
                                     <strong style="font-size:0.82rem; color:#0f172a; font-family:'JetBrains Mono',monospace;">📦 ${escapeHtml(p.name)}</strong>
-                                    <span style="font-size:0.72rem; color:${accent}; font-family:'JetBrains Mono',monospace;">${escapeHtml(p.link || '')}</span>
+                                    ${p.link ? renderProjectLink(p.link, accent) : ''}
                                 </div>
                                 <p style="font-size:0.78rem; color:#475569; margin:0.2rem 0 0;">${escapeHtml(p.desc)}</p>
                             </div>
@@ -2886,10 +3703,10 @@
                     <div style="border-right:1px solid #e2e8f0; padding-right:1rem;">
                         <h4 style="font-size:0.8rem; color:${accent}; text-transform:uppercase; font-weight:700; margin-bottom:0.4rem;">Contact</h4>
                         <div style="font-size:0.75rem; line-height:1.6; color:#475569; margin-bottom:1.2rem;">
-                            ${data.email ? `<div>✉️ ${escapeHtml(data.email)}</div>` : ''}
-                            ${data.phone ? `<div>📞 ${escapeHtml(data.phone)}</div>` : ''}
+                            ${data.email ? `<div>${renderContactEmail(data.email)}</div>` : ''}
+                            ${data.phone ? `<div>${renderContactPhone(data.phone)}</div>` : ''}
                             ${data.location ? `<div>📍 ${escapeHtml(data.location)}</div>` : ''}
-                            ${data.links ? `<div style="word-break:break-all;">🔗 ${escapeHtml(data.links)}</div>` : ''}
+                            ${data.links ? `<div style="word-break:break-all;">${renderContactLinks(data.links, accent)}</div>` : ''}
                         </div>
 
                         ${skillsCategories.length ? `
@@ -2960,8 +3777,12 @@
                             <div>
                                 <h4 style="font-size:0.85rem; color:${accent}; text-transform:uppercase; font-weight:800; border-bottom:1px solid #e2e8f0; padding-bottom:0.2rem; margin-bottom:0.4rem;">Projects</h4>
                                 ${data.projects.map(p => `
-                                    <div style="margin-bottom:0.4rem; font-size:0.78rem;">
-                                        <strong>${escapeHtml(p.name)}</strong>: <span style="color:#475569;">${escapeHtml(p.desc)}</span>
+                                    <div style="margin-bottom:0.45rem; font-size:0.78rem;">
+                                        <div style="display:flex; justify-content:space-between; align-items:baseline;">
+                                            <strong>${escapeHtml(p.name)}</strong>
+                                            ${p.link ? renderProjectLink(p.link, accent) : ''}
+                                        </div>
+                                        <div style="color:#475569; margin-top:0.1rem;">${escapeHtml(p.desc)}</div>
                                     </div>
                                 `).join('')}
                             </div>
@@ -2980,10 +3801,10 @@
                     <div style="font-size:0.95rem; color:${accent}; font-weight:500; margin-bottom:0.6rem;">${escapeHtml(data.targetRole || 'Professional Role')}</div>
                     
                     <div style="display:flex; gap:1rem; flex-wrap:wrap; font-size:0.75rem; color:#64748b; border-top:1px solid #0f172a; border-bottom:1px solid #e2e8f0; padding:0.4rem 0;">
-                        ${data.email ? `<span>${escapeHtml(data.email)}</span>` : ''}
-                        ${data.phone ? `<span>/</span><span>${escapeHtml(data.phone)}</span>` : ''}
-                        ${data.location ? `<span>/</span><span>${escapeHtml(data.location)}</span>` : ''}
-                        ${data.links ? `<span>/</span><span>${escapeHtml(data.links)}</span>` : ''}
+                        ${data.email ? `<span>${renderContactEmail(data.email)}</span>` : ''}
+                        ${data.phone ? `<span>/</span><span>${renderContactPhone(data.phone)}</span>` : ''}
+                        ${data.location ? `<span>/</span><span>📍 ${escapeHtml(data.location)}</span>` : ''}
+                        ${data.links ? `<span>/</span><span>${renderContactLinks(data.links, accent)}</span>` : ''}
                     </div>
                 </div>
 
@@ -3034,7 +3855,15 @@
                         ${data.projects.length ? `
                             <div>
                                 <div style="font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:#0f172a; margin-bottom:0.4rem;">Projects</div>
-                                ${data.projects.map(p => `<div style="font-size:0.75rem; margin-bottom:0.3rem;"><strong>${escapeHtml(p.name)}</strong>: <span style="color:#64748b;">${escapeHtml(p.desc)}</span></div>`).join('')}
+                                ${data.projects.map(p => `
+                                    <div style="font-size:0.75rem; margin-bottom:0.35rem;">
+                                        <div style="display:flex; justify-content:space-between; align-items:baseline;">
+                                            <strong>${escapeHtml(p.name)}</strong>
+                                            ${p.link ? renderProjectLink(p.link, accent) : ''}
+                                        </div>
+                                        <span style="color:#64748b;">${escapeHtml(p.desc)}</span>
+                                    </div>
+                                `).join('')}
                             </div>
                         ` : ''}
                         ${data.certifications.length ? `
@@ -3089,8 +3918,11 @@
                             <div>
                                 <h3 style="font-size:0.9rem; color:${accent}; font-weight:800; border-bottom:1px solid #e2e8f0; padding-bottom:0.2rem; margin-bottom:0.5rem;">Key Projects</h3>
                                 ${data.projects.map(p => `
-                                    <div style="margin-bottom:0.5rem;">
-                                        <strong style="font-size:0.8rem; color:#0f172a;">${escapeHtml(p.name)}</strong>
+                                    <div style="margin-bottom:0.55rem;">
+                                        <div style="display:flex; justify-content:space-between; align-items:baseline;">
+                                            <strong style="font-size:0.8rem; color:#0f172a;">${escapeHtml(p.name)}</strong>
+                                            ${p.link ? renderProjectLink(p.link, accent) : ''}
+                                        </div>
                                         <p style="font-size:0.76rem; color:#475569; margin:0.15rem 0 0;">${escapeHtml(p.desc)}</p>
                                     </div>
                                 `).join('')}
@@ -3103,10 +3935,10 @@
                         <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:0.8rem; margin-bottom:1.1rem;">
                             <strong style="font-size:0.82rem; color:#0f172a; display:block; margin-bottom:0.4rem;">Contact Information</strong>
                             <div style="font-size:0.75rem; line-height:1.6; color:#475569;">
-                                ${data.email ? `<div>✉️ ${escapeHtml(data.email)}</div>` : ''}
-                                ${data.phone ? `<div>📞 ${escapeHtml(data.phone)}</div>` : ''}
+                                ${data.email ? `<div>${renderContactEmail(data.email)}</div>` : ''}
+                                ${data.phone ? `<div>${renderContactPhone(data.phone)}</div>` : ''}
                                 ${data.location ? `<div>📍 ${escapeHtml(data.location)}</div>` : ''}
-                                ${data.links ? `<div style="word-break:break-all;">🔗 ${escapeHtml(data.links)}</div>` : ''}
+                                ${data.links ? `<div style="word-break:break-all;">${renderContactLinks(data.links, accent)}</div>` : ''}
                             </div>
                         </div>
 
@@ -3155,10 +3987,10 @@
                     <h1 style="font-size:1.55rem; color:#0f172a; font-weight:800; margin:0 0 0.15rem;">${escapeHtml(data.name || 'Your Full Name')}</h1>
                     <div style="font-size:0.86rem; color:${accent}; font-weight:700; margin-bottom:0.25rem;">${escapeHtml(data.targetRole || 'Target Role / Title')}</div>
                     <div style="font-size:0.74rem; color:#475569; display:flex; justify-content:center; gap:0.6rem; flex-wrap:wrap;">
-                        ${data.email ? `<span>✉️ ${escapeHtml(data.email)}</span>` : ''}
-                        ${data.phone ? `<span>📞 ${escapeHtml(data.phone)}</span>` : ''}
+                        ${data.email ? `<span>${renderContactEmail(data.email)}</span>` : ''}
+                        ${data.phone ? `<span>${renderContactPhone(data.phone)}</span>` : ''}
                         ${data.location ? `<span>📍 ${escapeHtml(data.location)}</span>` : ''}
-                        ${data.links ? `<span>🔗 ${escapeHtml(data.links)}</span>` : ''}
+                        ${data.links ? `<span>${renderContactLinks(data.links, accent)}</span>` : ''}
                     </div>
                 </div>
 
@@ -3195,7 +4027,11 @@
                         <h3 style="font-size:0.88rem; color:${accent}; text-transform:uppercase; font-weight:800; border-bottom:1px solid #e2e8f0; padding-bottom:0.1rem; margin-bottom:0.3rem;">Academic &amp; Personal Projects</h3>
                         ${data.projects.map(p => `
                             <div style="margin-bottom:0.35rem; font-size:0.76rem;">
-                                <strong style="color:#0f172a;">${escapeHtml(p.name)}</strong>: <span style="color:#475569;">${escapeHtml(p.desc)}</span>
+                                <div style="display:flex; justify-content:space-between; align-items:baseline;">
+                                    <strong style="color:#0f172a;">${escapeHtml(p.name)}</strong>
+                                    ${p.link ? renderProjectLink(p.link, accent) : ''}
+                                </div>
+                                <span style="color:#475569;">${escapeHtml(p.desc)}</span>
                             </div>
                         `).join('')}
                     </div>
@@ -3237,10 +4073,10 @@
                         
                         <div style="margin-bottom:1.2rem; font-size:0.75rem; line-height:1.6; color:#cbd5e1;">
                             <h4 style="color:${accent}; font-size:0.8rem; border-bottom:1px solid #334155; padding-bottom:0.2rem; margin-bottom:0.5rem;">CONTACT</h4>
-                            ${data.email ? `<div>✉️ ${escapeHtml(data.email)}</div>` : ''}
-                            ${data.phone ? `<div>📞 ${escapeHtml(data.phone)}</div>` : ''}
+                            ${data.email ? `<div>${renderContactEmail(data.email)}</div>` : ''}
+                            ${data.phone ? `<div>${renderContactPhone(data.phone)}</div>` : ''}
                             ${data.location ? `<div>📍 ${escapeHtml(data.location)}</div>` : ''}
-                            ${data.links ? `<div style="word-break:break-all;">🔗 ${escapeHtml(data.links)}</div>` : ''}
+                            ${data.links ? `<div style="word-break:break-all;">${renderContactLinks(data.links, '#38bdf8')}</div>` : ''}
                         </div>
 
                         ${renderSidebarSkillsSection(skillsCategories, accent)}
@@ -3301,7 +4137,10 @@
                                 <h3 style="font-size:0.95rem; color:#0f172a; border-bottom:2px solid #0f172a; padding-bottom:0.2rem; margin-bottom:0.5rem;">PROJECTS</h3>
                                 ${data.projects.map(p => `
                                     <div style="margin-bottom:0.5rem;">
-                                        <strong style="font-size:0.82rem; color:#0f172a;">${escapeHtml(p.name)}</strong>
+                                        <div style="display:flex; justify-content:space-between; align-items:baseline;">
+                                            <strong style="font-size:0.82rem; color:#0f172a;">${escapeHtml(p.name)}</strong>
+                                            ${p.link ? renderProjectLink(p.link, accent) : ''}
+                                        </div>
                                         <p style="font-size:0.75rem; color:#334155; margin-top:0.1rem;">${escapeHtml(p.desc)}</p>
                                     </div>
                                 `).join('')}
@@ -3343,10 +4182,17 @@
             // Apply Paper Color & Dimensions
             preview.style.backgroundColor = currentPaperColor;
             if (currentOrientation === 'landscape') {
-                preview.style.maxWidth = '1050px';
                 preview.style.minHeight = currentPageFormat === 'a4' ? '740px' : '810px';
+                if (window.innerWidth <= 900) {
+                    preview.style.minWidth = '780px';
+                    preview.style.maxWidth = 'none';
+                } else {
+                    preview.style.minWidth = 'auto';
+                    preview.style.maxWidth = '100%';
+                }
             } else {
-                preview.style.maxWidth = '800px';
+                preview.style.minWidth = 'auto';
+                preview.style.maxWidth = '100%';
                 preview.style.minHeight = currentPageFormat === 'a4' ? '1050px' : '980px';
             }
 
@@ -3403,10 +4249,10 @@
                         <div style="font-size:0.95rem; color:${selectedTemplate === 'photo-exec' ? '#94a3b8' : (selectedTemplate === 'creative-grad' ? '#e0e7ff' : accent)}; font-weight:600;">${escapeHtml(data.targetRole || 'Target Job Title')}</div>
                         
                         <div style="font-size:0.75rem; color:${selectedTemplate === 'photo-exec' ? '#cbd5e1' : (selectedTemplate === 'creative-grad' ? '#f1f5f9' : '#475569')}; margin-top:0.4rem; display:flex; gap:0.8rem; flex-wrap:wrap; ${selectedTemplate === 'classic' ? 'justify-content:center;' : ''}">
-                            ${data.email ? `<span>✉️ ${escapeHtml(data.email)}</span>` : ''}
-                            ${data.phone ? `<span>📞 ${escapeHtml(data.phone)}</span>` : ''}
+                            ${data.email ? `<span>${renderContactEmail(data.email)}</span>` : ''}
+                            ${data.phone ? `<span>${renderContactPhone(data.phone)}</span>` : ''}
                             ${data.location ? `<span>📍 ${escapeHtml(data.location)}</span>` : ''}
-                            ${data.links ? `<span>🔗 ${escapeHtml(data.links)}</span>` : ''}
+                            ${data.links ? `<span>${renderContactLinks(data.links, selectedTemplate === 'creative-grad' ? '#38bdf8' : accent)}</span>` : ''}
                         </div>
                     </div>
                 </div>
@@ -3455,7 +4301,7 @@
                             <div style="margin-bottom:0.45rem;">
                                 <div style="display:flex; justify-content:space-between; align-items:baseline;">
                                     <strong style="font-size:0.82rem; color:#0f172a;">${escapeHtml(p.name)}</strong>
-                                    ${p.link ? `<span style="font-size:0.72rem; color:${accent};">${escapeHtml(p.link)}</span>` : ''}
+                                    ${p.link ? renderProjectLink(p.link, accent) : ''}
                                 </div>
                                 <p style="font-size:0.78rem; color:#475569; margin-top:0.15rem;">${escapeHtml(p.desc)}</p>
                             </div>
@@ -3504,11 +4350,20 @@
             const name = document.getElementById('name').value || 'resume';
             const filename = `${name.replace(/\s+/g, '-').toLowerCase()}-cv.pdf`;
 
+            // Temporarily hide on-screen guide lines and page tags during PDF rendering
+            const screenGuideElements = preview.querySelectorAll('.page-break-line, .page-number-tag, .page-break-marker');
+            screenGuideElements.forEach(el => el.style.display = 'none');
+
+            const restoreGuides = () => {
+                screenGuideElements.forEach(el => el.style.display = '');
+            };
+
             if (typeof html2pdf !== 'undefined') {
                 const opt = {
-                    margin: [0.3, 0.4, 0.3, 0.4],
+                    margin: [0.3, 0.4, 0.35, 0.4],
                     filename: filename,
                     image: { type: 'jpeg', quality: 0.98 },
+                    enableLinks: true,
                     html2canvas: {
                         scale: 2,
                         useCORS: true,
@@ -3519,10 +4374,27 @@
                     pagebreak: { mode: ['avoid-all', 'css', 'legacy'] }
                 };
 
-                html2pdf().set(opt).from(preview).save().catch(_err => {
+                html2pdf().set(opt).from(preview).toPdf().get('pdf').then(function(pdf) {
+                    try {
+                        const totalPages = pdf.internal.getNumberOfPages();
+                        for (let i = 1; i <= totalPages; i++) {
+                            pdf.setPage(i);
+                            pdf.setFontSize(8.5);
+                            pdf.setTextColor(148, 163, 184); // subtle slate-400
+                            const pageWidth = typeof pdf.internal.pageSize.getWidth === 'function' ? pdf.internal.pageSize.getWidth() : pdf.internal.pageSize.width;
+                            const pageHeight = typeof pdf.internal.pageSize.getHeight === 'function' ? pdf.internal.pageSize.getHeight() : pdf.internal.pageSize.height;
+                            const pageText = `Page ${i}`;
+                            pdf.text(pageText, pageWidth - 0.45, pageHeight - 0.22, { align: 'right' });
+                        }
+                    } catch (e) {
+                        console.warn('PDF page numbering hook fallback:', e);
+                    }
+                }).save().then(restoreGuides).catch(_err => {
+                    restoreGuides();
                     window.print();
                 });
             } else {
+                restoreGuides();
                 window.print();
             }
         }
@@ -3753,30 +4625,56 @@
             const preview = document.getElementById('preview');
             if (!preview) return;
 
-            // Remove existing marker
-            const oldMarker = preview.querySelector('.page-break-marker');
-            if (oldMarker) oldMarker.remove();
+            // Remove previous indicators & tags
+            preview.querySelectorAll('.page-break-line, .page-number-tag, .page-break-marker').forEach(el => el.remove());
 
             const pageH = calculatePageHeight();
             const contentH = preview.scrollHeight;
             const pageBadge = document.getElementById('pageCountBadge');
 
-            if (contentH > pageH + 35) {
-                const pages = Math.ceil(contentH / pageH);
+            if (contentH > pageH + 25) {
+                const pages = Math.max(2, Math.ceil(contentH / pageH));
                 const p2Percent = Math.min(100, Math.round(((contentH - pageH) / pageH) * 100));
                 if (pageBadge) {
-                    pageBadge.innerHTML = `⚠️ ${pages} Pages (P2: ~${p2Percent}% filled)`;
-                    pageBadge.style.background = 'rgba(245, 158, 11, 0.15)';
-                    pageBadge.style.color = '#f59e0b';
-                    pageBadge.style.borderColor = 'rgba(245, 158, 11, 0.3)';
+                    pageBadge.innerHTML = `📄 ${pages} Pages (${currentPageFormat.toUpperCase()} • P2 ~${p2Percent}%)`;
+                    pageBadge.style.background = 'rgba(37, 99, 235, 0.1)';
+                    pageBadge.style.color = '#2563eb';
+                    pageBadge.style.borderColor = 'rgba(37, 99, 235, 0.25)';
                 }
 
-                // Add visual dashed line
-                const marker = document.createElement('div');
-                marker.className = 'page-break-marker';
-                marker.style.top = `${pageH}px`;
-                marker.innerHTML = `<span class="page-break-tag">✂️ Page 1 End (${currentPageFormat.toUpperCase()}) • Page 2 Starts Below</span>`;
-                preview.appendChild(marker);
+                // Page 1 number at bottom-right corner of Page 1
+                const p1Tag = document.createElement('div');
+                p1Tag.className = 'page-number-tag';
+                p1Tag.innerText = 'Page 1';
+                p1Tag.style.top = `${pageH - 28}px`;
+                p1Tag.style.right = '20px';
+                preview.appendChild(p1Tag);
+
+                // Subtle dashed hairline sheet divider (clean, no text cut)
+                const divider = document.createElement('div');
+                divider.className = 'page-break-line';
+                divider.style.top = `${pageH}px`;
+                preview.appendChild(divider);
+
+                // Subsequent pages numbering
+                for (let p = 2; p <= pages; p++) {
+                    const pTag = document.createElement('div');
+                    pTag.className = 'page-number-tag';
+                    pTag.innerText = `Page ${p}`;
+                    if (p === pages) {
+                        pTag.style.bottom = '12px';
+                        pTag.style.right = '20px';
+                    } else {
+                        pTag.style.top = `${(p * pageH) - 28}px`;
+                        pTag.style.right = '20px';
+
+                        const nextDivider = document.createElement('div');
+                        nextDivider.className = 'page-break-line';
+                        nextDivider.style.top = `${p * pageH}px`;
+                        preview.appendChild(nextDivider);
+                    }
+                    preview.appendChild(pTag);
+                }
             } else {
                 if (pageBadge) {
                     pageBadge.innerHTML = `📄 1 Page (${currentPageFormat.toUpperCase()} Fit ✅)`;
@@ -3784,6 +4682,14 @@
                     pageBadge.style.color = '#10b981';
                     pageBadge.style.borderColor = 'rgba(16, 185, 129, 0.3)';
                 }
+
+                // Single page number at bottom-right corner
+                const singlePageTag = document.createElement('div');
+                singlePageTag.className = 'page-number-tag';
+                singlePageTag.innerText = 'Page 1';
+                singlePageTag.style.bottom = '12px';
+                singlePageTag.style.right = '20px';
+                preview.appendChild(singlePageTag);
             }
         }
 

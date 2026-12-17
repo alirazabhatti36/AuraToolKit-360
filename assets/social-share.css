@@ -1,29 +1,27 @@
-/* AuraToolkit360 - Modern Social Share Widget (Light Theme Matching Site Design) */
+/* ============================================================================
+   AuraToolkit360 — Modern Social Sharing & Recommendation Tabs
+   Graphite & Copper Design System (Professional, Minimal, Refined)
+   ============================================================================ */
+
 .aura-share-card {
-    background: #ffffff;
-    border: 1.5px solid var(--border-card, #e2e8f0);
-    border-radius: 20px;
-    padding: 1.6rem 2rem;
-    margin: 2.5rem 0;
-    box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.06), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
-    position: relative;
-    overflow: hidden;
-    transition: box-shadow 0.25s ease, border-color 0.25s ease;
+    background: #FFFFFF !important;
+    border: 1px solid #E3DED7 !important;
+    border-radius: 14px !important;
+    padding: 1.75rem 2rem !important;
+    margin: 2.5rem 0 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03) !important;
+    position: relative !important;
+    overflow: hidden !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
 }
 
 .aura-share-card:hover {
-    border-color: #cbd5e1;
-    box-shadow: 0 8px 30px -4px rgba(15, 23, 42, 0.08), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
+    border-color: #C47D52 !important;
+    box-shadow: 0 4px 16px rgba(196, 125, 82, 0.08) !important;
 }
 
 .aura-share-card::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 3px;
-    background: linear-gradient(90deg, #0ea5e9, #3b82f6, #6366f1, #10b981);
+    display: none !important;
 }
 
 .aura-share-header {
@@ -32,36 +30,36 @@
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 0.75rem;
-    margin-bottom: 1.35rem;
+    margin-bottom: 1.25rem;
 }
 
 .aura-share-badge {
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    font-size: 0.76rem;
-    font-weight: 800;
+    font-size: 0.74rem;
+    font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: #1d4ed8;
-    background: #eff6ff;
-    border: 1px solid #bfdbfe;
-    padding: 0.32rem 0.8rem;
+    letter-spacing: 0.05em;
+    color: #1D4ED8;
+    background: #EFF6FF;
+    border: 1px solid #BFDBFE;
+    padding: 0.25rem 0.85rem;
     border-radius: 9999px;
 }
 
 .aura-share-title {
-    font-size: 1.15rem;
-    font-weight: 800;
-    color: #0f172a;
-    margin: 0.45rem 0 0.25rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #22252B;
+    margin: 0.5rem 0 0.25rem;
     line-height: 1.35;
-    letter-spacing: -0.3px;
+    letter-spacing: -0.2px;
 }
 
 .aura-share-subtitle {
     font-size: 0.9rem;
-    color: #475569;
+    color: #68666A;
     margin: 0;
     line-height: 1.55;
     font-weight: 500;
@@ -82,20 +80,20 @@
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
-    gap: 0.55rem !important;
-    padding: 0.55rem 1.25rem !important;
+    gap: 0.6rem !important;
+    padding: 0.55rem 1.35rem !important;
     font-size: 0.88rem !important;
-    font-weight: 700 !important;
-    border-radius: 12px !important;
-    border: 1.5px solid transparent !important;
+    font-weight: 600 !important;
+    border-radius: 10px !important;
     cursor: pointer !important;
     text-decoration: none !important;
-    transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
     white-space: nowrap !important;
     user-select: none !important;
     font-family: inherit !important;
     margin: 0 !important;
     box-sizing: border-box !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02) !important;
 }
 
 .aura-btn-share svg {
@@ -103,85 +101,111 @@
     transition: transform 0.2s ease;
 }
 
-.aura-btn-share:hover svg {
-    transform: scale(1.12);
-}
-
-/* WhatsApp */
+/* WhatsApp Tab */
 .aura-btn-whatsapp {
-    background: #ecfdf5 !important;
+    background: #ECFDF5 !important;
+    border: 1px solid #A7F3D0 !important;
     color: #047857 !important;
-    border-color: #a7f3d0 !important;
+}
+.aura-btn-whatsapp svg {
+    color: #047857 !important;
 }
 .aura-btn-whatsapp:hover {
-    background: #10b981 !important;
-    color: #ffffff !important;
-    border-color: #10b981 !important;
+    background: #D1FAE5 !important;
+    border-color: #059669 !important;
+    color: #065F46 !important;
     transform: translateY(-2px) !important;
-    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.35) !important;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.15) !important;
+}
+.aura-btn-whatsapp:hover svg {
+    color: #059669 !important;
+    transform: scale(1.1);
 }
 
-/* LinkedIn */
+/* LinkedIn Tab */
 .aura-btn-linkedin {
-    background: #eff6ff !important;
-    color: #0284c7 !important;
-    border-color: #bfdbfe !important;
+    background: #EFF6FF !important;
+    border: 1px solid #BFDBFE !important;
+    color: #1D4ED8 !important;
+}
+.aura-btn-linkedin svg {
+    color: #1D4ED8 !important;
 }
 .aura-btn-linkedin:hover {
-    background: #0a66c2 !important;
-    color: #ffffff !important;
-    border-color: #0a66c2 !important;
+    background: #DBEAFE !important;
+    border-color: #2563EB !important;
+    color: #1E40AF !important;
     transform: translateY(-2px) !important;
-    box-shadow: 0 6px 16px rgba(10, 102, 194, 0.35) !important;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15) !important;
+}
+.aura-btn-linkedin:hover svg {
+    color: #2563EB !important;
+    transform: scale(1.1);
 }
 
-/* Twitter / X */
+/* Twitter / X Tab */
 .aura-btn-twitter {
-    background: #f8fafc !important;
-    color: #0f172a !important;
-    border-color: #cbd5e1 !important;
+    background: #FFFFFF !important;
+    border: 1px solid #CBD5E1 !important;
+    color: #0F172A !important;
+}
+.aura-btn-twitter svg {
+    color: #0F172A !important;
 }
 .aura-btn-twitter:hover {
-    background: #0f172a !important;
-    color: #ffffff !important;
-    border-color: #0f172a !important;
+    background: #F8FAFC !important;
+    border-color: #0F172A !important;
+    color: #0F172A !important;
     transform: translateY(-2px) !important;
-    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.25) !important;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12) !important;
+}
+.aura-btn-twitter:hover svg {
+    color: #0F172A !important;
+    transform: scale(1.1);
 }
 
-/* Copy Link */
+/* Copy Link Tab */
 .aura-btn-copy {
-    background: #f5f3ff !important;
-    color: #6d28d9 !important;
-    border-color: #ddd6fe !important;
+    background: #FAF5FF !important;
+    border: 1px solid #E9D5FF !important;
+    color: #7C3AED !important;
+}
+.aura-btn-copy svg {
+    color: #7C3AED !important;
 }
 .aura-btn-copy:hover {
-    background: #7c3aed !important;
-    color: #ffffff !important;
-    border-color: #7c3aed !important;
+    background: #F3E8FF !important;
+    border-color: #9333EA !important;
+    color: #6B21A8 !important;
     transform: translateY(-2px) !important;
-    box-shadow: 0 6px 16px rgba(124, 58, 237, 0.35) !important;
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.15) !important;
+}
+.aura-btn-copy:hover svg {
+    color: #9333EA !important;
+    transform: scale(1.1);
 }
 
 .aura-btn-copy.copied {
-    background: #059669 !important;
-    color: #ffffff !important;
-    border-color: #059669 !important;
-    box-shadow: 0 6px 16px rgba(5, 150, 105, 0.35) !important;
+    background: #267653 !important;
+    color: #FFFFFF !important;
+    border-color: #267653 !important;
+    box-shadow: 0 4px 12px rgba(38, 118, 83, 0.2) !important;
+}
+.aura-btn-copy.copied svg {
+    color: #FFFFFF !important;
 }
 
 /* Mobile Responsive */
 @media (max-width: 640px) {
     .aura-share-card {
-        padding: 1.3rem 1.1rem;
-        margin: 1.75rem 0;
-        border-radius: 16px;
+        padding: 1.35rem 1.15rem !important;
+        margin: 1.75rem 0 !important;
     }
     .aura-share-title {
-        font-size: 1.02rem;
+        font-size: 1.05rem !important;
     }
     .aura-share-subtitle {
-        font-size: 0.84rem;
+        font-size: 0.85rem !important;
     }
     .aura-share-buttons {
         display: grid;

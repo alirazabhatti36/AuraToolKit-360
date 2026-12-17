@@ -3,19 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-    <title>AuraToolkit360 | Free Online File Converter, ATS Resume Builder & HR Tools</title>
-    <meta name="description" content="Free online file converter, ATS resume builder, ATS score checker, and bulk HR candidate screening. Convert files, create ATS resumes, and screen candidates privately in your browser.">
-    <meta name="keywords" content="AuraToolkit360, file converter, PDF to Word, Word to PDF, merge PDF, compress PDF, resume builder, photo resume, ATS score checker, HR screening helper, free online tools">
+    <title>Free Online File Converter & ATS Resume Builder | AuraToolkit360</title>
+    <meta name="description" content="Convert PDF to Word, Word to PDF, build ATS-friendly resumes, scan CV match scores, and screen candidates privately in your browser. 100% free, no sign-up.">
+    <meta name="keywords" content="convert pdf to word free, free online file converter, ats resume builder free, resume score checker, bulk resume screener, merge pdf online, AuraToolkit360">
     <meta name="author" content="AuraToolkit360">
-    <meta name="theme-color" content="#0f172a">
+    <meta name="theme-color" content="#f8fafc">
     <meta name="robots" content="index,follow,max-image-preview:large">
     <link rel="canonical" href="https://auratoolkit360.com/">
+    <link rel="alternate" hreflang="x-default" href="https://auratoolkit360.com/">
+    <link rel="alternate" hreflang="en" href="https://auratoolkit360.com/">
+    <link rel="alternate" hreflang="es" href="https://auratoolkit360.com/es/">
+    <link rel="alternate" hreflang="fr" href="https://auratoolkit360.com/fr/">
+    <link rel="alternate" hreflang="de" href="https://auratoolkit360.com/de/">
+    <link rel="alternate" hreflang="pt" href="https://auratoolkit360.com/pt/">
+    <link rel="alternate" hreflang="ar" href="https://auratoolkit360.com/ar/">
+
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="AuraToolkit360">
-    <meta property="og:title" content="AuraToolkit360 | All-in-One Toolkit for Files, Resumes & HR">
-    <meta property="og:description" content="Convert files, build ATS-friendly resumes, check your resume score and screen candidates — all in your browser. No uploads. No sign-up. 100% private.">
+    <meta property="og:title" content="Free Online File Converter & ATS Resume Builder | AuraToolkit360">
+    <meta property="og:description" content="Convert PDF to Word, Word to PDF, build ATS-friendly resumes, scan CV match scores, and screen candidates privately in your browser. 100% free, no sign-up.">
     <meta property="og:url" content="https://auratoolkit360.com/">
     <meta property="og:locale" content="en_US">
     <meta property="og:image" content="https://auratoolkit360.com/assets/og-image.png">
@@ -27,15 +35,20 @@
     
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="AuraToolkit360 | All-in-One Toolkit for Files, Resumes & HR">
-    <meta name="twitter:description" content="Free file conversion, resume builder, ATS check, and HR screening. 100% private browser processing.">
+    <meta name="twitter:title" content="Free Online File Converter & ATS Resume Builder | AuraToolkit360">
+    <meta name="twitter:description" content="Convert PDF to Word, Word to PDF, build ATS-friendly resumes, scan CV match scores, and screen candidates privately in your browser. 100% free, no sign-up.">
     <meta name="twitter:image" content="https://auratoolkit360.com/assets/og-image.png">
     <meta name="twitter:image:alt" content="AuraToolkit360 | Free Online File Converter, ATS Resume Builder & HR Tools">
     
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/social-share.css">
+    <script defer src="/assets/social-share.js"></script>
     
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
@@ -50,7 +63,7 @@
             "price": "0.00",
             "priceCurrency": "USD"
         },
-        "description": "AuraToolkit360 is a free, privacy-first online toolkit featuring 30+ file conversion tools, ATS resume score checker, 7 professional resume builder templates, and bulk HR candidate screening.",
+        "description": "AuraToolkit360 is a free, privacy-first online toolkit featuring 40+ in-browser file converters & math calculators, ATS resume score checker, 12 ATS resume builder templates, cover letter builder, and bulk HR candidate screening.",
         "url": "https://auratoolkit360.com/",
         "author": {
             "@type": "Organization",
@@ -60,20 +73,78 @@
     </script>
     
     <style>
+        :root {
+            --bg-base: #f1f5f9;
+            --bg-card: #ffffff;
+            --bg-card-hover: #f1f5f9;
+            --border-card: #cbd5e1;
+            --border-highlight: #2563eb;
+            --accent-cyan: #1d4ed8;
+            --accent-purple: #1e40af;
+            --accent-magenta: #2563eb;
+            --accent-green: #047857;
+            --accent-blue: #2563eb;
+            --accent-orange: #d97706;
+            --text-primary: #0f172a;
+            --text-secondary: #1e293b;
+            --text-muted: #475569;
+        }
+
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { overflow-x: clip; scroll-behavior: smooth; }
-        body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background: #0f172a; min-height: 100vh; color: #f8fafc; display: flex; flex-direction: column; line-height: 1.6; overflow-x: clip; position: relative; }
+        body {
+            font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-base);
+            color: var(--text-primary);
+            min-height: 100vh;
+            line-height: 1.6;
+            overflow-x: clip;
+            position: relative;
+            padding-top: 0;
+            margin: 0;
+        }
         
-        /* Ambient Gradient Orbs */
-        body::before { content: ''; position: fixed; top: -10%; left: -10%; width: 50vw; height: 50vw; background: radial-gradient(circle, rgba(99,102,241,0.15) 0%, rgba(15,23,42,0) 70%); z-index: -1; pointer-events: none; }
-        body::after { content: ''; position: fixed; bottom: -10%; right: -10%; width: 50vw; height: 50vw; background: radial-gradient(circle, rgba(168,85,247,0.15) 0%, rgba(15,23,42,0) 70%); z-index: -1; pointer-events: none; }
+        /* Ambient Aurora Glow Background Effects */
+        .ambient-glow-top-left {
+            position: fixed;
+            top: -150px;
+            left: -150px;
+            width: 650px;
+            height: 650px;
+            background: radial-gradient(circle, rgba(56, 189, 248, 0.12) 0%, rgba(99, 102, 241, 0.08) 45%, transparent 70%);
+            z-index: -1;
+            pointer-events: none;
+            filter: blur(40px);
+        }
+        .ambient-glow-top-right {
+            position: fixed;
+            top: -100px;
+            right: -100px;
+            width: 700px;
+            height: 700px;
+            background: radial-gradient(circle, rgba(168, 85, 247, 0.14) 0%, rgba(217, 70, 239, 0.06) 50%, transparent 70%);
+            z-index: -1;
+            pointer-events: none;
+            filter: blur(50px);
+        }
+        .ambient-glow-mid {
+            position: absolute;
+            top: 45%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 850px;
+            height: 850px;
+            background: radial-gradient(circle, rgba(99, 102, 241, 0.06) 0%, transparent 65%);
+            z-index: -1;
+            pointer-events: none;
+        }
 
-        /* Scrollbar */
-        ::-webkit-scrollbar { width: 6px; }
-        ::-webkit-scrollbar-track { background: rgba(15,23,42,0.8); }
-        ::-webkit-scrollbar-thumb { background: rgba(99,102,241,0.4); border-radius: 10px; }
-        ::-webkit-scrollbar-thumb:hover { background: rgba(99,102,241,0.7); }
-        
+        /* Modern Scrollbar */
+        ::-webkit-scrollbar { width: 7px; height: 7px; }
+        ::-webkit-scrollbar-track { background: #0b0f19; }
+        ::-webkit-scrollbar-thumb { background: rgba(99, 102, 241, 0.35); border-radius: 999px; }
+        ::-webkit-scrollbar-thumb:hover { background: rgba(99, 102, 241, 0.65); }
+
                         /* ===== NAVBAR ===== */
         .navbar {
             background: rgba(11, 15, 25, 0.88);
@@ -81,7 +152,7 @@
             -webkit-backdrop-filter: blur(20px);
             padding: 0.65rem 1.5rem;
             border-bottom: 1px solid var(--border-card);
-            position: fixed !important;
+            position: sticky !important;
             top: 0; left: 0; right: 0;
             width: 100%;
             max-width: 100vw;
@@ -297,626 +368,1982 @@
             .navbar { padding: 0.55rem 0.85rem !important; }
         }
 
-/* ===== HERO HERO SECTION (SPLIT 2-COLUMN) ===== */
-        .hero-section { max-width: 1400px; margin: 0 auto; padding: 2.5rem 1.5rem 2rem; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 2.5rem; align-items: center; }
-        @media(max-width: 992px) { .hero-section { grid-template-columns: 1fr; text-align: center; } }
-        
-        .hero-left .pill-badge { display: inline-flex; align-items: center; gap: 0.4rem; background: rgba(16, 185, 129, 0.12); color: #34d399; padding: 0.35rem 1.1rem; border-radius: 999px; font-size: 0.8rem; font-weight: 700; border: 1px solid rgba(16, 185, 129, 0.25); margin-bottom: 1.2rem; }
-        .hero-left h1 { font-size: 3rem; font-weight: 900; line-height: 1.15; letter-spacing: -1px; margin-bottom: 1rem; color: #ffffff; }
-        @media(max-width: 768px) { .hero-left h1 { font-size: 2.2rem; } }
-        .txt-blue { background: linear-gradient(135deg, #38bdf8, #2563eb); -webkit-background-clip: text; background-clip: text; color: transparent; }
-        .txt-purple { background: linear-gradient(135deg, #c084fc, #7c3aed); -webkit-background-clip: text; background-clip: text; color: transparent; }
-        .txt-indigo { background: linear-gradient(135deg, #818cf8, #4f46e5); -webkit-background-clip: text; background-clip: text; color: transparent; }
-        
-        .hero-left p { font-size: 1.05rem; color: #94a3b8; line-height: 1.6; margin-bottom: 1.5rem; max-width: 600px; }
-        @media(max-width: 992px) { .hero-left p { margin-left: auto; margin-right: auto; } }
+/* MAIN CONTAINER */
+        .site-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 1.5rem 1.5rem 4rem;
+        }
 
-        .hero-features-row { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.8rem; }
-        @media(max-width: 992px) { .hero-features-row { justify-content: center; } }
-        .hero-feature-pill { display: flex; align-items: center; gap: 0.4rem; font-size: 0.82rem; color: #cbd5e1; font-weight: 500; background: rgba(30, 41, 59, 0.6); padding: 0.35rem 0.85rem; border-radius: 10px; border: 1px solid rgba(255,255,255,0.06); }
-        
-        .hero-cta-group { display: flex; gap: 0.9rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
-        @media(max-width: 992px) { .hero-cta-group { justify-content: center; } }
-        
-        .btn-hero-primary { background: linear-gradient(135deg, #4f46e5, #7c3aed); color: white; padding: 0.85rem 1.8rem; border-radius: 14px; font-size: 0.95rem; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; box-shadow: 0 8px 25px rgba(124,58,237,0.35); transition: all 0.3s; }
-        .btn-hero-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(124,58,237,0.5); }
-        
-        .btn-hero-outline { background: rgba(30, 41, 59, 0.8); color: #f8fafc; border: 1px solid rgba(255,255,255,0.15); padding: 0.85rem 1.8rem; border-radius: 14px; font-size: 0.95rem; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; transition: all 0.3s; }
-        .btn-hero-outline:hover { background: rgba(255,255,255,0.1); border-color: #38bdf8; color: #38bdf8; }
+        /* ===== SECTION 1: FEATURED CAROUSEL ===== */
+        .featured-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.9rem;
+        }
+        .featured-header h3 {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+        .featured-carousel-wrapper {
+            position: relative;
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+            margin-bottom: 2.8rem;
+        }
+        .carousel-slides {
+            display: flex;
+            transition: transform 0.45s cubic-bezier(0.2, 0.9, 0.3, 1);
+            width: 100%;
+        }
+        .carousel-slide {
+            min-width: 100%;
+            padding: 2.2rem 2.5rem;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 2rem;
+            align-items: center;
+            box-sizing: border-box;
+        }
+        @media (max-width: 900px) {
+            .carousel-slide {
+                grid-template-columns: 1fr;
+                padding: 1.8rem 1.5rem;
+                gap: 1.5rem;
+            }
+        }
+        .slide-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            margin-bottom: 0.75rem;
+        }
+        .tag-resume { background: rgba(168, 85, 247, 0.15); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.3); }
+        .tag-hr { background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
+        .tag-ats { background: rgba(56, 189, 248, 0.15); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3); }
 
-        .trust-tag { font-size: 0.82rem; color: #64748b; font-weight: 600; display: flex; align-items: center; gap: 0.4rem; }
-        @media(max-width: 992px) { .trust-tag { justify-content: center; } }
+        .slide-content h2 {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #0f172a;
+            line-height: 1.2;
+            margin-bottom: 0.6rem;
+            letter-spacing: -0.5px;
+        }
+        .slide-content p {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            margin-bottom: 1.4rem;
+            line-height: 1.5;
+            max-width: 540px;
+        }
+        .slide-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: linear-gradient(135deg, #6366f1, #a855f7);
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 0.7rem 1.5rem;
+            border-radius: 999px;
+            text-decoration: none;
+            box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+            transition: all 0.25s;
+        }
+        .slide-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 28px rgba(99, 102, 241, 0.6);
+        }
+        .slide-btn-emerald {
+            background: linear-gradient(135deg, #059669, #10b981);
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.35);
+        }
+        .slide-btn-emerald:hover {
+            box-shadow: 0 10px 28px rgba(16, 185, 129, 0.55);
+        }
 
-        /* HERO RIGHT SHOWCASE MOCKUP */
-        .hero-right-showcase { position: relative; }
-        .mockup-container { background: rgba(30, 41, 59, 0.8); backdrop-filter: blur(16px); border-radius: 24px; border: 1px solid rgba(255,255,255,0.12); padding: 1.5rem; box-shadow: 0 25px 60px rgba(0,0,0,0.4); position: relative; overflow: hidden; }
-        .mockup-head { display: flex; align-items: center; gap: 0.4rem; margin-bottom: 1.2rem; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 0.8rem; }
-        .mockup-dot { width: 10px; height: 10px; border-radius: 50%; }
+        /* Mockup Previews inside Carousel */
+        .slide-visual-preview {
+            background: rgba(11, 15, 25, 0.75);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 1.3rem;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
+            position: relative;
+        }
+        .preview-resume-card {
+            background: #ffffff;
+            color: #1e293b;
+            border-radius: 10px;
+            padding: 1rem 1.2rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            font-size: 0.78rem;
+        }
+        .preview-resume-header {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 0.6rem;
+            margin-bottom: 0.6rem;
+        }
+        .preview-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #6366f1, #a855f7);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.85rem;
+        }
+        .preview-resume-bar {
+            height: 6px;
+            background: #e2e8f0;
+            border-radius: 4px;
+            margin-bottom: 0.4rem;
+        }
+        .preview-resume-bar.w-75 { width: 75%; }
+        .preview-resume-bar.w-50 { width: 50%; }
+        .preview-badge-ats {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            background: #ecfdf5;
+            color: #059669;
+            font-weight: 700;
+            padding: 0.2rem 0.5rem;
+            border-radius: 6px;
+            font-size: 0.72rem;
+            margin-top: 0.4rem;
+        }
+
+        /* Carousel Navigation Controls */
+        .carousel-nav-dots {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            padding-bottom: 1rem;
+        }
+        .carousel-dot {
+            width: 24px;
+            height: 4px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.2);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .carousel-dot.active {
+            background: var(--accent-cyan);
+            width: 38px;
+        }
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            color: #334155;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s;
+            z-index: 10;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+        }
+        .carousel-btn:hover {
+            background: var(--accent-cyan);
+            color: #0b0f19;
+        }
+        .carousel-prev { left: 1rem; }
+        .carousel-next { right: 1rem; }
+
+        /* ===== SECTION 2: HERO BRANDING & 4 CORE PILLARS ===== */
+        .hero-banner {
+            text-align: center;
+            max-width: 860px;
+            margin: 0 auto 2.2rem;
+        }
+        .hero-eyebrow {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--accent-cyan);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 0.6rem;
+            display: inline-block;
+        }
+        .hero-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            letter-spacing: -0.8px;
+            line-height: 1.15;
+            color: #0f172a;
+            margin-bottom: 0.8rem;
+        }
+        @media (max-width: 768px) {
+            .hero-title { font-size: 1.85rem; }
+        }
+        .hero-desc {
+            font-size: 1.02rem;
+            color: var(--text-secondary);
+            max-width: 680px;
+            margin: 0 auto 2rem;
+            line-height: 1.6;
+        }
+
+        /* 4 Core Category Cards */
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.2rem;
+            margin-bottom: 2.5rem;
+        }
+        @media (max-width: 1024px) {
+            .pillars-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 580px) {
+            .pillars-grid { grid-template-columns: 1fr; }
+        }
+        .pillar-card {
+            background: var(--bg-card);
+            border: 1.5px solid #cbd5e1; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+            border-radius: 16px;
+            padding: 1.4rem 1.2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.28s ease;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(12px);
+        }
+        .pillar-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--border-highlight);
+            background: var(--bg-card-hover);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+        .pillar-icon-box {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            margin-bottom: 0.85rem;
+        }
+        .icon-box-blue { background: rgba(56, 189, 248, 0.15); color: #38bdf8; }
+        .icon-box-purple { background: rgba(168, 85, 247, 0.15); color: #c084fc; }
+        .icon-box-cyan { background: rgba(20, 184, 166, 0.15); color: #2dd4bf; }
+        .icon-box-green { background: rgba(16, 185, 129, 0.15); color: #34d399; }
+
+        .pillar-card h4 {
+            font-size: 1.05rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 0.25rem;
+        }
+        .pillar-card .pillar-sub {
+            font-size: 0.76rem;
+            color: var(--accent-cyan);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.55rem;
+        }
+        .pillar-card p {
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            line-height: 1.45;
+            margin-bottom: 1.2rem;
+        }
+        .btn-pillar-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 0.55rem 0.9rem;
+            font-size: 0.8rem;
+            font-weight: 700;
+            border-radius: 999px;
+            text-decoration: none;
+            transition: all 0.25s;
+            background: #f8fafc;
+            color: #C47D52;
+            border: 1.5px solid #cbd5e1;
+        }
+        .pillar-card:hover .btn-pillar-pill {
+            background: linear-gradient(135deg, #0284c7, #6366f1);
+            border-color: transparent;
+            box-shadow: 0 4px 15px rgba(2, 132, 199, 0.4);
+        }
+
+        /* ===== SEARCH BAR ===== */
+        .search-container {
+            max-width: 760px;
+            margin: 0 auto 3.2rem;
+            position: relative;
+        }
+        .search-bar-wrap {
+            display: flex;
+            align-items: center;
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 14px;
+            padding: 0.55rem 0.85rem;
+            box-shadow: 0 4px 16px -2px rgba(15, 23, 42, 0.08);
+            transition: all 0.25s;
+        }
+        .search-bar-wrap:focus-within {
+            border-color: var(--accent-cyan);
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.25);
+        }
+        .search-bar-wrap .icon {
+            font-size: 1.15rem;
+            padding: 0 0.5rem;
+            color: var(--text-muted);
+        }
+        .search-bar-wrap input {
+            flex: 1;
+            background: transparent;
+            border: none;
+            outline: none;
+            font-size: 0.95rem;
+            color: #0f172a;
+            font-family: inherit;
+        }
+        .search-bar-wrap input::placeholder {
+            color: var(--text-muted);
+        }
+        .search-clear-btn {
+            background: none;
+            border: none;
+            color: var(--text-secondary);
+            font-size: 1rem;
+            cursor: pointer;
+            padding: 0 0.5rem;
+            display: none;
+        }
+        .search-results-box {
+            position: absolute;
+            top: calc(100% + 8px);
+            left: 0;
+            right: 0;
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 14px;
+            box-shadow: 0 20px 45px rgba(0,0,0,0.12);
+            max-height: 380px;
+            overflow-y: auto;
+            z-index: 100;
+            display: none;
+        }
+        .search-results-box.show {
+            display: block;
+        }
+        .search-res-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 0.75rem 1.1rem;
+            text-decoration: none;
+            color: #0f172a;
+            border-bottom: 1px solid #f1f5f9;
+            transition: background 0.2s;
+        }
+        .search-res-item:hover {
+            background: rgba(56, 189, 248, 0.12);
+        }
+        .search-res-item .tool-cat-pill {
+            font-size: 0.7rem;
+            padding: 0.18rem 0.55rem;
+            border-radius: 999px;
+            background: rgba(56, 189, 248, 0.15);
+            color: var(--accent-cyan);
+            margin-left: auto;
+        }
+        .quick-chips-row {
+            display: flex;
+            justify-content: center;
+            gap: 0.45rem;
+            flex-wrap: wrap;
+            margin-top: 0.75rem;
+        }
+        .chip-btn {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            color: #334155;
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 0.28rem 0.75rem;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.2s;
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+        }
+        .chip-btn:hover {
+            border-color: var(--accent-cyan);
+            color: var(--accent-cyan);
+            background: rgba(56, 189, 248, 0.08);
+        }
+
+        /* ===== SECTION 3: TRENDING TOOLS GRID ===== */
+        .section-headline-wrap {
+            margin-bottom: 1.4rem;
+        }
+        .section-headline-wrap h3 {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: #0f172a;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .trending-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 1rem;
+            margin-bottom: 3.2rem;
+        }
+        @media (max-width: 1100px) {
+            .trending-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+        @media (max-width: 720px) {
+            .trending-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 440px) {
+            .trending-grid { grid-template-columns: 1fr; }
+        }
+        .trending-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: 14px;
+            padding: 1.2rem 1rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            transition: all 0.25s;
+            position: relative;
+        }
+        .trending-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(56, 189, 248, 0.3);
+            background: var(--bg-card-hover);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+        }
+        .trending-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            margin-bottom: 0.75rem;
+        }
+        .icon-pdf-red { background: rgba(239, 68, 68, 0.15); color: #f87171; }
+        .icon-word-blue { background: rgba(59, 130, 246, 0.15); color: #60a5fa; }
+        .icon-img-green { background: rgba(16, 185, 129, 0.15); color: #34d399; }
+        .icon-compress-purple { background: rgba(168, 85, 247, 0.15); color: #c084fc; }
+        .icon-target-orange { background: rgba(245, 158, 11, 0.15); color: #fbbf24; }
+
+        .trending-name {
+            font-size: 0.88rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 0.85rem;
+        }
+        .btn-use-tool {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.45rem 1rem;
+            background: #eff6ff;
+            color: #1d4ed8;
+            border: 1px solid #bfdbfe;
+            font-size: 0.78rem;
+            font-weight: 700;
+            border-radius: 999px;
+            text-decoration: none;
+            transition: all 0.2s;
+            width: 85%;
+        }
+        .trending-card:hover .btn-use-tool {
+            background: linear-gradient(135deg, #1d4ed8, #2563eb);
+            color: #ffffff;
+            border-color: transparent;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+        }
+
+        /* ===== SECTION 4: SPLIT WIDGETS (RECENT ACTIVITY + RECENTLY ADDED) ===== */
+        .split-widgets-row {
+            display: grid;
+            grid-template-columns: 0.95fr 1.05fr;
+            gap: 1.5rem;
+            margin-bottom: 3.5rem;
+        }
+        @media (max-width: 900px) {
+            .split-widgets-row { grid-template-columns: 1fr; }
+        }
+        .widget-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: 18px;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            backdrop-filter: blur(14px);
+        }
+        .widget-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.2rem;
+            padding-bottom: 0.6rem;
+            border-bottom: 1.5px solid #e2e8f0;
+        }
+        .widget-head h4 {
+            font-size: 0.95rem;
+            font-weight: 800;
+            color: #0f172a;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+        .widget-head-badge {
+            font-size: 0.68rem;
+            color: #047857;
+            background: #ecfdf5;
+            padding: 0.2rem 0.55rem;
+            border-radius: 999px;
+            font-weight: 700;
+            border: 1px solid #a7f3d0;
+        }
+
+        /* Recent Activity List Styling */
+        .activity-items-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            flex: 1;
+        }
+        .activity-row {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 0.65rem 0.85rem;
+            transition: all 0.2s;
+        }
+        .activity-row:hover {
+            background: #f1f5f9;
+            border-color: #cbd5e1;
+        }
+        .activity-icon {
+            width: 34px;
+            height: 34px;
+            border-radius: 8px;
+            background: #eff6ff;
+            color: #1d4ed8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+        }
+        .activity-info {
+            flex: 1;
+        }
+        .activity-title {
+            font-size: 0.84rem;
+            font-weight: 700;
+            color: #0f172a;
+        }
+        .activity-time {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+        }
+        .activity-action-btn {
+            font-size: 0.74rem;
+            color: #1d4ed8;
+            text-decoration: none;
+            font-weight: 700;
+            padding: 0.25rem 0.65rem;
+            border-radius: 6px;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+        }
+        .activity-empty-state {
+            text-align: center;
+            padding: 1.5rem 1rem;
+            color: var(--text-muted);
+            font-size: 0.82rem;
+        }
+
+        /* Recently Added Cards (3 cards horizontal inside widget) */
+        .recently-added-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.85rem;
+        }
+        @media (max-width: 600px) {
+            .recently-added-grid { grid-template-columns: 1fr; }
+        }
+        .mini-tool-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 1rem 0.8rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.2s;
+        }
+        .mini-tool-card:hover {
+            border-color: #93c5fd;
+            background: #eff6ff;
+            transform: translateY(-2px);
+        }
+        .mini-icon {
+            font-size: 1.35rem;
+            margin-bottom: 0.5rem;
+        }
+        .mini-title {
+            font-size: 0.82rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 0.3rem;
+        }
+        .mini-desc {
+            font-size: 0.72rem;
+            color: #475569;
+            line-height: 1.35;
+            margin-bottom: 0.8rem;
+            font-weight: 500;
+        }
+
+        /* ===== SECTION 5: FEATURE SPOTLIGHT (ATS CHECKER) ===== */
+        .spotlight-banner {
+            background: linear-gradient(135deg, rgba(29, 36, 60, 0.9), rgba(18, 22, 38, 0.95));
+            border: 1px solid rgba(168, 85, 247, 0.25);
+            border-radius: 24px;
+            padding: 2.5rem;
+            margin-bottom: 3.5rem;
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 2.5rem;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+        }
+        @media (max-width: 900px) {
+            .spotlight-banner { grid-template-columns: 1fr; padding: 1.8rem; }
+        }
+        .spotlight-visual-container {
+            background: rgba(11, 15, 25, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 18px;
+            padding: 1.5rem;
+            position: relative;
+            box-shadow: inset 0 0 30px rgba(99, 102, 241, 0.1);
+        }
+        .spotlight-terminal-header {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            margin-bottom: 1rem;
+        }
+        .dot { width: 9px; height: 9px; border-radius: 50%; }
         .dot-red { background: #ef4444; } .dot-yellow { background: #f59e0b; } .dot-green { background: #10b981; }
-        .mockup-title { font-size: 0.82rem; color: #94a3b8; font-weight: 600; margin-left: 0.5rem; }
-        
-        .mockup-dashboard { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
-        @media(max-width: 576px) { .mockup-dashboard { grid-template-columns: 1fr; } }
-        .mockup-tool-card { background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; padding: 0.9rem; text-align: center; }
-        .mockup-tool-card .icon { font-size: 1.6rem; margin-bottom: 0.3rem; }
-        .mockup-tool-card h4 { font-size: 0.85rem; font-weight: 700; color: #f8fafc; }
-        .mockup-tool-card p { font-size: 0.72rem; color: #94a3b8; margin-bottom: 0; }
+        .spotlight-code-snippet {
+            font-family: monospace;
+            font-size: 0.78rem;
+            color: #94a3b8;
+            line-height: 1.7;
+        }
+        .code-highlight { color: var(--accent-cyan); font-weight: 700; }
+        .score-pill-floating {
+            position: absolute;
+            bottom: -15px;
+            right: -15px;
+            background: rgba(15, 23, 42, 0.95);
+            border: 1px solid rgba(16, 185, 129, 0.4);
+            border-radius: 14px;
+            padding: 0.6rem 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+        .score-num {
+            font-size: 1.3rem;
+            font-weight: 900;
+            color: #34d399;
+        }
+        .spotlight-content h3 {
+            font-size: 1.9rem;
+            font-weight: 800;
+            color: #ffffff;
+            line-height: 1.25;
+            margin-bottom: 0.8rem;
+        }
+        .spotlight-content p {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            line-height: 1.55;
+            margin-bottom: 1.4rem;
+        }
+        .spotlight-checklist {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+            margin-bottom: 1.8rem;
+        }
+        .spotlight-checklist li {
+            font-size: 0.88rem;
+            color: #e2e8f0;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+        .check-icon {
+            color: var(--accent-cyan);
+            font-weight: 900;
+        }
+        .btn-spotlight-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: linear-gradient(135deg, #0284c7, #8b5cf6);
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.95rem;
+            padding: 0.75rem 1.8rem;
+            border-radius: 999px;
+            text-decoration: none;
+            box-shadow: 0 8px 25px rgba(2, 132, 199, 0.45);
+            transition: all 0.25s;
+        }
+        .btn-spotlight-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 30px rgba(2, 132, 199, 0.65);
+        }
 
-        .phone-float-card { position: absolute; bottom: -15px; right: -15px; width: 190px; background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(20px); border: 1px solid rgba(56,189,248,0.3); border-radius: 20px; padding: 1rem; box-shadow: 0 15px 35px rgba(0,0,0,0.5); z-index: 5; }
-        @media(max-width: 576px) { .phone-float-card { display: none; } }
-        .phone-score-ring { width: 60px; height: 60px; border-radius: 50%; border: 4px solid #10b981; border-top-color: transparent; display: flex; align-items: center; justify-content: center; margin: 0 auto 0.5rem; font-weight: 800; font-size: 0.9rem; color: #10b981; }
+        /* ===== SECTION 6: BEST PRACTICES & GUIDES ===== */
+        .guides-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.4rem;
+            margin-bottom: 3.5rem;
+        }
+        @media (max-width: 900px) {
+            .guides-grid { grid-template-columns: 1fr; }
+        }
+        .guide-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: 16px;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.25s;
+        }
+        .guide-card:hover {
+            border-color: rgba(255, 255, 255, 0.18);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+        }
+        .guide-tag {
+            font-size: 0.72rem;
+            font-weight: 800;
+            color: #1d4ed8;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.4rem;
+        }
+        .guide-card h4 {
+            font-size: 1.08rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 0.8rem;
+        }
+        .guide-checklist {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+            margin-bottom: 1.2rem;
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+        }
+        .guide-checklist li {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+        .btn-guide-link {
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: #1d4ed8;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            transition: gap 0.2s;
+        }
+        .btn-guide-link:hover {
+            gap: 0.55rem;
+        }
 
-        /* ===== SMART SEARCH BOX ===== */
-        .search-section { max-width: 800px; margin: 1rem auto 2.5rem; padding: 0 1.5rem; position: relative; z-index: 10; }
-        .search-box { display: flex; align-items: center; background: rgba(30, 41, 59, 0.85); backdrop-filter: blur(20px); border-radius: 18px; padding: 0.5rem 0.8rem; box-shadow: 0 15px 45px rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.15); transition: all 0.3s; }
-        .search-box:focus-within { border-color: #38bdf8; box-shadow: 0 0 30px rgba(56,189,248,0.3); transform: translateY(-2px); }
-        .search-box .icon { padding: 0 0.6rem; font-size: 1.2rem; color: #64748b; }
-        .search-box input { flex: 1; padding: 0.7rem 0.3rem; border: none; background: transparent; font-size: 1rem; font-family: inherit; outline: none; color: #f8fafc; }
-        .search-box input::placeholder { color: #64748b; }
-        .search-box .clear-btn { background: none; border: none; padding: 0 0.6rem; font-size: 1rem; cursor: pointer; color: #94a3b8; display: none; }
-        .search-box .clear-btn:hover { color: #f8fafc; }
-        
-        .search-results { background: rgba(30, 41, 59, 0.95); backdrop-filter: blur(20px); border-radius: 16px; margin-top: 0.6rem; padding: 0.4rem 0; max-height: 360px; overflow-y: auto; box-shadow: 0 20px 50px rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.15); display: none; position: absolute; left: 1.5rem; right: 1.5rem; z-index: 20; }
-        .search-results.show { display: block; animation: fadeDown 0.2s ease; }
-        @keyframes fadeDown { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
-        .search-result-item { display: flex; align-items: center; padding: 0.7rem 1.2rem; cursor: pointer; transition: all 0.2s; text-decoration: none; color: #f8fafc; gap: 0.9rem; border-bottom: 1px solid rgba(255,255,255,0.05); }
-        .search-result-item:last-child { border-bottom: none; }
-        .search-result-item:hover { background: rgba(56, 189, 248, 0.15); }
-        .search-result-item .icon { font-size: 1.3rem; }
-        .search-result-item .info { flex: 1; }
-        .search-result-item .name { font-weight: 700; font-size: 0.92rem; color: #f8fafc; }
-        .search-result-item .desc { font-size: 0.78rem; color: #94a3b8; }
-        .search-result-item .badge { font-size: 0.72rem; padding: 0.2rem 0.6rem; border-radius: 999px; background: rgba(56, 189, 248, 0.15); color: #38bdf8; font-weight: 600; }
+        /* ===== SECTION 7: USER STORIES & FEEDBACK ===== */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.2rem;
+            margin-bottom: 3.5rem;
+        }
+        @media (max-width: 1024px) {
+            .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 600px) {
+            .testimonials-grid { grid-template-columns: 1fr; }
+        }
+        .testimonial-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: 16px;
+            padding: 1.4rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.25s;
+            position: relative;
+        }
+        .testimonial-card:hover {
+            border-color: rgba(37, 99, 235, 0.3);
+            transform: translateY(-3px);
+        }
+        .quote-icon {
+            font-size: 1.6rem;
+            color: rgba(37, 99, 235, 0.3);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+        .testimonial-stars {
+            color: #f59e0b;
+            font-size: 0.85rem;
+            margin-bottom: 0.6rem;
+        }
+        .testimonial-text {
+            font-size: 0.88rem;
+            color: #1e293b;
+            line-height: 1.5;
+            margin-bottom: 1.2rem;
+            font-style: italic;
+            font-weight: 500;
+        }
+        .testimonial-user {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 0.8rem;
+        }
+        .user-avatar-initials {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.8rem;
+            color: #ffffff;
+        }
+        .avatar-blue { background: linear-gradient(135deg, #1d4ed8, #2563eb); }
+        .avatar-purple { background: linear-gradient(135deg, #4f46e5, #7c3aed); }
+        .avatar-green { background: linear-gradient(135deg, #059669, #10b981); }
+        .avatar-orange { background: linear-gradient(135deg, #d97706, #fbbf24); }
 
-        .quick-suggestions { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.8rem; }
-        .quick-chip { background: rgba(30, 41, 59, 0.6); color: #cbd5e1; border: 1px solid rgba(255,255,255,0.08); padding: 0.3rem 0.8rem; border-radius: 999px; font-size: 0.78rem; cursor: pointer; transition: all 0.2s; }
-        .quick-chip:hover { background: rgba(56, 189, 248, 0.15); color: #38bdf8; border-color: #38bdf8; }
+        .user-meta-name {
+            font-size: 0.82rem;
+            font-weight: 800;
+            color: #0f172a;
+        }
+        .user-meta-role {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+        }
 
-        /* ===== POPULAR TOOLS 4-CARD GRID ===== */
-        .section-wrap { max-width: 1400px; margin: 3rem auto; padding: 0 1.5rem; }
-        .section-head { text-align: center; margin-bottom: 2rem; }
-        .section-head h2 { font-size: 2rem; font-weight: 900; color: #ffffff; letter-spacing: -0.5px; }
-        .section-head p { color: #94a3b8; font-size: 0.95rem; margin-top: 0.3rem; }
-        
-        .popular-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
-        @media(max-width: 1100px) { .popular-grid { grid-template-columns: repeat(2, 1fr); } }
-        @media(max-width: 600px) { .popular-grid { grid-template-columns: 1fr; } }
-        
-        .pop-card { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(16px); border-radius: 20px; border: 1px solid rgba(255,255,255,0.08); padding: 1.8rem 1.4rem; text-align: center; display: flex; flex-direction: column; justify-content: space-between; transition: all 0.3s ease; position: relative; overflow: hidden; }
-        .pop-card:hover { transform: translateY(-5px); border-color: rgba(255,255,255,0.2); box-shadow: 0 20px 40px rgba(0,0,0,0.35); }
-        
-        .pop-card .icon-badge { width: 60px; height: 60px; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; margin: 0 auto 1.2rem; }
-        .bg-green { background: rgba(16, 185, 129, 0.15); color: #34d399; }
-        .bg-purple { background: rgba(168, 85, 247, 0.15); color: #c084fc; }
-        .bg-orange { background: rgba(245, 158, 11, 0.15); color: #fbbf24; }
-        .bg-blue { background: rgba(37, 99, 235, 0.15); color: #60a5fa; }
-        
-        .pop-card h3 { font-size: 1.25rem; font-weight: 800; color: #ffffff; margin-bottom: 0.5rem; display: flex; align-items: center; justify-content: center; gap: 0.4rem; }
-        .pop-card p { font-size: 0.88rem; color: #94a3b8; line-height: 1.5; margin-bottom: 1.5rem; }
-        
-        .btn-card-action { width: 100%; padding: 0.75rem 1rem; border-radius: 12px; font-weight: 700; font-size: 0.9rem; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; transition: all 0.3s; border: none; cursor: pointer; }
-        .btn-card-green { background: #10b981; color: white; } .btn-card-green:hover { background: #059669; }
-        .btn-card-purple { background: #7c3aed; color: white; } .btn-card-purple:hover { background: #6d28d9; }
-        .btn-card-orange { background: #f59e0b; color: white; } .btn-card-orange:hover { background: #d97706; }
-        .btn-card-blue { background: #2563eb; color: white; } .btn-card-blue:hover { background: #1d4ed8; }
+        /* ===== SECTION 8: ALL TOOLS DIRECTORY (EXPANDED FOR MAXIMUM DISCOVERABILITY) ===== */
+        .directory-wrap {
+            margin-bottom: 3.5rem;
+        }
+        .directory-category-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: 16px;
+            padding: 1.4rem;
+            margin-bottom: 1.4rem;
+        }
+        .directory-cat-title {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border-bottom: 1.5px solid #e2e8f0;
+            padding-bottom: 0.6rem;
+        }
+        .directory-links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+            gap: 0.8rem;
+        }
+        .dir-link {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 0.65rem 0.9rem;
+            text-decoration: none;
+            color: #0f172a;
+            font-size: 0.84rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            transition: all 0.2s;
+        }
+        .dir-link:hover {
+            background: #eff6ff;
+            border-color: #bfdbfe;
+            color: #1d4ed8;
+            transform: translateX(2px);
+        }
 
-        /* ===== HOW IT WORKS SECTION ===== */
-        .how-works-box { background: rgba(30, 41, 59, 0.5); backdrop-filter: blur(12px); border-radius: 24px; border: 1px solid rgba(255,255,255,0.08); padding: 2.5rem 2rem; margin: 3rem auto; max-width: 1400px; }
-        .steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-top: 2rem; position: relative; }
-        @media(max-width: 992px) { .steps-grid { grid-template-columns: repeat(2, 1fr); } }
-        @media(max-width: 576px) { .steps-grid { grid-template-columns: 1fr; } }
+        /* ===== FOOTER ===== */
+        footer {
+            background: #ffffff;
+            border-top: 1px solid #e2e8f0;
+            padding: 3.5rem 1.5rem 1.5rem;
+            color: #475569;
+        }
+        .footer-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+            gap: 2.5rem;
+            margin-bottom: 2.5rem;
+        }
+        @media (max-width: 992px) {
+            .footer-inner { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 576px) {
+            .footer-inner { grid-template-columns: 1fr; }
+        }
+        .footer-col h5 {
+            font-size: 0.92rem;
+            font-weight: 800;
+            color: #0f172a;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin-bottom: 1.1rem;
+        }
+        .footer-links-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+        .footer-links-list a {
+            color: #475569;
+            text-decoration: none;
+            font-size: 0.84rem;
+            transition: color 0.2s;
+        }
+        .footer-links-list a:hover {
+            color: #4f46e5;
+        }
+        .footer-bottom-bar {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.8rem;
+            color: #64748b;
+        }
+    
+        /* ===== MOBILE RESPONSIVE HAMBURGER & DRAWER ===== */
+        .nav-hamburger {
+            display: none;
+            flex-direction: column;
+            justify-content: space-around;
+            width: 38px;
+            height: 38px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-card, rgba(255, 255, 255, 0.12));
+            border-radius: 9px;
+            cursor: pointer;
+            padding: 8px;
+            z-index: 1001;
+            transition: all 0.25s ease;
+        }
+        .nav-hamburger:hover {
+            background: rgba(56, 189, 248, 0.12);
+            border-color: rgba(56, 189, 248, 0.35);
+        }
+        .nav-hamburger span {
+            display: block;
+            width: 100%;
+            height: 2px;
+            background-color: var(--text-primary, #f8fafc);
+            border-radius: 2px;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+        .nav-hamburger.active span:nth-child(1) {
+            transform: translateY(7.5px) rotate(45deg);
+        }
+        .nav-hamburger.active span:nth-child(2) {
+            opacity: 0;
+            transform: scale(0);
+        }
+        .nav-hamburger.active span:nth-child(3) {
+            transform: translateY(-7.5px) rotate(-45deg);
+        }
 
-        .step-item { text-align: center; background: rgba(15, 23, 42, 0.5); border-radius: 18px; padding: 1.5rem 1rem; border: 1px solid rgba(255,255,255,0.06); }
-        .step-icon-num { width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; font-weight: 800; margin: 0 auto 1rem; }
-        .step-item h4 { font-size: 1.05rem; font-weight: 800; color: #ffffff; margin-bottom: 0.4rem; }
-        .step-item p { font-size: 0.85rem; color: #94a3b8; line-height: 1.5; }
+        .mobile-nav-drawer {
+            display: none;
+            width: 100%;
+            background: rgba(11, 15, 25, 0.98);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-top: 1px solid var(--border-card, rgba(255, 255, 255, 0.08));
+            padding: 1rem 1.25rem 1.4rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.65);
+        }
+        .mobile-nav-drawer.open {
+            display: block;
+            animation: mobileDrawerFade 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        @keyframes mobileDrawerFade {
+            from { opacity: 0; transform: translateY(-8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .mobile-nav-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+        .mobile-nav-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.75rem 1rem;
+            border-radius: 10px;
+            color: #cbd5e1;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.92rem;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid transparent;
+            transition: all 0.2s ease;
+        }
+        .mobile-nav-item:hover, .mobile-nav-item.active {
+            background: rgba(56, 189, 248, 0.12);
+            color: #38bdf8;
+            border-color: rgba(56, 189, 248, 0.25);
+            transform: translateX(4px);
+        }
 
-        /* ===== WHY CHOOSE SECTION ===== */
-        .why-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.2rem; margin-top: 2rem; }
-        @media(max-width: 992px) { .why-grid { grid-template-columns: repeat(3, 1fr); } }
-        @media(max-width: 576px) { .why-grid { grid-template-columns: 1fr; } }
-        
-        .why-box { background: rgba(30, 41, 59, 0.6); border: 1px solid rgba(255,255,255,0.06); border-radius: 16px; padding: 1.2rem 1rem; text-align: center; }
-        .why-box .icon { font-size: 1.8rem; margin-bottom: 0.5rem; }
-        .why-box h4 { font-size: 0.95rem; font-weight: 800; color: #ffffff; margin-bottom: 0.3rem; }
-        .why-box p { font-size: 0.8rem; color: #94a3b8; line-height: 1.4; margin-bottom: 0; }
+        @media (max-width: 1080px) {
+            .nav-center { display: none !important; }
+            .nav-hamburger { display: flex !important; }
+            .btn-bookmark-nav { display: none !important; }
+        }
+        @media (max-width: 900px) {
+            .nav-right-actions a.btn-try-hr:nth-of-type(2) { display: none !important; }
+        }
+        @media (max-width: 768px) {
+            .navbar { padding: 0.65rem 1rem !important; }
+            .btn-bookmark-nav { display: none !important; }
+            .btn-try-hr { display: none !important; }
+            .nav-search-trigger { padding: 0.45rem 0.75rem !important; font-size: 0.82rem !important; }
+            .nav-search-trigger .search-text { display: none; }
+        }
+        @media (max-width: 480px) {
+            .navbar { padding: 0.5rem 0.75rem !important; }
+            .logo { font-size: 1.15rem !important; }
+            .logo-symbol { width: 30px !important; height: 30px !important; }
+        }
 
-        /* ===== STATS BANNER ===== */
-        .stats-banner { max-width: 1400px; margin: 3rem auto; padding: 1.5rem 2rem; background: rgba(15, 23, 42, 0.9); backdrop-filter: blur(16px); border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; text-align: center; }
-        @media(max-width: 768px) { .stats-banner { grid-template-columns: repeat(2, 1fr); } }
-        .stat-item .num { font-size: 2.2rem; font-weight: 900; background: linear-gradient(135deg, #38bdf8, #818cf8); -webkit-background-clip: text; background-clip: text; color: transparent; }
-        .stat-item .label { font-size: 0.8rem; color: #94a3b8; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
-
-        /* ===== ROCKET CTA BANNER ===== */
-        .cta-rocket-banner { max-width: 1400px; margin: 3rem auto; padding: 2.5rem 2rem; background: linear-gradient(135deg, rgba(30,41,59,0.9), rgba(15,23,42,0.95)); backdrop-filter: blur(16px); border-radius: 24px; border: 1px solid rgba(255,255,255,0.12); display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
-        .cta-left { display: flex; align-items: center; gap: 1.5rem; }
-        .cta-rocket-icon { font-size: 3.5rem; animation: floatRocket 3s ease-in-out infinite; }
-        @keyframes floatRocket { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-        .cta-left h3 { font-size: 1.8rem; font-weight: 900; color: #ffffff; margin-bottom: 0.3rem; }
-        .cta-left p { color: #cbd5e1; font-size: 0.95rem; margin-bottom: 1rem; }
-
-        /* ===== ALL TOOLS GRID ===== */
-        .category-block { margin-bottom: 2.5rem; }
-        .category-title { font-size: 1.3rem; font-weight: 800; color: #38bdf8; margin-bottom: 1.2rem; display: flex; align-items: center; gap: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 0.6rem; }
-        .tools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; }
-        .tool-link-card { background: rgba(30, 41, 59, 0.6); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.06); border-radius: 14px; padding: 1rem; text-decoration: none; color: #f8fafc; transition: all 0.25s; display: flex; align-items: center; gap: 0.8rem; }
-        .tool-link-card:hover { background: rgba(56, 189, 248, 0.12); border-color: #38bdf8; transform: translateY(-2px); }
-        .tool-link-card .icon { font-size: 1.4rem; }
-        .tool-link-card .name { font-weight: 600; font-size: 0.88rem; color: #f8fafc; }
-
-        /* ===== FOOTER STYLING ===== */
-        footer { margin-top: auto; background: rgba(15, 23, 42, 0.95); border-top: 1px solid rgba(255,255,255,0.08); padding-top: 2rem; color: #f8fafc; }
-        .footer-grid { max-width: 1350px; margin: 0 auto; padding: 0 1.5rem 2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; }
-        .footer-col h3, .footer-col h4 { font-size: 1rem; font-weight: 700; color: #f8fafc; margin-bottom: 0.8rem; }
-        .footer-col p { font-size: 0.84rem; color: #94a3b8; line-height: 1.6; }
-        .footer-links { display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.84rem; }
-        .footer-links a { color: #94a3b8; text-decoration: none; transition: all 0.2s; }
-        .footer-links a:hover { color: #38bdf8; }
-        .feedback-form input, .feedback-form textarea { width: 100%; padding: 0.55rem 0.8rem; background: rgba(30, 41, 59, 0.8); border: 1px solid rgba(255,255,255,0.12); border-radius: 10px; font-size: 0.8rem; color: #f8fafc; margin-bottom: 0.5rem; outline: none; font-family: inherit; }
-        .feedback-form input:focus, .feedback-form textarea:focus { border-color: #38bdf8; }
-        .feedback-form button { background: linear-gradient(135deg, #2563eb, #7c3aed); color: white; border: none; border-radius: 10px; padding: 0.5rem 1rem; font-size: 0.82rem; font-weight: 600; cursor: pointer; transition: all 0.3s; width: auto !important; }
-        .footer-bottom { border-top: 1px solid rgba(255,255,255,0.06); text-align: center; padding: 1rem; font-size: 0.78rem; color: #64748b; }
     </style>
+    
+    <!-- AdSense & Analytics Scripts (Preserved) -->
     <meta name="google-adsense-account" content="ca-pub-1373118680696037">
     <script defer src="/tracking-consent.js" data-adsense-client="ca-pub-1373118680696037" data-ga-measurement-id="G-06PT7VHV1Q"></script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1373118680696037" crossorigin="anonymous"></script>
     <meta name="google-site-verification" content="N0rLFYsip2eaN77OK361NOkyHS3eqB9i9gf2EYZkbMA">
     <link rel="manifest" href="/manifest.json">
     <script defer src="/assets/pwa-install.js"></script>
-    <link rel="stylesheet" href="/assets/aura-fx.css">
-    <script defer src="/assets/aura-fx.js"></script>
     <link rel="stylesheet" href="/assets/lang-switcher.css">
     <script defer src="/assets/lang-switcher.js"></script>
+    <link rel="stylesheet" href="/assets/saas-ui.css">
+    <link rel="stylesheet" href="/assets/aura-fx.css">
+    <script defer src="/assets/aura-fx.js"></script>
 </head>
-<body><!-- ===== TOP NAVIGATION ===== -->
-    <nav class="navbar" aria-label="Main Navigation">
-        <div class="nav-container">
-            <a href="/" class="logo" aria-label="AuraToolkit360 Home">
-                <div class="logo-symbol">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="22" height="22" role="img" aria-hidden="true">
-                        <circle cx="32" cy="32" r="20" fill="rgba(255,255,255,0.22)"/>
-                        <path d="M22 42L32 20l10 22h-5l-2.1-5h-5.8L27 42h-5zm9.9-8h4.2L34 25.7 31.9 34z" fill="#fff"/>
-                    </svg>
-                </div>
-                <div class="logo-text">AuraToolkit<span>360</span></div>
-            </a>
-            
-            <div class="nav-center">
-                <a href="/" class="nav-link">Home</a>
-                <a href="/converter/" class="nav-link">Converter</a>
-                <a href="/resume-cv-maker/" class="nav-link">Resume</a>
-                <a href="/cover-letter-maker/" class="nav-link">Cover Letter</a>
-                <a href="/resume-score-checker/" class="nav-link">Score Checker</a>
-                <a href="/hr-helper/" class="nav-link">HR Bulk <span class="nav-badge-pill">New</span></a>
-                <a href="/blogs/" class="nav-link">Blogs</a>
-                <a href="/about/" class="nav-link">About</a>
-            </div>
+<body>
 
-            <div class="nav-right-actions">
+    <!-- Ambient Neon Aurora Glows -->
+    <div class="ambient-glow-top-left"></div>
+    <div class="ambient-glow-top-right"></div>
+    <div class="ambient-glow-mid"></div>
 
-                <button class="btn-bookmark-nav" onclick="bookmarkSite()" title="Bookmark AuraToolkit360 (Ctrl+D)" aria-label="Bookmark site"><span class="bm-star">★</span><span class="bm-text"> Bookmark</span></button>
-                <div class="lang-switcher" id="langSwitcherContainer">
-                    <button class="lang-switcher-btn" id="langSwitcherBtn" onclick="toggleLangDropdown(event)" aria-label="Select Language" aria-expanded="false" aria-haspopup="true">
-                        <span class="lang-globe">🌐</span>
-                        <span class="lang-current-flag">🇺🇸</span>
-                        <span class="lang-current-label">EN</span>
-                        <span class="lang-arrow">▾</span>
-                    </button>
-                    <div class="lang-dropdown-menu" id="langDropdownMenu" role="menu" style="display: none;">
-                        <a href="/" class="lang-option active" data-lang="en" role="menuitem"><span class="flag">🇺🇸</span> English</a>
-                        <a href="/es/" class="lang-option " data-lang="es" role="menuitem"><span class="flag">🇪🇸</span> Español</a>
-                        <a href="/fr/" class="lang-option " data-lang="fr" role="menuitem"><span class="flag">🇫🇷</span> Français</a>
-                        <a href="/de/" class="lang-option " data-lang="de" role="menuitem"><span class="flag">🇩🇪</span> Deutsch</a>
-                        <a href="/pt/" class="lang-option " data-lang="pt" role="menuitem"><span class="flag">🇧🇷</span> Português</a>
-                        <a href="/ar/" class="lang-option " data-lang="ar" role="menuitem"><span class="flag">🇸🇦</span> العربية</a>
-                    </div>
-                </div>
-                <button class="nav-hamburger" id="navHamburger" onclick="toggleMobileMenu()" aria-label="Toggle mobile navigation menu" aria-expanded="false">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
-        </div>
-        <!-- Mobile Navigation Drawer -->
-        <div class="mobile-nav-drawer" id="mobileNavDrawer">
-            <div class="mobile-nav-links">
-
-                <a href="/" class="mobile-nav-item"><span>🏠</span> Home</a>
-                <a href="/converter/" class="mobile-nav-item"><span>🔄</span> File Converter Suite</a>
-                <a href="/resume-cv-maker/" class="mobile-nav-item"><span>📄</span> ATS Resume CV Maker</a>
-                <a href="/cover-letter-maker/" class="mobile-nav-item"><span>📝</span> ATS Cover Letter Builder</a>
-                <a href="/resume-score-checker/" class="mobile-nav-item"><span>🎯</span> Resume ATS Checker</a>
-                <a href="/hr-helper/" class="mobile-nav-item"><span>👥</span> HR Bulk Screener <span class="nav-badge-pill">New</span></a>
-                <a href="/blogs/" class="mobile-nav-item"><span>📚</span> Career & Tech Blogs</a>
-                <a href="/about/" class="mobile-nav-item"><span>ℹ️</span> About AuraToolkit360</a>
-                <a href="/contact/" class="mobile-nav-item"><span>✉️</span> Help & Support</a>
-                <button type="button" class="mobile-nav-item pwa-install-btn" style="display:none; color:#10b981; width:100%; border:none; text-align:left; background:rgba(16,185,129,0.08); font-size:0.95rem; font-weight:600; cursor:pointer;" onclick="installPwaApp()"><span>📲</span> Install AuraToolkit360 App</button>
-                <div class="mobile-lang-container">
-                    <div class="mobile-lang-title">🌐 Language / Idioma / Sprache</div>
-                    <div class="mobile-lang-grid">
-                        <a href="/" class="mobile-lang-item active" data-lang="en"><span class="flag">🇺🇸</span> EN</a>
-                        <a href="/es/" class="mobile-lang-item " data-lang="es"><span class="flag">🇪🇸</span> ES</a>
-                        <a href="/fr/" class="mobile-lang-item " data-lang="fr"><span class="flag">🇫🇷</span> FR</a>
-                        <a href="/de/" class="mobile-lang-item " data-lang="de"><span class="flag">🇩🇪</span> DE</a>
-                        <a href="/pt/" class="mobile-lang-item " data-lang="pt"><span class="flag">🇧🇷</span> PT</a>
-                        <a href="/ar/" class="mobile-lang-item " data-lang="ar"><span class="flag">🇸🇦</span> AR</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </nav>
-
-    <main>
-        <!-- ===== HERO SPLIT 2-COLUMN ===== -->
-        <section class="hero-section">
-            <div class="hero-left">
-                <div class="pill-badge">🛡️ 100% Client-Side Privacy — Zero Server Uploads</div>
-                <h1>All-in-One Toolkit for <span class="txt-blue">Files</span>, <span class="txt-purple">Resumes</span> & <span class="txt-indigo">HR</span></h1>
-                <p>Convert files, build ATS-friendly resumes, check your resume score and screen candidates — all in your browser. No uploads. No sign-up. 100% private.</p>
+        <!-- ===== TOP NAVIGATION ===== -->
+    <!-- ===== TOP NAVIGATION ===== -->
+    <header class="site-header-sticky">
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="nav-container">
+                <a href="/" class="logo" aria-label="AuraToolkit360 Home">
+                    <img src="/assets/auratoolkit-logo.png" alt="AuraToolkit360" class="site-header-logo" width="180" height="30">
+                </a>
                 
-                <div class="hero-features-row">
-                    <div class="hero-feature-pill">🔒 Your data never leaves your device</div>
-                    <div class="hero-feature-pill">⚡ Lightning fast local processing</div>
-                    <div class="hero-feature-pill">🛡️ No sign-up or installation</div>
+                <div class="nav-center">
+                    <a href="/" class="nav-link active">Home</a>
+                    
+                                        <!-- 1. Tools & Converters Dropdown -->
+                    <div class="nav-item-dropdown">
+                        <a href="/converter/" class="nav-link ">Tools &amp; Converters <span class="nav-chevron">▾</span></a>
+                        <div class="nav-dropdown-content">
+                            <div class="dropdown-group-title">Popular Converters</div>
+                            <a href="/converter/pdf-to-word/"><span class="nav-dd-label">PDF to Word</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></a>
+                            <a href="/converter/word-to-pdf/"><span class="nav-dd-label">Word to PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg></a>
+                            <a href="/converter/merge-pdf/"><span class="nav-dd-label">Merge PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="13" height="13" rx="2"></rect><path d="M4 8v12a2 2 0 0 0 2 2h12"></path></svg></a>
+                            <a href="/converter/compress-pdf/"><span class="nav-dd-label">Compress PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h6m0 0v6m0-6L3 21m17-7h-6m0 0v6m0-6l7 7M14 4h6m0 0v6m0-6l-7 7M4 10h6m0 0V4m0 6L3 3"></path></svg></a>
+                            <a href="/converter/split-pdf/"><span class="nav-dd-label">Split PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><line x1="20" y1="4" x2="8.12" y2="15.88"></line><line x1="14.47" y1="14.48" x2="20" y2="20"></line><line x1="8.12" y1="8.12" x2="12" y2="12"></line></svg></a>
+                            <a href="/converter/ocr-to-text/"><span class="nav-dd-label">OCR to Text</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></a>
+                            <a href="/converter/" class="dropdown-view-all">Explore All 59+ In-Browser Tools →</a>
+                        </div>
+                    </div>
+
+                    <!-- 2. Career & HR Suite Dropdown -->
+                    <div class="nav-item-dropdown">
+                        <a href="/resume-cv-maker/" class="nav-link ">Career &amp; HR <span class="nav-chevron">▾</span></a>
+                        <div class="nav-dropdown-content">
+                            <div class="dropdown-group-title">Job Seeker Tools</div>
+                            <a href="/resume-cv-maker/"><span class="nav-dd-label">ATS Resume Builder</span><span class="nav-dd-right"><span class="nav-tag-badge">12 Templates</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></span></a>
+                            <a href="/resume-score-checker/"><span class="nav-dd-label">ATS Score Checker</span><span class="nav-dd-right"><span class="nav-tag-badge">Match</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg></span></a>
+                            <a href="/cover-letter-maker/"><span class="nav-dd-label">Cover Letter Builder</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+                            <div class="dropdown-divider"></div>
+                            <div class="dropdown-group-title">HR &amp; Recruitment</div>
+                            <a href="/hr-helper/"><span class="nav-dd-label">HR Bulk Screener</span><span class="nav-dd-right"><span class="nav-tag-badge">300+ CVs</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span></a>
+                        </div>
+                    </div>
+
+                    <!-- 3. Resources Dropdown -->
+                    <div class="nav-item-dropdown">
+                        <a href="/blogs/" class="nav-link ">Resources <span class="nav-chevron">▾</span></a>
+                        <div class="nav-dropdown-content">
+                            <a href="/blogs/"><span class="nav-dd-label">Career &amp; Tech Blogs</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></a>
+                            <a href="/about/"><span class="nav-dd-label">About AuraToolkit360</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg></a>
+                            <a href="/about/#privacy"><span class="nav-dd-label">Privacy Architecture</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></a>
+                            <a href="/contact/"><span class="nav-dd-label">Help &amp; Support</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></a>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="hero-cta-group">
-                    <a href="/converter/" class="btn-hero-primary">Explore All Tools →</a>
-                    <a href="/hr-helper/" class="btn-hero-outline">Try HR Helper 👥</a>
-                </div>
-
-                <div class="trust-tag">
-                    🛡️ Trusted by Job Seekers, HR Managers & Recruiters Worldwide
+                <div class="nav-right-actions">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C47D52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                            <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                            <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                            <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                        </svg>
+                    </a>
+                    <button class="btn-bookmark-nav" onclick="bookmarkSite()" title="Bookmark AuraToolkit360 (Ctrl+D)" aria-label="Bookmark site">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                        <span class="bm-text">Bookmark</span>
+                    </button>
+                    <div class="lang-switcher" id="langSwitcherContainer">
+                        <button class="lang-switcher-btn" id="langSwitcherBtn" onclick="toggleLangDropdown(event)" aria-label="Select Language" aria-expanded="false" aria-haspopup="true">
+                            <span class="lang-globe">🌐</span>
+                            <span class="lang-current-label">EN</span>
+                            <span class="lang-arrow">▾</span>
+                        </button>
+                        <div class="lang-dropdown-menu" id="langDropdownMenu" role="menu" style="display: none;">
+                            <a href="/" class="lang-option active" data-lang="en" role="menuitem"><span class="flag">🇺🇸</span> English</a>
+                            <a href="/es/" class="lang-option " data-lang="es" role="menuitem"><span class="flag">🇪🇸</span> Español</a>
+                            <a href="/fr/" class="lang-option " data-lang="fr" role="menuitem"><span class="flag">🇫🇷</span> Français</a>
+                            <a href="/de/" class="lang-option " data-lang="de" role="menuitem"><span class="flag">🇩🇪</span> Deutsch</a>
+                            <a href="/pt/" class="lang-option " data-lang="pt" role="menuitem"><span class="flag">🇧🇷</span> Português</a>
+                            <a href="/ar/" class="lang-option " data-lang="ar" role="menuitem"><span class="flag">🇸🇦</span> العربية</a>
+                        </div>
+                    </div>
+                    <button class="nav-hamburger" id="navHamburger" onclick="toggleMobileMenu()" aria-label="Toggle mobile navigation menu" aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
                 </div>
             </div>
-
-            <div class="hero-right-showcase">
-                <div class="mockup-container">
-                    <div class="mockup-head">
-                        <div class="mockup-dot dot-red"></div>
-                        <div class="mockup-dot dot-yellow"></div>
-                        <div class="mockup-dot dot-green"></div>
-                        <span class="mockup-title">Smart Tools. Better Results.</span>
-                    </div>
-
-                    <div class="mockup-dashboard">
-                        <div class="mockup-tool-card">
-                            <div class="icon">🔄</div>
-                            <h4>File Converter</h4>
-                            <p>34+ file conversion tools</p>
-                        </div>
-                        <div class="mockup-tool-card">
-                            <div class="icon">📄</div>
-                            <h4>Resume Maker</h4>
-                            <p>7 ATS-friendly templates</p>
-                        </div>
-                        <div class="mockup-tool-card">
-                            <div class="icon">🎯</div>
-                            <h4>ATS Checker</h4>
-                            <p>Score your CV instantly</p>
-                        </div>
-                        <div class="mockup-tool-card">
-                            <div class="icon">👥</div>
-                            <h4>HR Helper</h4>
-                            <p>Bulk candidate screening</p>
+            <!-- Mobile Navigation Drawer -->
+            <div class="mobile-nav-drawer" id="mobileNavDrawer">
+                <div class="mobile-nav-links">
+                    <a href="/" class="mobile-nav-item active"><span>🏠</span> Home</a>
+                    <div class="mobile-group-label">Tools &amp; Converters</div>
+                    <a href="/converter/" class="mobile-nav-item "><span>🔄</span> File Converter Suite (59+ Tools)</a>
+                    <a href="/converter/pdf-to-word/" class="mobile-nav-sub-item"><span>📄</span> PDF to Word</a>
+                    <a href="/converter/word-to-pdf/" class="mobile-nav-sub-item"><span>📝</span> Word to PDF</a>
+                    <a href="/converter/merge-pdf/" class="mobile-nav-sub-item"><span>📑</span> Merge PDF</a>
+                    <a href="/converter/compress-pdf/" class="mobile-nav-sub-item"><span>🗜️</span> Compress PDF</a>
+                    
+                    <div class="mobile-group-label">Career &amp; HR Tools</div>
+                    <a href="/resume-cv-maker/" class="mobile-nav-item "><span>📝</span> ATS Resume Builder (12 Templates)</a>
+                    <a href="/resume-score-checker/" class="mobile-nav-item"><span>🎯</span> Resume ATS Checker</a>
+                    <a href="/cover-letter-maker/" class="mobile-nav-item"><span>✉️</span> ATS Cover Letter Builder</a>
+                    <a href="/hr-helper/" class="mobile-nav-item"><span>👥</span> HR Bulk Screener</a>
+                    
+                    <div class="mobile-group-label">Resources</div>
+                    <a href="/blogs/" class="mobile-nav-item "><span>📚</span> Career &amp; Tech Blogs</a>
+                    <a href="/about/" class="mobile-nav-item"><span>ℹ️</span> About AuraToolkit360</a>
+                    <a href="/contact/" class="mobile-nav-item"><span>✉️</span> Help &amp; Support</a>
+                    <button type="button" class="mobile-nav-item pwa-install-btn" style="display:none; color:#10b981; width:100%; border:none; text-align:left; background:rgba(16,185,129,0.08); font-size:0.95rem; font-weight:600; cursor:pointer;" onclick="installPwaApp()"><span>📲</span> Install AuraToolkit360 App</button>
+                    <div class="mobile-lang-container">
+                        <div class="mobile-lang-title">🌐 Language / Idioma / Sprache</div>
+                        <div class="mobile-lang-grid">
+                            <a href="/" class="mobile-lang-item active" data-lang="en"><span class="flag">🇺🇸</span> EN</a>
+                            <a href="/es/" class="mobile-lang-item " data-lang="es"><span class="flag">🇪🇸</span> ES</a>
+                            <a href="/fr/" class="mobile-lang-item " data-lang="fr"><span class="flag">🇫🇷</span> FR</a>
+                            <a href="/de/" class="mobile-lang-item " data-lang="de"><span class="flag">🇩🇪</span> DE</a>
+                            <a href="/pt/" class="mobile-lang-item " data-lang="pt"><span class="flag">🇧🇷</span> PT</a>
+                            <a href="/ar/" class="mobile-lang-item " data-lang="ar"><span class="flag">🇸🇦</span> AR</a>
                         </div>
                     </div>
                 </div>
+            </div>
+        </nav>
+    </header>
 
-                <!-- Floating Phone Mockup Badge -->
-                <div class="phone-float-card">
-                    <div style="font-size:0.75rem; font-weight:700; color:#cbd5e1; text-align:center; margin-bottom:0.4rem;">ATS Score</div>
-                    <div class="phone-score-ring">85%</div>
-                    <div style="font-size:0.7rem; color:#10b981; text-align:center; font-weight:700;">Matched Skills:</div>
-                    <div style="font-size:0.65rem; color:#94a3b8; text-align:center; margin-top:0.2rem;">React.js • Node.js • Express</div>
+    <!-- ===== MAIN CONTENT CONTAINER ===== -->
+    <main class="site-container">
+
+                <!-- ===== SECTION 1: DRIVETRAIN MINIMALIST EXECUTIVE HERO ===== -->
+        <section class="hero-drivetrain-section">
+            <div class="hero-drivetrain-inner">
+                <div class="hero-eyebrow-pill">
+                    <span class="hero-pill-sparkle">✦</span>
+                    <span>Free Online File Converter &amp; ATS Resume Builder</span>
+                </div>
+                <h1 class="hero-headline">
+                    Your All-in-One <span class="hero-headline-accent">Digital Toolkit.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Convert files, build ATS-optimized resumes, and screen candidates privately in your browser.<br class="hero-br-desktop">
+                    Faster, 100% confidential client-side execution, and zero cloud uploads.
+                </p>
+                <div class="hero-action-buttons">
+                    <a href="#popular-tools" class="hero-primary-btn">
+                        <span>Explore 59+ Free Tools</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="/resume-cv-maker/" class="hero-secondary-btn">
+                        <span>Build ATS Resume Free</span>
+                    </a>
+                </div>
+                <div class="hero-trust-bar">
+                    <div class="hero-trust-title">Empowering professionals, job seekers &amp; recruiters worldwide</div>
+                    <div class="hero-trust-badges">
+                        <div class="trust-badge-item"><span class="trust-check">✓</span> 100% In-Browser Privacy</div>
+                        <div class="trust-badge-item"><span class="trust-check">✓</span> Zero Server Uploads</div>
+                        <div class="trust-badge-item"><span class="trust-check">✓</span> 12 ATS Resume Templates</div>
+                        <div class="trust-badge-item"><span class="trust-check">✓</span> 59+ File Engines</div>
+                        <div class="trust-badge-item"><span class="trust-check">✓</span> 100% Free &amp; No Sign-Up</div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- ===== SEARCH BAR ===== -->
-        <section class="search-section">
-            <div class="search-box">
+        <!-- ===== SECTION 2: FEATURED HIGHLIGHTS (SHOWCASE CAROUSEL) ===== -->
+        <div class="featured-header" style="margin-top: 1.5rem; margin-bottom: 1.25rem;">
+            <h3>Featured Highlights</h3>
+        </div>
+
+        <div class="featured-carousel-wrapper" id="carouselWrapper">
+            <button class="carousel-btn carousel-prev" onclick="prevSlide()" aria-label="Previous Slide">‹</button>
+            <button class="carousel-btn carousel-next" onclick="nextSlide()" aria-label="Next Slide">›</button>
+
+            <div class="carousel-slides" id="carouselSlides">
+                <!-- Slide 1: Resume Builder -->
+                <div class="carousel-slide">
+                    <div class="slide-content">
+                        <span class="slide-tag tag-resume">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                            ATS-Optimized Templates
+                        </span>
+                        <h2>RESUME BUILDER</h2>
+                        <p>Build ATS-optimized resumes in minutes. Pass automated recruiter screening with 12 proven layout designs and instant PDF &amp; Word DOCX export.</p>
+                        <a href="/resume-cv-maker/" class="slide-btn">Start Creating &gt;</a>
+                    </div>
+                    <div class="slide-visual-preview">
+                        <div class="preview-resume-card">
+                            <div class="preview-resume-header">
+                                <div class="preview-avatar">JD</div>
+                                <div>
+                                    <strong style="font-size:0.85rem; color:#22252B;">John Doe</strong><br>
+                                    <span style="font-size:0.7rem; color:#68666A;">Senior Full-Stack Engineer</span>
+                                </div>
+                            </div>
+                            <div class="preview-resume-bar w-75"></div>
+                            <div class="preview-resume-bar w-50"></div>
+                            <div class="preview-badge-ats">✓ ATS Tested: 92/100 Score</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: HR Helper -->
+                <div class="carousel-slide">
+                    <div class="slide-content">
+                        <span class="slide-tag tag-hr">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>
+                            Bulk Candidate Screening
+                        </span>
+                        <h2>HR HELPER</h2>
+                        <p>Screen, score, and rank up to 300+ candidate CVs simultaneously in your browser. Save 15+ hours per recruitment cycle with complete client-side confidentiality.</p>
+                        <a href="/hr-helper/" class="slide-btn slide-btn-emerald">Screen Candidates &gt;</a>
+                    </div>
+                    <div class="slide-visual-preview">
+                        <div style="font-size:0.82rem; color:#22252B; margin-bottom:0.6rem; font-weight:700;">Recruiter Batch Processor</div>
+                        <div style="background:#FFFFFF; border:1px solid #E3DED7; padding:0.65rem; border-radius:8px; margin-bottom:0.4rem; display:flex; justify-content:space-between; align-items:center;">
+                            <span style="color:#202127; font-size:0.8rem; font-weight:600;">📁 150 Resumes Uploaded</span>
+                            <span style="color:#267653; font-weight:700; font-size:0.8rem;">100% Parsed</span>
+                        </div>
+                        <div style="font-size:0.74rem; color:#68666A;">Top Candidates Ranked by Job Match %</div>
+                    </div>
+                </div>
+
+                <!-- Slide 3: ATS Score Checker -->
+                <div class="carousel-slide">
+                    <div class="slide-content">
+                        <span class="slide-tag tag-ats">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle></svg>
+                            Live Match Analyzer
+                        </span>
+                        <h2>ATS SCORE CHECKER</h2>
+                        <p>Upload your resume and paste a job description. Detect missing keywords, formatting errors, and get instant recommendations to boost your interview callbacks.</p>
+                        <a href="/resume-score-checker/" class="slide-btn">Score Your CV &gt;</a>
+                    </div>
+                    <div class="slide-visual-preview" style="text-align:center;">
+                        <div style="font-size:2.2rem; font-weight:900; color:#C47D52; margin-bottom:0.2rem;">88%</div>
+                        <div style="font-size:0.82rem; color:#22252B; font-weight:700;">High Interview Match Probability</div>
+                        <div style="font-size:0.74rem; color:#68666A; margin-top:0.4rem;">Keywords Identified: React, TypeScript, GraphQL</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dots Indicator -->
+            <div class="carousel-nav-dots" id="carouselDots">
+                <div class="carousel-dot active" onclick="goToSlide(0)"></div>
+                <div class="carousel-dot" onclick="goToSlide(1)"></div>
+                <div class="carousel-dot" onclick="goToSlide(2)"></div>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 3: 4 CORE PILLARS GRID ===== -->
+        <div class="pillars-grid" style="margin-top: 2rem;">
+            <!-- Pillar 1: File Converter -->
+            <div class="pillar-card">
+                <div>
+                    <div class="pillar-icon-box">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C47D52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16V4m0 0L3 8m4-4l4 4m6 4v12m0 0l4-4m-4 4l-4-4"/></svg>
+                    </div>
+                    <h4>File Converter</h4>
+                    <div class="pillar-sub">40+ In-Browser Tools</div>
+                    <p>Convert PDF, Word, Excel, Images, Video &amp; Audio files plus everyday calculators directly in your web browser.</p>
+                </div>
+                <a href="/converter/" class="btn-pillar-pill">Explore Converter &gt;</a>
+            </div>
+
+            <!-- Pillar 2: Resume Builder -->
+            <div class="pillar-card">
+                <div>
+                    <div class="pillar-icon-box">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C47D52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                    </div>
+                    <h4>Resume Builder</h4>
+                    <div class="pillar-sub">ATS Templates</div>
+                    <p>Craft job-winning resumes with pre-formatted ATS designs and live preview.</p>
+                </div>
+                <a href="/resume-cv-maker/" class="btn-pillar-pill">Create Resume &gt;</a>
+            </div>
+
+            <!-- Pillar 3: ATS Checker -->
+            <div class="pillar-card">
+                <div>
+                    <div class="pillar-icon-box">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C47D52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                    </div>
+                    <h4>ATS Checker</h4>
+                    <div class="pillar-sub">Check CV Online</div>
+                    <p>Audit your resume against job descriptions to spot missing keywords and flaws.</p>
+                </div>
+                <a href="/resume-score-checker/" class="btn-pillar-pill">Check ATS Score &gt;</a>
+            </div>
+
+            <!-- Pillar 4: HR Helper -->
+            <div class="pillar-card">
+                <div>
+                    <div class="pillar-icon-box">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C47D52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <h4>HR Helper</h4>
+                    <div class="pillar-sub">Bulk Screening</div>
+                    <p>Screen hundreds of applicants in bulk and export ranked shortlists in seconds.</p>
+                </div>
+                <a href="/hr-helper/" class="btn-pillar-pill">Screen Candidates &gt;</a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 4: SEARCH BOX ===== -->
+        <div class="search-container" style="margin-top: 2.8rem; margin-bottom: 2.5rem;">
+            <div class="search-bar-wrap">
                 <span class="icon">🔍</span>
-                <input type="text" id="searchInput" aria-label="Search tools" placeholder="Search any tool (e.g. PDF to Word, Image to PDF, Merge PDF...)" autocomplete="off">
-                <button class="clear-btn" id="clearBtn" aria-label="Clear search text" onclick="clearSearch()">✕</button>
+                <input type="text" id="searchInput" placeholder="Search any tool (e.g. PDF to Word, Merge PDF, Resume Maker...)" autocomplete="off">
+                <button class="search-clear-btn" id="searchClearBtn" onclick="clearSearch()" aria-label="Clear Search">✕</button>
             </div>
-            <div class="search-results" id="searchResults"></div>
+            <div class="search-results-box" id="searchResultsBox"></div>
 
-            <div class="quick-suggestions" id="quickSuggestions">
-                <span class="quick-chip" onclick="searchQuick('pdf to image')">🖼️ PDF→Image</span>
-                <span class="quick-chip" onclick="searchQuick('merge pdf')">➕ Merge PDF</span>
-                <span class="quick-chip" onclick="searchQuick('compress pdf')">🗜️ Compress PDF</span>
-                <span class="quick-chip" onclick="searchQuick('word to pdf')">📝 Word→PDF</span>
-                <span class="quick-chip" onclick="searchQuick('ocr')">📄 OCR to Text</span>
-                <span class="quick-chip" onclick="searchQuick('resume')">📄 Resume Builder</span>
+            <div class="quick-chips-row">
+                <button class="chip-btn" onclick="quickFilter('PDF to Word')">📕 PDF to Word</button>
+                <button class="chip-btn" onclick="quickFilter('Merge PDF')">➕ Merge PDF</button>
+                <button class="chip-btn" onclick="quickFilter('Compress PDF')">🗜️ Compress PDF</button>
+                <button class="chip-btn" onclick="quickFilter('Resume')">📄 Resume Builder</button>
+                <button class="chip-btn" onclick="quickFilter('Age')">🎂 Age Calculator</button>
+                <button class="chip-btn" onclick="quickFilter('Time')">⏱️ Time Converter</button>
+                <button class="chip-btn" onclick="quickFilter('Currency')">💵 Currency Rates</button>
+                <button class="chip-btn" onclick="quickFilter('Unit')">📐 Unit Converter</button>
             </div>
-        </section>
+        </div>
 
-        <!-- ===== ADSENSE SLOT ===== -->
-        <!-- ===== POPULAR TOOLS 4-CARD GRID ===== -->
-        <section class="section-wrap">
-            <div class="section-head">
-                <h2>Popular Tools</h2>
-                <p>Most used tools by our amazing users worldwide</p>
+                <!-- ===== SECTION 4: TRENDING & POPULAR TOOLS (SAASBOX SPEC) ===== -->
+        <div class="section-headline-wrap" id="popular-tools" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.25rem;">
+            <h3>🔥 Trending &amp; Popular Tools</h3>
+            <a href="/converter/" style="font-size:0.88rem; color:#C47D52; text-decoration:none; font-weight:700;">Explore All 59+ Tools →</a>
+        </div>
+
+        <div class="saasbox-tools-grid" style="margin-bottom: 2.8rem;">
+            <!-- 1. PDF to Word -->
+            <a href="/converter/pdf-to-word/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-red">📄</div>
+                <div class="saasbox-card-info">
+                    <h3>PDF to Word</h3>
+                    <p>Convert PDF documents to editable Microsoft Word</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
+
+            <!-- 2. Merge PDF -->
+            <a href="/converter/merge-pdf/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-purple">📑</div>
+                <div class="saasbox-card-info">
+                    <h3>Merge PDF</h3>
+                    <p>Combine multiple PDF files into one clean document</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
+
+            <!-- 3. Word to PDF -->
+            <a href="/converter/word-to-pdf/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-blue">📝</div>
+                <div class="saasbox-card-info">
+                    <h3>Word to PDF</h3>
+                    <p>Convert DOCX &amp; Word files to standard PDF</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
+
+            <!-- 4. Compress PDF -->
+            <a href="/converter/compress-pdf/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-orange">🗜️</div>
+                <div class="saasbox-card-info">
+                    <h3>Compress PDF</h3>
+                    <p>Reduce PDF file size without losing quality</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
+
+            <!-- 5. JPG to PDF -->
+            <a href="/converter/jpg-to-pdf/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-green">🖼️</div>
+                <div class="saasbox-card-info">
+                    <h3>JPG to PDF</h3>
+                    <p>Convert images &amp; photos into standard PDF</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
+
+            <!-- 6. Split PDF -->
+            <a href="/converter/split-pdf/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-red">✂️</div>
+                <div class="saasbox-card-info">
+                    <h3>Split PDF</h3>
+                    <p>Extract single pages or split large PDF files</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
+
+            <!-- 7. OCR to Text -->
+            <a href="/converter/ocr-to-text/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-cyan">🔍</div>
+                <div class="saasbox-card-info">
+                    <h3>OCR to Text</h3>
+                    <p>Extract searchable text from scans and images</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
+
+            <!-- 8. Resume Score -->
+            <a href="/resume-score-checker/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-purple">🎯</div>
+                <div class="saasbox-card-info">
+                    <h3>ATS Score Checker</h3>
+                    <p>Score resume match % against job postings</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
+        </div>
+
+        <!-- ===== SECTION 5: DAILY LIFE CONVERTERS & CALCULATORS ===== -->
+        <div class="section-headline-wrap" style="display:flex; justify-content:space-between; align-items:center; margin-top:2.8rem;">
+            <h3>⚡ Daily Life Converters &amp; Calculators <span style="font-size:0.72rem; background:linear-gradient(135deg, #2563eb, #7c3aed); color:white; padding:0.2rem 0.6rem; border-radius:999px; margin-left:0.4rem; vertical-align:middle; font-weight:700;">NEW</span></h3>
+            <a href="/converter/#datetime" style="font-size:0.82rem; color:var(--accent-cyan); text-decoration:none; font-weight:700;">View All 45+ Tools &gt;</a>
+        </div>
+
+        <div class="trending-grid" style="margin-bottom: 2.8rem;">
+            <div class="trending-card">
+                <div class="trending-icon" style="background:rgba(236,72,153,0.15); color:#f472b6;">🎂</div>
+                <div class="trending-name">Age Calculator</div>
+                <a href="/converter/age-calculator/" class="btn-use-tool">Calculate Age &gt;</a>
+            </div>
+            <div class="trending-card">
+                <div class="trending-icon" style="background:rgba(56,189,248,0.15); color:#38bdf8;">⏱️</div>
+                <div class="trending-name">Time Converter</div>
+                <a href="/converter/time-converter/" class="btn-use-tool">Convert Time &gt;</a>
+            </div>
+            <div class="trending-card">
+                <div class="trending-icon" style="background:rgba(52,211,153,0.15); color:#34d399;">💵</div>
+                <div class="trending-name">Currency Rates</div>
+                <a href="/converter/currency-converter/" class="btn-use-tool">Live Forex &gt;</a>
+            </div>
+            <div class="trending-card">
+                <div class="trending-icon" style="background:rgba(168,85,247,0.15); color:#c084fc;">📐</div>
+                <div class="trending-name">Unit Converter</div>
+                <a href="/converter/unit-converter/" class="btn-use-tool">Convert Units &gt;</a>
+            </div>
+            <div class="trending-card">
+                <div class="trending-icon" style="background:rgba(245,158,11,0.15); color:#fbbf24;">🔢</div>
+                <div class="trending-name">Percentage Tool</div>
+                <a href="/converter/percentage-calculator/" class="btn-use-tool">Calculate &gt;</a>
+            </div>
+            <div class="trending-card">
+                <div class="trending-icon" style="background:rgba(239,68,68,0.15); color:#f87171;">❤️</div>
+                <div class="trending-name">BMI Calculator</div>
+                <a href="/converter/bmi-calculator/" class="btn-use-tool">Check BMI &gt;</a>
+            </div>
+            <div class="trending-card">
+                <div class="trending-icon" style="background:rgba(99,102,241,0.15); color:#818cf8;">🏦</div>
+                <div class="trending-name">Loan / Car EMI</div>
+                <a href="/converter/emi-calculator/" class="btn-use-tool">Calculate EMI &gt;</a>
+            </div>
+            <div class="trending-card">
+                <div class="trending-icon" style="background:rgba(16,185,129,0.15); color:#10b981;">🌙</div>
+                <div class="trending-name">Zakat (2.5%)</div>
+                <a href="/converter/zakat-calculator/" class="btn-use-tool">Calculate Zakat &gt;</a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 6: AuraToolKit 360 Enterprise SaaS Showcase Card ===== -->
+        <div class="aurahr-cta-banner" style="background: #181A1F; border: 1px solid #383B42; border-radius: 16px; padding: 2rem 2.2rem; margin-bottom: 2.8rem; box-shadow: 0 12px 30px rgba(0,0,0,0.25); position: relative; overflow: hidden;">
+            <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; position: relative; z-index: 1;">
+                <div style="max-width: 680px;">
+                    <div style="display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; background: rgba(196, 125, 82, 0.12); border: 1px solid rgba(196, 125, 82, 0.3); border-radius: 999px; font-size: 0.75rem; font-weight: 700; color: #C47D52; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 0.8rem;">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                        <span>B2B Enterprise SaaS Solution</span>
+                    </div>
+                    <h3 style="font-size: 1.45rem; font-weight: 800; color: #FFFFFF; margin-bottom: 0.5rem; letter-spacing: -0.3px;">
+                        AuraToolKit 360 <span style="color: #C47D52;">HR, ATS &amp; Biometric SaaS</span>
+                    </h3>
+                    <p style="font-size: 0.92rem; color: #A3A09B; line-height: 1.55; margin-bottom: 0;">
+                        Looking for an all-in-one platform for your company? Manage multi-tenant organizations, cloud candidate pipelines, automated payroll, asset inventory, and real-time Hikvision biometric attendance sync.
+                    </p>
+                </div>
+                <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 7: RECENT ACTIVITY & RECENTLY ADDED WIDGETS ===== -->
+        <div class="split-widgets-row">
+            <!-- Left: Smart Recent Activity (Client-Side LocalStorage) -->
+            <div class="widget-box">
+                <div class="widget-head">
+                    <h4>🕒 Recent Activity</h4>
+                    <span class="widget-head-badge">🔒 100% Private to You</span>
+                </div>
+                <div class="activity-items-list" id="recentActivityList">
+                    <!-- Populated dynamically via JS -->
+                </div>
             </div>
 
-            <div class="popular-grid">
-                <!-- Card 1: File Converter -->
-                <div class="pop-card">
+            <!-- Right: Recently Added Tools -->
+            <div class="widget-box">
+                <div class="widget-head">
+                    <h4>✨ Recently Added</h4>
+                    <a href="/converter/" style="font-size:0.75rem; color:var(--accent-cyan); text-decoration:none; font-weight:700;">View All &gt;</a>
+                </div>
+                <div class="recently-added-grid">
+                    <!-- Card 1 -->
+                    <div class="mini-tool-card">
+                        <div class="mini-icon">🎯</div>
+                        <div class="mini-title">Target KB Compressor</div>
+                        <div class="mini-desc">Compress images to exact file sizes (20KB, 50KB, 100KB) for forms &amp; portals.</div>
+                        <a href="/converter/compress-image-target/" class="btn-use-tool" style="width:100%;">Use Tool &gt;</a>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="mini-tool-card">
+                        <div class="mini-icon">✍️</div>
+                        <div class="mini-title">Resize Signature</div>
+                        <div class="mini-desc">Crop and size digital signatures to exact admission and exam portal requirements.</div>
+                        <a href="/converter/resize-signature/" class="btn-use-tool" style="width:100%;">Use Tool &gt;</a>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="mini-tool-card">
+                        <div class="mini-icon">✨</div>
+                        <div class="mini-title">Paraphrasing Tool</div>
+                        <div class="mini-desc">Rewrite sentences, paragraphs, and essays with smart vocabulary and tone modes.</div>
+                        <a href="/paraphrasing-tool/" class="btn-use-tool" style="width:100%;">Use Tool &gt;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 8: FEATURE SPOTLIGHT: ATS CHECKER ===== -->
+        <div class="section-headline-wrap">
+            <h3>✨ Feature Spotlight</h3>
+        </div>
+
+        <div class="spotlight-banner">
+            <div class="spotlight-visual-container">
+                <div class="spotlight-terminal-header">
+                    <span class="dot dot-red"></span>
+                    <span class="dot dot-yellow"></span>
+                    <span class="dot dot-green"></span>
+                    <span style="font-size:0.72rem; color:#64748b; font-family:monospace; margin-left:0.5rem;">ats-parser-v2.0.exe</span>
+                </div>
+                <div class="spotlight-code-snippet">
+                    &gt; Reading resume structure... <span class="code-highlight">DONE</span><br>
+                    &gt; Scanning job description keywords... <span class="code-highlight">MATCHED</span><br>
+                    &gt; Checking formatting &amp; table compatibility... <span class="code-highlight">PASS</span><br>
+                    &gt; Computing candidate suitability rating...
+                </div>
+                <div class="score-pill-floating">
+                    <span class="score-num">89%</span>
+                    <span style="font-size:0.74rem; font-weight:700; color:#cbd5e1;">Interview<br>Ready</span>
+                </div>
+            </div>
+
+            <div class="spotlight-content">
+                <h3>Check Your ATS Resume Score</h3>
+                <p>The ATS checker validates your resume against real recruiter algorithms, highlighting missing skills, formatting issues, and keyword gaps.</p>
+                <ul class="spotlight-checklist">
+                    <li><span class="check-icon">✓</span> Check CV Score and receive actionable optimization advice</li>
+                    <li><span class="check-icon">✓</span> Detect missing keywords, hard skills, and certification matches</li>
+                    <li><span class="check-icon">✓</span> Eliminate parsing errors that cause automated job rejections</li>
+                </ul>
+                <a href="/resume-score-checker/" class="btn-spotlight-cta">Check Your Resume →</a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 9: BEST PRACTICES & GUIDES ===== -->
+        <div class="section-headline-wrap">
+            <h3>📚 Best Practices &amp; Guides</h3>
+        </div>
+
+        <div class="guides-grid">
+            <!-- Guide 1 -->
+            <div class="guide-card">
+                <div>
+                    <span class="guide-tag">Career Advice</span>
+                    <h4>Writing a Winning Resume</h4>
+                    <ul class="guide-checklist">
+                        <li>• Use standard ATS-friendly headers and clean typography</li>
+                        <li>• Tailor skill keywords specifically to each job description</li>
+                        <li>• Highlight measurable impact with numbers and metrics</li>
+                    </ul>
+                </div>
+                <a href="/blogs/" class="btn-guide-link">Learn Solutions &gt;</a>
+            </div>
+
+            <!-- Guide 2 -->
+            <div class="guide-card">
+                <div>
+                    <span class="guide-tag">Data Security</span>
+                    <h4>Improving Your File Security</h4>
+                    <ul class="guide-checklist">
+                        <li>• Why in-browser client-side file conversions are safer</li>
+                        <li>• Protecting private business documents from third-party servers</li>
+                        <li>• Best practices for password protecting confidential PDFs</li>
+                    </ul>
+                </div>
+                <a href="/blogs/" class="btn-guide-link">Learn Solutions &gt;</a>
+            </div>
+
+            <!-- Guide 3 -->
+            <div class="guide-card">
+                <div>
+                    <span class="guide-tag">Recruitment Workflow</span>
+                    <h4>Using the HR Bulk Screener</h4>
+                    <ul class="guide-checklist">
+                        <li>• How to screen 300+ applicant CVs in under 2 minutes</li>
+                        <li>• Weighting required vs nice-to-have job skills effectively</li>
+                        <li>• Exporting clean shortlist spreadsheets for hiring managers</li>
+                    </ul>
+                </div>
+                <a href="/hr-helper/" class="btn-guide-link">Learn Solutions &gt;</a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 10: USER STORIES & FEEDBACK ===== -->
+        <div class="section-headline-wrap">
+            <h3>💬 User Stories &amp; Feedback</h3>
+        </div>
+
+        <div class="testimonials-grid">
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card">
+                <div>
+                    <div class="quote-icon">“</div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The ATS Checker showed me 4 critical skills missing from my resume. After updating, I got 3 interview calls within 2 weeks!"</p>
+                </div>
+                <div class="testimonial-user">
+                    <div class="user-avatar-initials avatar-blue">JD</div>
                     <div>
-                        <div class="icon-badge bg-green">⇄</div>
-                        <h3>File Converter</h3>
-                        <p>Convert PDF, Word, Excel, Images and more. 34+ tools available with zero server uploads.</p>
+                        <div class="user-meta-name">John D.</div>
+                        <div class="user-meta-role">Full-Stack Developer</div>
                     </div>
-                    <a href="/converter/" class="btn-card-action btn-card-green">Explore Converters →</a>
                 </div>
+            </div>
 
-                <!-- Card 2: Resume Builder -->
-                <div class="pop-card">
+            <!-- Testimonial 2 -->
+            <div class="testimonial-card">
+                <div>
+                    <div class="quote-icon">“</div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Saved our recruitment team over 10 hours screening 250 candidate resumes. The private browser processing is incredible."</p>
+                </div>
+                <div class="testimonial-user">
+                    <div class="user-avatar-initials avatar-purple">SL</div>
                     <div>
-                        <div class="icon-badge bg-purple">📝</div>
-                        <h3>Resume Builder</h3>
-                        <p>Create professional, ATS-friendly resumes in minutes with 7 templates & photo upload.</p>
+                        <div class="user-meta-name">Sarah L.</div>
+                        <div class="user-meta-role">Talent Acquisition Lead</div>
                     </div>
-                    <a href="/resume-cv-maker/" class="btn-card-action btn-card-purple">Create Resume →</a>
                 </div>
+            </div>
 
-                <!-- Card 3: ATS Checker -->
-                <div class="pop-card">
+            <!-- Testimonial 3 -->
+            <div class="testimonial-card">
+                <div>
+                    <div class="quote-icon">“</div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Zero wait times, no annoying subscription popups, and totally private client-side conversions. My daily go-to toolkit."</p>
+                </div>
+                <div class="testimonial-user">
+                    <div class="user-avatar-initials avatar-green">AR</div>
                     <div>
-                        <div class="icon-badge bg-orange">🎯</div>
-                        <h3>ATS Checker</h3>
-                        <p>Check your resume score against job descriptions and improve your interview chances.</p>
+                        <div class="user-meta-name">Ahmad R.</div>
+                        <div class="user-meta-role">Product Designer</div>
                     </div>
-                    <a href="/resume-score-checker/" class="btn-card-action btn-card-orange">Check ATS Score →</a>
                 </div>
+            </div>
 
-                <!-- Card 4: HR Bulk Helper -->
-                <div class="pop-card">
+            <!-- Testimonial 4 -->
+            <div class="testimonial-card">
+                <div>
+                    <div class="quote-icon">“</div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Creating my CV took less than 10 minutes. The formatting looks super sharp and clean on mobile as well as PDF export."</p>
+                </div>
+                <div class="testimonial-user">
+                    <div class="user-avatar-initials avatar-orange">EM</div>
                     <div>
-                        <div class="icon-badge bg-blue">👥</div>
-                        <h3>HR Bulk Helper <span class="nav-badge" style="vertical-align:middle; margin-left:0.3rem;">New</span></h3>
-                        <p>Screen and rank up to 300+ candidate resumes in seconds privately in browser.</p>
-                    </div>
-                    <a href="/hr-helper/" class="btn-card-action btn-card-blue">Start Screening →</a>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== HOW IT WORKS ===== -->
-        <section class="section-wrap">
-            <div class="how-works-box">
-                <div class="section-head">
-                    <h2>How It Works</h2>
-                    <p>Simple steps. Powerful results.</p>
-                </div>
-
-                <div class="steps-grid">
-                    <div class="step-item">
-                        <div class="step-icon-num bg-purple">1</div>
-                        <h4>Choose Your Tool</h4>
-                        <p>Select from file converters, resume tools, or HR bulk helper.</p>
-                    </div>
-                    <div class="step-item">
-                        <div class="step-icon-num bg-blue">2</div>
-                        <h4>Upload / Input</h4>
-                        <p>Upload your files or provide the required resume details.</p>
-                    </div>
-                    <div class="step-item">
-                        <div class="step-icon-num bg-purple">3</div>
-                        <h4>We Process Locally</h4>
-                        <p>All processing happens inside your browser. No data leaves your machine.</p>
-                    </div>
-                    <div class="step-item">
-                        <div class="step-icon-num bg-green">4</div>
-                        <h4>Get Instant Results</h4>
-                        <p>Download, copy, or export your processed results instantly.</p>
+                        <div class="user-meta-name">Elena M.</div>
+                        <div class="user-meta-role">Marketing Specialist</div>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
 
-        <!-- ===== WHY CHOOSE AURATOOLKIT360 ===== -->
-        <section class="section-wrap">
-            <div class="section-head">
-                <h2>Why Choose AuraToolkit360?</h2>
-                <p>Designed for speed, maximum privacy, and professional performance</p>
-            </div>
-
-            <div class="why-grid">
-                <div class="why-box">
-                    <div class="icon">🛡️</div>
-                    <h4>100% Private</h4>
-                    <p>All files and data stay in your browser.</p>
-                </div>
-                <div class="why-box">
-                    <div class="icon">⚡</div>
-                    <h4>Super Fast</h4>
-                    <p>Lightning fast processing without any wait.</p>
-                </div>
-                <div class="why-box">
-                    <div class="icon">💻</div>
-                    <h4>No Sign-Up</h4>
-                    <p>No registration or installation required.</p>
-                </div>
-                <div class="why-box">
-                    <div class="icon">✏️</div>
-                    <h4>Always Free</h4>
-                    <p>All core tools are completely free to use.</p>
-                </div>
-                <div class="why-box">
-                    <div class="icon">🌺</div>
-                    <h4>Works Offline</h4>
-                    <p>Most tools work even without internet connection.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== STATS BANNER ===== -->
-        <section class="stats-banner">
-            <div class="stat-item">
-                <div class="num">30+</div>
-                <div class="label">File Tools</div>
-            </div>
-            <div class="stat-item">
-                <div class="num">7+</div>
-                <div class="label">Resume Templates</div>
-            </div>
-            <div class="stat-item">
-                <div class="num">300+</div>
-                <div class="label">CVs in Bulk</div>
-            </div>
-            <div class="stat-item">
-                <div class="num">100%</div>
-                <div class="label">Private Processing</div>
-            </div>
-            <div class="stat-item">
-                <div class="num">0</div>
-                <div class="label">Sign-Up Required</div>
-            </div>
-        </section>
-
-        <!-- ===== ROCKET CTA BANNER ===== -->
-        <section class="section-wrap">
-            <div class="cta-rocket-banner">
-                <div class="cta-left">
-                    <div class="cta-rocket-icon">🚀</div>
-                    <div>
-                        <h3>Get More Done In Less Time</h3>
-                        <p>Join thousands of users who save hours every week with AuraToolkit360.</p>
-                        <div style="display:flex; gap:0.8rem; flex-wrap:wrap;">
-                            <a href="/converter/" class="btn-hero-primary" style="padding:0.65rem 1.4rem; font-size:0.88rem;">Explore All Tools →</a>
-                            <a href="/hr-helper/" class="btn-hero-outline" style="padding:0.65rem 1.4rem; font-size:0.88rem;">Try HR Helper Now 👥</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div style="background:rgba(15,23,42,0.6); border:1px solid rgba(16,185,129,0.3); padding:1.2rem; border-radius:18px; max-width:280px;">
-                    <div style="color:#34d399; font-weight:800; font-size:0.9rem; margin-bottom:0.3rem; display:flex; align-items:center; gap:0.4rem;">
-                        🛡️ Privacy First
-                    </div>
-                    <div style="color:#94a3b8; font-size:0.8rem; line-height:1.4;">
-                        We respect your privacy. Your data is yours and stays in your browser.
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===== ALL TOOLS CATEGORY DIRECTORY ===== -->
-        <section class="section-wrap">
-            <div class="section-head" style="text-align:left; margin-bottom:1.5rem;">
-                <h2>All Tools Directory</h2>
-                <p>Browse all 34+ free browser-based tools</p>
+        <!-- ===== SECTION 11: ALL TOOLS DIRECTORY (EXPANDED FOR MAXIMUM DISCOVERABILITY) ===== -->
+        <div class="directory-wrap">
+            <div class="section-headline-wrap">
+                <h3>🗂️ Complete Tool Suite Directory</h3>
             </div>
 
-            <!-- Category: Office Documents -->
-            <div class="category-block">
-                <div class="category-title">📝 Office Document Tools</div>
-                <div class="tools-grid">
-                    <a href="/converter/word-to-pdf/" class="tool-link-card"><span class="icon">📝→📕</span><span class="name">Word to PDF</span></a>
-                    <a href="/converter/pdf-to-word/" class="tool-link-card"><span class="icon">📕→📝</span><span class="name">PDF to Word</span></a>
-                    <a href="/converter/ppt-to-pdf/" class="tool-link-card"><span class="icon">📊→📕</span><span class="name">PPT to PDF</span></a>
-                    <a href="/converter/excel-to-pdf/" class="tool-link-card"><span class="icon">📗→📕</span><span class="name">Excel to PDF</span></a>
-                    <a href="/converter/" class="tool-link-card"><span class="icon">📄→📝</span><span class="name">RTF to DOCX</span></a>
-                    <a href="/converter/" class="tool-link-card"><span class="icon">📄→📕</span><span class="name">TXT to PDF</span></a>
-                    <a href="/converter/" class="tool-link-card"><span class="icon">📝→📄</span><span class="name">DOCX to TXT</span></a>
-                    <a href="/converter/" class="tool-link-card"><span class="icon">📗→📄</span><span class="name">Excel to CSV</span></a>
+            <!-- Category: Office & PDF -->
+            <div class="directory-category-card">
+                <div class="directory-cat-title">📕 PDF &amp; Office Document Tools</div>
+                <div class="directory-links-grid">
+                    <a href="/converter/pdf-to-word/" class="dir-link">📕→📝 PDF to Word</a>
+                    <a href="/converter/word-to-pdf/" class="dir-link">📝→📕 Word to PDF</a>
+                    <a href="/converter/merge-pdf/" class="dir-link">➕ Merge PDF</a>
+                    <a href="/converter/split-pdf/" class="dir-link">✂️ Split PDF</a>
+                    <a href="/converter/compress-pdf/" class="dir-link">🗜️ Compress PDF</a>
+                    <a href="/converter/excel-to-pdf/" class="dir-link">📗→📕 Excel to PDF</a>
+                    <a href="/converter/ppt-to-pdf/" class="dir-link">📊→📕 PPT to PDF</a>
+                    <a href="/converter/pdf-to-jpg/" class="dir-link">🖼️ PDF to JPG Image</a>
+                    <a href="/converter/png-to-pdf/" class="dir-link">📄 PNG to PDF</a>
                 </div>
             </div>
 
-            <!-- Category: PDF Tools -->
-            <div class="category-block">
-                <div class="category-title">📕 PDF Utility Tools</div>
-                <div class="tools-grid">
-                    <a href="/converter/merge-pdf/" class="tool-link-card"><span class="icon">➕</span><span class="name">Merge PDF</span></a>
-                    <a href="/converter/split-pdf/" class="tool-link-card"><span class="icon">✂️</span><span class="name">Split PDF</span></a>
-                    <a href="/converter/compress-pdf/" class="tool-link-card"><span class="icon">🗜️</span><span class="name">Compress PDF</span></a>
-                    <a href="/converter/" class="tool-link-card"><span class="icon">🔄</span><span class="name">Rotate PDF</span></a>
-                    <a href="/converter/" class="tool-link-card"><span class="icon">🔒</span><span class="name">Lock PDF</span></a>
-                    <a href="/converter/" class="tool-link-card"><span class="icon">🔓</span><span class="name">Unlock PDF</span></a>
-                    <a href="/converter/" class="tool-link-card"><span class="icon">💧</span><span class="name">Add Watermark</span></a>
-                    <a href="/converter/" class="tool-link-card"><span class="icon">🗑️</span><span class="name">Delete Pages</span></a>
+            <!-- Category: Photo & Image -->
+            <div class="directory-category-card">
+                <div class="directory-cat-title">🖼️ Image, Photo &amp; Signature Tools</div>
+                <div class="directory-links-grid">
+                    <a href="/converter/jpg-to-pdf/" class="dir-link">🖼️→📕 Image to PDF</a>
+                    <a href="/converter/ocr-to-text/" class="dir-link">📄 OCR Image to Text</a>
+                    <a href="/converter/passport-photo-maker/" class="dir-link">🛂 Passport Photo Maker</a>
+                    <a href="/converter/resize-signature/" class="dir-link">✍️ Resize Signature Tool</a>
+                    <a href="/converter/merge-photo-signature/" class="dir-link">🔗 Merge Photo &amp; Sign</a>
+                    <a href="/converter/resize-image/" class="dir-link">📏 Resize Image (Pixels/CM)</a>
+                    <a href="/converter/compress-image/" class="dir-link">🗜️ Compress Image Size</a>
+                    <a href="/converter/compress-image-target/" class="dir-link">🎯 Target KB Compressor</a>
+                    <a href="/converter/crop-rotate-image/" class="dir-link">✂️ Crop &amp; Rotate Image</a>
+                    <a href="/converter/watermark-image/" class="dir-link">💧 Image Watermark Tool</a>
+                    <a href="/converter/favicon-generator/" class="dir-link">🌟 Favicon Generator</a>
                 </div>
             </div>
 
-                                    <!-- Category: Text Utilities & Security (RabbitTools Suite) -->
-            <div class="category-block">
-                <div class="category-title">🛠️ Text Utilities & Security</div>
-                <div class="tools-grid">
-                    <a href="/converter/word-counter/" class="tool-link-card"><span class="icon">📊</span><span class="name">Word & Character Counter</span></a>
-                    <a href="/converter/case-converter/" class="tool-link-card"><span class="icon">🔤</span><span class="name">Text Case Converter</span></a>
-                    <a href="/converter/password-generator/" class="tool-link-card"><span class="icon">🔑</span><span class="name">Secure Password Generator</span></a>
-                    <a href="/converter/compress-video/" class="tool-link-card"><span class="icon">🎥</span><span class="name">Compress Video Tool</span></a>
-                    <a href="/converter/watermark-image/" class="tool-link-card"><span class="icon">💧</span><span class="name">Image Watermark Tool</span></a>
+            <!-- Category: Media & Audio -->
+            <div class="directory-category-card">
+                <div class="directory-cat-title">🎬 Video &amp; Audio Converters</div>
+                <div class="directory-links-grid">
+                    <a href="/converter/compress-video/" class="dir-link">🎬 Compress Video Online</a>
+                    <a href="/converter/mp3-converter/" class="dir-link">🎵 Audio &amp; Video to MP3</a>
                 </div>
             </div>
 
-<!-- Category: Passport, Signature & Photo Tools (PI7 Suite) -->
-            <div class="category-block">
-                <div class="category-title">📸 Passport, Signature & Photo Tools</div>
-                <div class="tools-grid">
-                    <a href="/converter/passport-photo-maker/" class="tool-link-card"><span class="icon">🖼️</span><span class="name">Passport Photo Maker</span></a>
-                    <a href="/converter/resize-signature/" class="tool-link-card"><span class="icon">✍️</span><span class="name">Resize Signature Tool</span></a>
-                    <a href="/converter/crop-rotate-image/" class="tool-link-card"><span class="icon">✂️</span><span class="name">Crop & Rotate Image</span></a>
-                    <a href="/converter/resize-image/" class="tool-link-card"><span class="icon">📏</span><span class="name">Resize Image (Pixels/CM)</span></a>
-                    <a href="/converter/compress-image-target/" class="tool-link-card"><span class="icon">🗜️</span><span class="name">Compress Image to KB</span></a>
-                    <a href="/converter/favicon-generator/" class="tool-link-card"><span class="icon">🌟</span><span class="name">Favicon & ICO Generator</span></a>
+            <!-- Category: Career & Recruiter -->
+            <div class="directory-category-card">
+                <div class="directory-cat-title">💼 Career, Resume &amp; Recruiter Automation</div>
+                <div class="directory-links-grid">
+                    <a href="/resume-cv-maker/" class="dir-link">📝 Resume Builder (12 ATS Templates)</a>
+                    <a href="/cover-letter-maker/" class="dir-link">✉️ ATS Cover Letter Builder</a>
+                    <a href="/resume-score-checker/" class="dir-link">🎯 ATS Resume Score Checker</a>
+                    <a href="/hr-helper/" class="dir-link">👥 HR Bulk Candidate Screener</a>
+                    <a href="/paraphrasing-tool/" class="dir-link">✨ Paraphrasing &amp; Rewrite</a>
+                    <a href="/converter/word-counter/" class="dir-link">📊 Word &amp; Character Counter</a>
+                    <a href="/converter/case-converter/" class="dir-link">🔤 Text Case Converter</a>
+                    <a href="/converter/password-generator/" class="dir-link">🔑 Secure Password Tool</a>
                 </div>
             </div>
 
-<!-- Category: Image & OCR Tools -->
-            <div class="category-block">
-                <div class="category-title">🖼️ Image & OCR Tools</div>
-                <div class="tools-grid">
-                    <a href="/converter/jpg-to-pdf/" class="tool-link-card"><span class="icon">🖼️→📕</span><span class="name">Image to PDF</span></a>
-                    <a href="/converter/ocr-to-text/" class="tool-link-card"><span class="icon">🖼️→📝</span><span class="name">Image to Word (OCR)</span></a>
-                    <a href="/converter/ocr-to-text/" class="tool-link-card"><span class="icon">📄</span><span class="name">OCR to Text</span></a>
-                    <a href="/converter/" class="tool-link-card"><span class="icon">JPG→PNG</span><span class="name">JPG to PNG</span></a>
-                    <a href="/converter/" class="tool-link-card"><span class="icon">PNG→JPG</span><span class="name">PNG to JPG</span></a>
-                    <a href="/converter/" class="tool-link-card"><span class="icon">WEBP→PNG</span><span class="name">WEBP to PNG</span></a>
-                    <a href="/converter/compress-image/" class="tool-link-card"><span class="icon">🗜️</span><span class="name">Compress Image</span></a>
+            <!-- Category: Calculators & Converters -->
+            <div class="directory-category-card">
+                <div class="directory-cat-title">⏱️ Time, Currency &amp; Math Converters</div>
+                <div class="directory-links-grid">
+                    <a href="/converter/age-calculator/" class="dir-link">🎂 Exact Age Calculator</a>
+                    <a href="/converter/time-converter/" class="dir-link">⏱️ Time Units &amp; Duration</a>
+                    <a href="/converter/currency-converter/" class="dir-link">💵 Live Forex Currency</a>
+                    <a href="/converter/unit-converter/" class="dir-link">📐 Universal Unit Converter</a>
+                    <a href="/converter/percentage-calculator/" class="dir-link">🔢 5-in-1 Percentage Tool</a>
+                    <a href="/converter/bmi-calculator/" class="dir-link">❤️ BMI Health Calculator</a>
+                    <a href="/converter/emi-calculator/" class="dir-link">🏦 Loan &amp; Car EMI</a>
+                    <a href="/converter/zakat-calculator/" class="dir-link">🌙 2.5% Zakat Calculator</a>
                 </div>
             </div>
+        </div>
 
-            <!-- Category: Resume & HR Tools -->
-            <div class="category-block">
-                <div class="category-title">💼 Resume & HR Recruiter Tools</div>
-                <div class="tools-grid">
-                    <a href="/resume-cv-maker/" class="tool-link-card"><span class="icon">📄</span><span class="name">Resume CV Maker (7 Templates)</span></a>
-                    <a href="/resume-score-checker/" class="tool-link-card"><span class="icon">🎯</span><span class="name">ATS Resume Score Checker</span></a>
-                    <a href="/hr-helper/" class="tool-link-card"><span class="icon">👥</span><span class="name">HR Bulk Candidate Screening</span></a>
-                </div>
-            </div>
-        </section>
     </main>
 
-        <!-- ===== FOOTER ===== -->
+    <!-- ===== FOOTER ===== -->
+    <!-- ===== FOOTER ===== -->
     <footer class="aura-footer-v2">
         <div class="footer-inner">
             <!-- Col 1: Brand Info & Status -->
             <div class="footer-col footer-col-brand">
                 <a href="/" class="footer-brand-logo" aria-label="AuraToolkit360 Home">
-                    <span class="footer-logo-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="36" height="36" role="img" aria-hidden="true">
-                            <defs>
-                                <linearGradient id="footerAtkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" stop-color="#4F46E5"/>
-                                    <stop offset="100%" stop-color="#06B6D4"/>
-                                </linearGradient>
-                            </defs>
-                            <rect width="64" height="64" rx="16" fill="url(#footerAtkGrad)"/>
-                            <circle cx="32" cy="32" r="18" fill="rgba(255,255,255,0.18)"/>
-                            <path d="M22 42L32 20l10 22h-5l-2.1-5h-5.8L27 42h-5zm9.9-8h4.2L34 25.7 31.9 34z" fill="#fff"/>
-                        </svg>
-                    </span>
-                    <span class="footer-brand-name">AuraToolkit<span>360</span></span>
+                    <img src="/assets/auratoolkit-logo-white-text.png" alt="AuraToolkit360" class="footer-brand-logo-img" height="34" style="height:34px; width:auto; max-width:210px; object-fit:contain; display:block;">
                 </a>
                 <p class="footer-brand-desc">
                     Private, lightning-fast digital toolkit for HR leaders, job seekers, and digital creators. Built for confidential, in-browser execution with zero tracking.
                 </p>
                 <div class="footer-status-pill">
-                    <span class="status-green-dot">●</span> All 30+ Tools Operational
+                    <span class="status-green-dot">●</span> All 59+ Tools Operational
+                </div>
+                <div class="footer-share-row">
+                    <button type="button" class="footer-share-btn btn-share-wa" onclick="AuraShare.whatsapp()" title="Share on WhatsApp" aria-label="Share on WhatsApp">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                        <span>WhatsApp</span>
+                    </button>
+                    <button type="button" class="footer-share-btn btn-share-li" onclick="AuraShare.linkedin()" title="Share on LinkedIn" aria-label="Share on LinkedIn">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        <span>LinkedIn</span>
+                    </button>
+                    <button type="button" class="footer-share-btn btn-share-x" onclick="AuraShare.twitter()" title="Share on X" aria-label="Share on X">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        <span>Post on X</span>
+                    </button>
+                    <button type="button" class="footer-share-btn btn-share-copy" onclick="AuraShare.copyLink(this)" title="Copy Link to Clipboard" aria-label="Copy Link">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                        <span>Copy Link</span>
+                    </button>
                 </div>
             </div>
 
@@ -928,7 +2355,6 @@
                     <li><a href="/resume-score-checker/">ATS Score Checker</a></li>
                     <li><a href="/resume-cv-maker/">ATS Resume Builder</a></li>
                     <li><a href="/cover-letter-maker/">Cover Letter Generator</a></li>
-                    <li><a href="/resume-score-checker/#job-match">Job Description Matcher</a></li>
                 </ul>
             </div>
 
@@ -946,13 +2372,13 @@
 
             <!-- Col 4: DATA & MEDIA -->
             <div class="footer-col">
-                <h5 class="footer-col-title">DAILY TOOLS &amp; DATA</h5>
+                <h5 class="footer-col-title">DATA &amp; MEDIA</h5>
                 <ul class="footer-links-list">
-                    <li><a href="/converter/age-calculator/">Age Calculator</a></li>
-                    <li><a href="/converter/currency-converter/">Currency Converter</a></li>
+                    <li><a href="/converter/compress-image/">Image Compressor</a></li>
+                    <li><a href="/converter/ocr-to-text/">OCR Text Extractor</a></li>
                     <li><a href="/converter/time-converter/">Time Converter</a></li>
-                    <li><a href="/converter/unit-converter/">Unit Converter</a></li>
-                    <li><a href="/converter/percentage-calculator/">Percentage Calculator</a></li>
+                    <li><a href="/converter/bmi-calculator/">BMI Calculator</a></li>
+                    <li><a href="/converter/passport-photo-maker/">Passport Photo Maker</a></li>
                 </ul>
             </div>
         </div>
@@ -965,125 +2391,294 @@
                 <a href="/about/#privacy">Privacy Architecture</a>
                 <a href="/terms/">Terms</a>
                 <a href="/privacy-policy/#gdpr">GDPR Compliance</a>
+                <a href="/disclaimer/">Disclaimer</a>
                 <a href="https://auratoolkit360.com/" class="footer-domain-link">auratoolkit360.com <span class="arrow-up-right">↗</span></a>
             </div>
         </div>
     </footer>
 
-    <!-- ===== SEARCH ENGINE LOGIC ===== -->
+    <!-- ===== SCRIPT: CAROUSEL, SEARCH & SMART RECENT ACTIVITY ===== -->
     <script>
+        // --- 1. FEATURED CAROUSEL LOGIC ---
+        let currentSlideIndex = 0;
+        const totalSlides = 3;
+        const slidesContainer = document.getElementById('carouselSlides');
+        const dots = document.querySelectorAll('.carousel-dot');
+        let autoSlideTimer = null;
+
+        function updateSlideUI() {
+            slidesContainer.style.transform = `translateX(-${currentSlideIndex * 100}%)`;
+            dots.forEach((dot, idx) => {
+                dot.classList.toggle('active', idx === currentSlideIndex);
+            });
+        }
+
+        function nextSlide() {
+            currentSlideIndex = (currentSlideIndex + 1) % totalSlides;
+            updateSlideUI();
+            resetAutoSlide();
+        }
+
+        function prevSlide() {
+            currentSlideIndex = (currentSlideIndex - 1 + totalSlides) % totalSlides;
+            updateSlideUI();
+            resetAutoSlide();
+        }
+
+        function goToSlide(idx) {
+            currentSlideIndex = idx;
+            updateSlideUI();
+            resetAutoSlide();
+        }
+
+        function startAutoSlide() {
+            autoSlideTimer = setInterval(() => {
+                nextSlide();
+            }, 6500);
+        }
+
+        function resetAutoSlide() {
+            clearInterval(autoSlideTimer);
+            startAutoSlide();
+        }
+
+        startAutoSlide();
+
+        // Pause carousel on hover
+        const carouselWrapper = document.getElementById('carouselWrapper');
+        if (carouselWrapper) {
+            carouselWrapper.addEventListener('mouseenter', () => clearInterval(autoSlideTimer));
+            carouselWrapper.addEventListener('mouseleave', () => startAutoSlide());
+        }
+
+        // --- 2. SEARCH DATABASE & FILTER ENGINE ---
         const toolsDatabase = [
-            { name: "Word & Character Counter", icon: "📊", url: "/converter/word-counter/", category: "Utilities", keywords: ["word & character counter", "counter", "case", "password", "video", "watermark"] },
-            { name: "Text Case Converter", icon: "🔤", url: "/converter/case-converter/", category: "Utilities", keywords: ["text case converter", "counter", "case", "password", "video", "watermark"] },
-            { name: "Secure Password Generator", icon: "🔑", url: "/converter/password-generator/", category: "Utilities", keywords: ["secure password generator", "counter", "case", "password", "video", "watermark"] },
-            { name: "Compress Video Online", icon: "🎥", url: "/converter/compress-video/", category: "Utilities", keywords: ["compress video online", "counter", "case", "password", "video", "watermark"] },
-            { name: "Image Watermark Tool", icon: "💧", url: "/converter/watermark-image/", category: "Utilities", keywords: ["image watermark tool", "counter", "case", "password", "video", "watermark"] },
-            { name: "Passport Photo Maker", icon: "🖼️", url: "/converter/passport-photo-maker/", category: "Photo & Image", keywords: ["passport photo maker", "photo", "image", "passport", "signature", "resize", "crop", "compress"] },
-            { name: "Resize Signature Tool", icon: "✍️", url: "/converter/resize-signature/", category: "Photo & Image", keywords: ["resize signature tool", "photo", "image", "passport", "signature", "resize", "crop", "compress"] },
-            { name: "Merge Photo & Signature", icon: "🖼️+✍️", url: "/converter/merge-photo-signature/", category: "Photo & Image", keywords: ["merge photo & signature", "photo", "image", "passport", "signature", "resize", "crop", "compress"] },
-            { name: "Crop & Rotate Image", icon: "✂️", url: "/converter/crop-rotate-image/", category: "Photo & Image", keywords: ["crop & rotate image", "photo", "image", "passport", "signature", "resize", "crop", "compress"] },
-            { name: "Resize Image (Pixels, CM, Inches)", icon: "📏", url: "/converter/resize-image/", category: "Photo & Image", keywords: ["resize image (pixels, cm, inches)", "photo", "image", "passport", "signature", "resize", "crop", "compress"] },
-            { name: "Compress Image to Target KB", icon: "🗜️", url: "/converter/compress-image-target/", category: "Photo & Image", keywords: ["compress image to target kb", "photo", "image", "passport", "signature", "resize", "crop", "compress"] },
-            { name: "Favicon & ICO Generator", icon: "🌟", url: "/converter/favicon-generator/", category: "Photo & Image", keywords: ["favicon & ico generator", "photo", "image", "passport", "signature", "resize", "crop", "compress"] },
-            { name: "MP3 Audio Converter", icon: "🎵", url: "/converter/mp3-converter/", category: "Audio", keywords: ["mp3", "audio", "wav", "convert", "video to mp3", "extract"] },
-            { name: "Paraphrasing Tool", icon: "✨", url: "/paraphrasing-tool/", category: "Writing", keywords: ["paraphrasing", "rewrite", "text", "essay", "resume", "sentence"] },
-            { name: "PDF to Word", icon: "📕→📝", url: "/converter/pdf-to-word/", category: "Office", keywords: ["pdf", "word", "docx", "convert", "document"] },
-            { name: "Word to PDF", icon: "📝→📕", url: "/converter/word-to-pdf/", category: "Office", keywords: ["word", "docx", "pdf", "convert", "document"] },
-            { name: "PDF to JPG", icon: "🖼️", url: "/converter/pdf-to-jpg/", category: "PDF", keywords: ["pdf", "jpg", "png", "image", "convert"] },
-            { name: "JPG to PDF", icon: "🖼️→📕", url: "/converter/jpg-to-pdf/", category: "Image", keywords: ["jpg", "pdf", "image", "convert"] },
-            { name: "PNG to PDF", icon: "🖼️→📕", url: "/converter/png-to-pdf/", category: "Image", keywords: ["png", "pdf", "image", "convert"] },
-            { name: "Compress PDF", icon: "🗜️", url: "/converter/compress-pdf/", category: "PDF", keywords: ["compress", "reduce", "size", "pdf"] },
-            { name: "Merge PDF", icon: "➕", url: "/converter/merge-pdf/", category: "PDF", keywords: ["merge", "combine", "join", "pdf"] },
-            { name: "Split PDF", icon: "✂️", url: "/converter/split-pdf/", category: "PDF", keywords: ["split", "divide", "pages", "pdf"] },
-            { name: "OCR Image to Text", icon: "📄", url: "/converter/ocr-to-text/", category: "Image", keywords: ["ocr", "image", "text", "extract", "scan"] },
-            { name: "Excel to PDF", icon: "📗→📕", url: "/converter/excel-to-pdf/", category: "Office", keywords: ["excel", "xlsx", "pdf", "convert"] },
-            { name: "PPT to PDF", icon: "📊→📕", url: "/converter/ppt-to-pdf/", category: "Office", keywords: ["ppt", "powerpoint", "pdf", "convert"] },
-            { name: "Compress Image", icon: "🗜️", url: "/converter/compress-image/", category: "Image", keywords: ["compress", "reduce", "image", "photo"] },
-            { name: "Resume CV Maker", icon: "📄", url: "/resume-cv-maker/", category: "Resume", keywords: ["resume", "cv", "builder", "create", "photo", "templates"] },
-            { name: "ATS Resume Score Checker", icon: "🎯", url: "/resume-score-checker/", category: "Resume", keywords: ["ats", "score", "checker", "resume", "job description"] },
-            { name: "Bulk Resume Screening", icon: "👥", url: "/hr-helper/", category: "HR", keywords: ["hr", "bulk", "screening", "resume", "recruitment"] },
-            { name: "Privacy Policy", icon: "🔒", url: "/privacy-policy/", category: "Legal", keywords: ["privacy", "policy", "gdpr", "ccpa", "cookies", "data", "terms"] },
-            { name: "Terms of Service", icon: "📜", url: "/terms/", category: "Legal", keywords: ["terms", "service", "conditions", "legal", "rules"] },
-            { name: "Disclaimer Statement", icon: "⚖️", url: "/disclaimer/", category: "Legal", keywords: ["disclaimer", "legal", "liability"] },
-            { name: "About Us", icon: "ℹ️", url: "/about/", category: "Company", keywords: ["about", "mission", "founder", "hr"] },
-            { name: "Contact Support", icon: "📧", url: "/contact/", category: "Support", keywords: ["contact", "email", "support", "feedback"] }
+            // Core Career & HR Tools
+            { name: "ATS Resume Builder (12 Templates)", icon: "📝", url: "/resume-cv-maker/", category: "Career", keywords: ["resume", "cv builder", "maker", "templates", "ats cv", "curriculum vitae", "docx resume", "pdf resume", "europass", "student resume"] },
+            { name: "ATS Cover Letter Builder", icon: "✉️", url: "/cover-letter-maker/", category: "Career", keywords: ["cover letter", "cover letter builder", "job application", "ats letter", "star format", "recruiter letter"] },
+            { name: "ATS Resume Score Checker", icon: "🎯", url: "/resume-score-checker/", category: "Career", keywords: ["ats", "score checker", "cv test", "resume match", "job description matcher", "keyword scanner"] },
+            { name: "HR Bulk Candidate Screener", icon: "👥", url: "/hr-helper/", category: "HR", keywords: ["hr helper", "bulk screening", "recruiting", "batch parse", "shortlist", "candidate filter"] },
+            { name: "Paraphrasing Tool & Text Rewriter", icon: "✨", url: "/paraphrasing-tool/", category: "Writing", keywords: ["paraphrase", "paraphrasing tool", "rewrite", "rewriter", "sentence rewrite", "essay rewriter", "article spinner", "grammar"] },
+
+            // Calculators & Converters
+            { name: "Exact Age Calculator", icon: "🎂", url: "/converter/age-calculator/", category: "Time & Date", keywords: ["age", "age calculator", "birthday", "dob", "date of birth", "calculate age", "how old am i", "next birthday", "zodiac"] },
+            { name: "Time & Duration Converter", icon: "⏱️", url: "/converter/time-converter/", category: "Time & Date", keywords: ["time", "time converter", "minutes to seconds", "seconds to minutes", "hours to minutes", "days to weeks", "duration", "days between dates", "business days"] },
+            { name: "Live Currency Converter", icon: "💵", url: "/converter/currency-converter/", category: "Currency", keywords: ["currency", "currency converter", "exchange rates", "usd to pkr", "forex", "money", "dollar rate", "aed to pkr", "sar to pkr", "eur to usd", "inr to usd"] },
+            { name: "Universal Unit Converter", icon: "📐", url: "/converter/unit-converter/", category: "Units", keywords: ["unit", "unit converter", "length", "weight", "area", "marla", "kanal", "sq ft", "temperature", "celsius to fahrenheit", "kg to lbs", "speed", "data storage"] },
+            { name: "5-in-1 Percentage Calculator", icon: "🔢", url: "/converter/percentage-calculator/", category: "Math", keywords: ["percentage", "percent", "percentage calculator", "marks percentage", "discount calculator", "gst tax", "sales tax", "exam marks"] },
+            { name: "BMI & Ideal Weight Calculator", icon: "❤️", url: "/converter/bmi-calculator/", category: "Health", keywords: ["bmi", "bmi calculator", "body mass index", "weight", "ideal weight", "healthy weight", "diet"] },
+            { name: "Loan & Car EMI Calculator", icon: "🏦", url: "/converter/emi-calculator/", category: "Finance", keywords: ["emi", "emi calculator", "loan calculator", "car loan", "home loan", "interest calculator", "installment", "monthly emi"] },
+            { name: "2.5% Zakat Calculator", icon: "🌙", url: "/converter/zakat-calculator/", category: "Finance", keywords: ["zakat", "zakat calculator", "calculate zakat", "gold zakat", "silver zakat", "nisab", "2.5%", "zakat on cash"] },
+
+            // PDF Tools
+            { name: "PDF to Word", icon: "📕", url: "/converter/pdf-to-word/", category: "Office", keywords: ["pdf to word", "convert", "docx", "edit pdf"] },
+            { name: "Word to PDF", icon: "📝", url: "/converter/word-to-pdf/", category: "Office", keywords: ["word to pdf", "docx to pdf", "doc to pdf"] },
+            { name: "Merge PDF", icon: "➕", url: "/converter/merge-pdf/", category: "PDF", keywords: ["merge pdf", "combine", "join", "combine pdfs"] },
+            { name: "Split PDF", icon: "✂️", url: "/converter/split-pdf/", category: "PDF", keywords: ["split pdf", "extract pages", "separate pdf"] },
+            { name: "Compress PDF", icon: "🗜️", url: "/converter/compress-pdf/", category: "PDF", keywords: ["compress pdf", "reduce size", "reduce pdf kb", "100kb pdf", "200kb pdf"] },
+            { name: "Excel to PDF", icon: "📗", url: "/converter/excel-to-pdf/", category: "Office", keywords: ["excel to pdf", "xlsx to pdf", "xls to pdf", "spreadsheet to pdf"] },
+            { name: "PPT to PDF", icon: "📊", url: "/converter/ppt-to-pdf/", category: "Office", keywords: ["ppt to pdf", "pptx to pdf", "powerpoint to pdf", "slides to pdf"] },
+            { name: "PDF to JPG", icon: "🖼️", url: "/converter/pdf-to-jpg/", category: "PDF", keywords: ["pdf to jpg", "pdf to image", "pdf to png", "extract images from pdf"] },
+            { name: "JPG to PDF", icon: "🖼️", url: "/converter/jpg-to-pdf/", category: "Image", keywords: ["jpg to pdf", "image to pdf", "jpeg to pdf"] },
+            { name: "PNG to PDF", icon: "📄", url: "/converter/png-to-pdf/", category: "Image", keywords: ["png to pdf", "transparent png to pdf", "convert png"] },
+
+            // Image & Photo Utilities
+            { name: "OCR Image to Text", icon: "📄", url: "/converter/ocr-to-text/", category: "Image", keywords: ["ocr", "scan", "extract text", "photo to text", "image ocr"] },
+            { name: "Compress Image", icon: "🗜️", url: "/converter/compress-image/", category: "Image", keywords: ["compress image", "reduce kb", "shrink photo", "jpg compress", "png compress"] },
+            { name: "Compress Image to Target KB", icon: "🎯", url: "/converter/compress-image-target/", category: "Image", keywords: ["target kb", "20kb", "50kb", "100kb", "compress photo to 20kb", "compress image target kb"] },
+            { name: "Resize Image (Pixels/CM)", icon: "📏", url: "/converter/resize-image/", category: "Image", keywords: ["resize image", "dimensions", "dpi", "pixels", "centimeters", "inches"] },
+            { name: "Crop & Rotate Image", icon: "✂️", url: "/converter/crop-rotate-image/", category: "Image", keywords: ["crop image", "rotate image", "flip photo", "square crop", "circle crop"] },
+            { name: "Image Watermark Tool", icon: "💧", url: "/converter/watermark-image/", category: "Image", keywords: ["watermark", "add watermark", "logo on photo", "text watermark", "protect photo"] },
+            { name: "Favicon & ICO Generator", icon: "🌟", url: "/converter/favicon-generator/", category: "Image", keywords: ["favicon", "ico generator", "16x16", "32x32", "website icon", "app icon"] },
+            { name: "Passport Photo Maker", icon: "🛂", url: "/converter/passport-photo-maker/", category: "Photo", keywords: ["passport photo", "visa", "2x2", "35x45mm", "white background", "biometric photo"] },
+            { name: "Resize Signature Tool", icon: "✍️", url: "/converter/resize-signature/", category: "Photo", keywords: ["signature", "resize signature", "signature 20kb", "signature 10kb", "exam signature"] },
+            { name: "Merge Photo & Signature", icon: "🔗", url: "/converter/merge-photo-signature/", category: "Photo", keywords: ["merge photo signature", "combine photo and sign", "exam admit card", "job portal photo sign"] },
+
+            // Video & Audio Converters
+            { name: "Compress Video Online", icon: "🎬", url: "/converter/compress-video/", category: "Media", keywords: ["compress video", "shrink video", "reduce mp4 size", "video size reducer", "video compressor"] },
+            { name: "Audio & Video to MP3 Converter", icon: "🎵", url: "/converter/mp3-converter/", category: "Media", keywords: ["mp3 converter", "video to mp3", "audio converter", "wav to mp3", "extract mp3", "music converter"] },
+
+            // Text & Security Utilities
+            { name: "Word & Character Counter", icon: "📊", url: "/converter/word-counter/", category: "Writing", keywords: ["word counter", "character count", "reading time", "sentence count"] },
+            { name: "Text Case Converter", icon: "🔤", url: "/converter/case-converter/", category: "Writing", keywords: ["case converter", "uppercase", "lowercase", "title case", "sentence case", "capitalize"] },
+            { name: "Secure Password Generator", icon: "🔑", url: "/converter/password-generator/", category: "Utilities", keywords: ["password generator", "security", "strong password", "random password"] }
         ];
 
         const searchInput = document.getElementById('searchInput');
-        const searchResults = document.getElementById('searchResults');
-        const clearBtn = document.getElementById('clearBtn');
+        const searchResultsBox = document.getElementById('searchResultsBox');
+        const searchClearBtn = document.getElementById('searchClearBtn');
 
         function performSearch(query) {
-            const trimmed = query.trim().toLowerCase();
-            if (trimmed === '') {
-                searchResults.classList.remove('show');
-                clearBtn.style.display = 'none';
+            const q = query.trim().toLowerCase();
+            if (!q) {
+                searchResultsBox.classList.remove('show');
+                searchClearBtn.style.display = 'none';
                 return;
             }
-            clearBtn.style.display = 'block';
+            searchClearBtn.style.display = 'block';
 
-            const results = toolsDatabase.filter(tool => {
-                const searchStr = tool.name.toLowerCase() + ' ' + tool.category.toLowerCase() + ' ' + tool.keywords.join(' ');
-                return searchStr.includes(trimmed);
+            const filtered = toolsDatabase.filter(t => {
+                const combined = (t.name + ' ' + t.category + ' ' + t.keywords.join(' ')).toLowerCase();
+                return combined.includes(q);
             });
 
-            if (results.length === 0) {
-                searchResults.innerHTML = `
-                    <div class="search-result-item" style="justify-content:center; color:#94a3b8;">
-                        <span class="icon">🔍</span> No tools found for "${escapeHtml(query)}"
+            if (filtered.length === 0) {
+                searchResultsBox.innerHTML = `
+                    <div style="padding:1rem; text-align:center; color:#94a3b8; font-size:0.85rem;">
+                        No tools found matching "<strong>${escapeHtml(query)}</strong>"
                     </div>
                 `;
             } else {
-                searchResults.innerHTML = results.map(tool => `
-                    <a href="${tool.url}" class="search-result-item">
-                        <span class="icon">${tool.icon}</span>
-                        <div class="info">
-                            <div class="name">${escapeHtml(tool.name)}</div>
-                            <div class="desc">${escapeHtml(tool.category)} Tool</div>
+                searchResultsBox.innerHTML = filtered.map(item => `
+                    <a href="${item.url}" class="search-res-item">
+                        <span style="font-size:1.2rem;">${item.icon}</span>
+                        <div>
+                            <div style="font-weight:700; font-size:0.88rem;">${escapeHtml(item.name)}</div>
+                            <div style="font-size:0.72rem; color:#94a3b8;">${escapeHtml(item.category)} Tool</div>
                         </div>
-                        <span class="badge">${escapeHtml(tool.category)}</span>
+                        <span class="tool-cat-pill">${escapeHtml(item.category)}</span>
                     </a>
                 `).join('');
             }
-            searchResults.classList.add('show');
+            searchResultsBox.classList.add('show');
         }
 
-        function escapeHtml(value) {
-            return String(value || '')
-                .replace(/&/g, '&amp;')
-                .replace(/</g, '&lt;')
-                .replace(/>/g, '&gt;')
-                .replace(/"/g, '&quot;')
-                .replace(/'/g, '&#039;');
+        function clearSearch() {
+            searchInput.value = '';
+            searchResultsBox.classList.remove('show');
+            searchClearBtn.style.display = 'none';
+            searchInput.focus();
+        }
+
+        function quickFilter(term) {
+            searchInput.value = term;
+            performSearch(term);
+            searchInput.focus();
+        }
+
+        function focusSearch() {
+            searchInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            searchInput.focus();
+        }
+
+        function escapeHtml(str) {
+            return String(str || '').replace(/[&<>"']/g, m => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            })[m]);
         }
 
         searchInput.addEventListener('input', e => performSearch(e.target.value));
-        document.addEventListener('click', e => { if (!e.target.closest('.search-section')) searchResults.classList.remove('show'); });
-        function clearSearch() { searchInput.value = ''; searchResults.classList.remove('show'); clearBtn.style.display = 'none'; searchInput.focus(); }
-        function searchQuick(q) { searchInput.value = q; performSearch(q); searchInput.focus(); }
-        searchInput.addEventListener('keydown', e => { if (e.key === 'Escape') clearSearch(); });
-    </script>
+        document.addEventListener('click', e => {
+            if (!e.target.closest('.search-container')) {
+                searchResultsBox.classList.remove('show');
+            }
+        });
 
-    <!-- Smart Hide-on-Scroll-Down / Reveal-on-Scroll-Up Navbar JS -->
-    <script>
+        // --- 3. SMART CLIENT-SIDE RECENT ACTIVITY ---
+        function loadRecentActivity() {
+            const container = document.getElementById('recentActivityList');
+            if (!container) return;
+
+            let activities = [];
+            try {
+                const stored = localStorage.getItem('atk_recent_activity');
+                if (stored) activities = JSON.parse(stored);
+            } catch (err) {
+                activities = [];
+            }
+
+            if (!activities || activities.length === 0) {
+                // Helpful starter state for new users
+                container.innerHTML = `
+                    <div class="activity-empty-state">
+                        <div style="font-size:1.3rem; margin-bottom:0.3rem;">✨ Ready for your first task!</div>
+                        <p style="margin-bottom:0.8rem;">Your recent file conversions and resume drafts will appear here for quick access.</p>
+                        <div style="display:flex; justify-content:center; gap:0.5rem; flex-wrap:wrap;">
+                            <a href="/converter/pdf-to-word/" class="activity-action-btn">Convert a File</a>
+                            <a href="/resume-cv-maker/" class="activity-action-btn">Build Resume</a>
+                            <a href="/resume-score-checker/" class="activity-action-btn">Check ATS</a>
+                        </div>
+                    </div>
+                `;
+            } else {
+                container.innerHTML = activities.slice(0, 4).map(act => `
+                    <div class="activity-row">
+                        <div class="activity-icon">${act.icon || '⚡'}</div>
+                        <div class="activity-info">
+                            <div class="activity-title">${escapeHtml(act.title)}</div>
+                            <div class="activity-time">${escapeHtml(act.time || 'Recently')}</div>
+                        </div>
+                        <a href="${act.url || '/'}" class="activity-action-btn">Open →</a>
+                    </div>
+                `).join('') + `
+                    <div style="text-align:right; margin-top:0.4rem;">
+                        <button onclick="clearActivityHistory()" style="background:none; border:none; color:#64748b; font-size:0.72rem; cursor:pointer; text-decoration:underline;">Clear History</button>
+                    </div>
+                `;
+            }
+        }
+
+        function clearActivityHistory() {
+            try {
+                localStorage.removeItem('atk_recent_activity');
+                loadRecentActivity();
+            } catch(e) {}
+        }
+
+        // Initialize activity list on load
+        loadRecentActivity();
+
+        // Helper for bookmarking
+        function bookmarkSite() {
+            alert('Press Ctrl + D (or Cmd + D on Mac) to bookmark AuraToolkit360!');
+        }
+
+        // --- 4. SMART NAVBAR SCROLL VISIBILITY ---
         (function() {
-            let lastScrollY = window.scrollY;
-            const navbar = document.querySelector('.navbar');
-            if (!navbar) return;
+            let lastY = window.scrollY;
+            const nav = document.querySelector('.navbar');
+            if (!nav) return;
 
-            window.addEventListener('scroll', function() {
-                const currentScrollY = window.scrollY;
-                if (currentScrollY > lastScrollY && currentScrollY > 100) {
-                    navbar.classList.add('nav-hidden');
-                } else if (currentScrollY < lastScrollY) {
-                    navbar.classList.remove('nav-hidden');
+            window.addEventListener('scroll', () => {
+                const currentY = window.scrollY;
+                if (currentY > lastY && currentY > 120) {
+                    nav.classList.add('nav-hidden');
+                } else if (currentY < lastY) {
+                    nav.classList.remove('nav-hidden');
                 }
-                if (currentScrollY <= 10) {
-                    navbar.classList.remove('nav-hidden');
-                }
-                lastScrollY = currentScrollY;
+                if (currentY <= 10) nav.classList.remove('nav-hidden');
+                lastY = currentY;
             }, { passive: true });
         })();
     </script>
+<script>
+        function toggleMobileMenu() {
+            const btn = document.getElementById('navHamburger');
+            const drawer = document.getElementById('mobileNavDrawer');
+            if (!btn || !drawer) return;
+            const isOpen = drawer.classList.contains('open');
+            if (isOpen) {
+                drawer.classList.remove('open');
+                btn.classList.remove('active');
+                btn.setAttribute('aria-expanded', 'false');
+            } else {
+                drawer.classList.add('open');
+                btn.classList.add('active');
+                btn.setAttribute('aria-expanded', 'true');
+            }
+        }
+        document.addEventListener('click', (e) => {
+            const nav = document.querySelector('.navbar');
+            const drawer = document.getElementById('mobileNavDrawer');
+            const btn = document.getElementById('navHamburger');
+            if (drawer && drawer.classList.contains('open') && nav && !nav.contains(e.target)) {
+                drawer.classList.remove('open');
+                if (btn) {
+                    btn.classList.remove('active');
+                    btn.setAttribute('aria-expanded', 'false');
+                }
+            }
+        });
+</script>
 </body>
 </html>

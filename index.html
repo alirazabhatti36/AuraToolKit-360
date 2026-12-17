@@ -40,7 +40,10 @@
     <meta name="twitter:image" content="https://auratoolkit360.com/assets/og-image.png">
     <meta name="twitter:image:alt" content="AuraToolkit360 | Free Online File Converter, ATS Resume Builder & HR Tools">
     
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -97,7 +100,8 @@
             line-height: 1.6;
             overflow-x: clip;
             position: relative;
-            padding-top: 76px;
+            padding-top: 0;
+            margin: 0;
         }
         
         /* Ambient Aurora Glow Background Effects */
@@ -148,7 +152,7 @@
             -webkit-backdrop-filter: blur(20px);
             padding: 0.65rem 1.5rem;
             border-bottom: 1px solid var(--border-card);
-            position: fixed !important;
+            position: sticky !important;
             top: 0; left: 0; right: 0;
             width: 100%;
             max-width: 100vw;
@@ -687,7 +691,7 @@
             text-decoration: none;
             transition: all 0.25s;
             background: #f8fafc;
-            color: #2563eb;
+            color: #C47D52;
             border: 1.5px solid #cbd5e1;
         }
         .pillar-card:hover .btn-pillar-pill {
@@ -1527,6 +1531,7 @@
     <script defer src="/assets/pwa-install.js"></script>
     <link rel="stylesheet" href="/assets/lang-switcher.css">
     <script defer src="/assets/lang-switcher.js"></script>
+    <link rel="stylesheet" href="/assets/saas-ui.css">
     <link rel="stylesheet" href="/assets/aura-fx.css">
     <script defer src="/assets/aura-fx.js"></script>
 </head>
@@ -1537,182 +1542,174 @@
     <div class="ambient-glow-top-right"></div>
     <div class="ambient-glow-mid"></div>
 
+        <!-- ===== TOP NAVIGATION ===== -->
     <!-- ===== TOP NAVIGATION ===== -->
-    <nav class="navbar" aria-label="Main Navigation">
-        <div class="nav-container">
-            <a href="/" class="logo" aria-label="AuraToolkit360 Home">
-                <div class="logo-symbol">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="22" height="22" role="img" aria-hidden="true">
-                        <circle cx="32" cy="32" r="20" fill="rgba(255,255,255,0.22)"/>
-                        <path d="M22 42L32 20l10 22h-5l-2.1-5h-5.8L27 42h-5zm9.9-8h4.2L34 25.7 31.9 34z" fill="#fff"/>
-                    </svg>
-                </div>
-                <div class="logo-text">AuraToolkit<span>360</span></div>
-            </a>
-            
-            <div class="nav-center">
-                <a href="/" class="nav-link active">Home</a>
-                <div class="nav-item-dropdown">
-                    <a href="/converter/" class="nav-link ">Converter <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/converter/#pdf-to-word"><span>📄</span> PDF to Word</a>
-                        <a href="/converter/#word-to-pdf"><span>📝</span> Word to PDF</a>
-                        <a href="/converter/#merge-pdf"><span>📑</span> Merge PDF</a>
-                        <a href="/converter/#compress-pdf"><span>🗜️</span> Compress PDF</a>
-                        <a href="/converter/" class="dropdown-view-all">View All 59+ Tools →</a>
+    <header class="site-header-sticky">
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="nav-container">
+                <a href="/" class="logo" aria-label="AuraToolkit360 Home">
+                    <img src="/assets/auratoolkit-logo.png" alt="AuraToolkit360" class="site-header-logo" width="180" height="30">
+                </a>
+                
+                <div class="nav-center">
+                    <a href="/" class="nav-link active">Home</a>
+                    
+                                        <!-- 1. Tools & Converters Dropdown -->
+                    <div class="nav-item-dropdown">
+                        <a href="/converter/" class="nav-link ">Tools &amp; Converters <span class="nav-chevron">▾</span></a>
+                        <div class="nav-dropdown-content">
+                            <div class="dropdown-group-title">Popular Converters</div>
+                            <a href="/converter/pdf-to-word/"><span class="nav-dd-label">PDF to Word</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></a>
+                            <a href="/converter/word-to-pdf/"><span class="nav-dd-label">Word to PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg></a>
+                            <a href="/converter/merge-pdf/"><span class="nav-dd-label">Merge PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="13" height="13" rx="2"></rect><path d="M4 8v12a2 2 0 0 0 2 2h12"></path></svg></a>
+                            <a href="/converter/compress-pdf/"><span class="nav-dd-label">Compress PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h6m0 0v6m0-6L3 21m17-7h-6m0 0v6m0-6l7 7M14 4h6m0 0v6m0-6l-7 7M4 10h6m0 0V4m0 6L3 3"></path></svg></a>
+                            <a href="/converter/split-pdf/"><span class="nav-dd-label">Split PDF</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><line x1="20" y1="4" x2="8.12" y2="15.88"></line><line x1="14.47" y1="14.48" x2="20" y2="20"></line><line x1="8.12" y1="8.12" x2="12" y2="12"></line></svg></a>
+                            <a href="/converter/ocr-to-text/"><span class="nav-dd-label">OCR to Text</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></a>
+                            <a href="/converter/" class="dropdown-view-all">Explore All 59+ In-Browser Tools →</a>
+                        </div>
                     </div>
-                </div>
-                <div class="nav-item-dropdown">
-                    <a href="/resume-cv-maker/" class="nav-link ">Resume <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/resume-cv-maker/"><span>📝</span> Resume CV Maker</a>
-                        <a href="/resume-cv-maker/#templates"><span>🎨</span> 12 ATS Templates</a>
-                        <a href="/resume-cv-maker/"><span>⚡</span> 1-Page Resume Fit</a>
-                    </div>
-                </div>
-                <div class="nav-item-dropdown">
-                    <a href="/cover-letter-maker/" class="nav-link ">Cover Letter <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/cover-letter-maker/"><span>✉️</span> Cover Letter Builder</a>
-                        <a href="/cover-letter-maker/"><span>🎯</span> Targeted Cover Letter</a>
-                    </div>
-                </div>
-                <div class="nav-item-dropdown">
-                    <a href="/resume-score-checker/" class="nav-link ">Score Checker <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/resume-score-checker/"><span>🎯</span> ATS Score Checker</a>
-                        <a href="/resume-score-checker/"><span>🔍</span> Keyword Matcher</a>
-                    </div>
-                </div>
-                <div class="nav-item-dropdown">
-                    <a href="/hr-helper/" class="nav-link ">HR Bulk New <span class="nav-chevron">▾</span></a>
-                    <div class="nav-dropdown-content">
-                        <a href="/hr-helper/"><span>👥</span> HR Bulk Screener</a>
 
+                    <!-- 2. Career & HR Suite Dropdown -->
+                    <div class="nav-item-dropdown">
+                        <a href="/resume-cv-maker/" class="nav-link ">Career &amp; HR <span class="nav-chevron">▾</span></a>
+                        <div class="nav-dropdown-content">
+                            <div class="dropdown-group-title">Job Seeker Tools</div>
+                            <a href="/resume-cv-maker/"><span class="nav-dd-label">ATS Resume Builder</span><span class="nav-dd-right"><span class="nav-tag-badge">12 Templates</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></span></a>
+                            <a href="/resume-score-checker/"><span class="nav-dd-label">ATS Score Checker</span><span class="nav-dd-right"><span class="nav-tag-badge">Match</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg></span></a>
+                            <a href="/cover-letter-maker/"><span class="nav-dd-label">Cover Letter Builder</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+                            <div class="dropdown-divider"></div>
+                            <div class="dropdown-group-title">HR &amp; Recruitment</div>
+                            <a href="/hr-helper/"><span class="nav-dd-label">HR Bulk Screener</span><span class="nav-dd-right"><span class="nav-tag-badge">300+ CVs</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span></a>
+                        </div>
+                    </div>
+
+                    <!-- 3. Resources Dropdown -->
+                    <div class="nav-item-dropdown">
+                        <a href="/blogs/" class="nav-link ">Resources <span class="nav-chevron">▾</span></a>
+                        <div class="nav-dropdown-content">
+                            <a href="/blogs/"><span class="nav-dd-label">Career &amp; Tech Blogs</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></a>
+                            <a href="/about/"><span class="nav-dd-label">About AuraToolkit360</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg></a>
+                            <a href="/about/#privacy"><span class="nav-dd-label">Privacy Architecture</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></a>
+                            <a href="/contact/"><span class="nav-dd-label">Help &amp; Support</span><svg class="nav-dd-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></a>
+                        </div>
                     </div>
                 </div>
-                <a href="/blogs/" class="nav-link ">Blogs</a>
-                <a href="/about/" class="nav-link ">About</a>
-            </div>
 
-            <div class="nav-right-actions">
-
-                <button class="btn-bookmark-nav" onclick="bookmarkSite()" title="Bookmark AuraToolkit360 (Ctrl+D)" aria-label="Bookmark site">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
-                    </svg>
-                    <span class="bm-text">Bookmark</span>
-                </button>
-                <div class="lang-switcher" id="langSwitcherContainer">
-                    <button class="lang-switcher-btn" id="langSwitcherBtn" onclick="toggleLangDropdown(event)" aria-label="Select Language" aria-expanded="false" aria-haspopup="true">
-                        <span class="lang-globe">🌐</span>
-                        <span class="lang-current-label">EN</span>
-                        <span class="lang-arrow">▾</span>
+                <div class="nav-right-actions">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#C47D52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                            <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                            <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                            <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+                        </svg>
+                    </a>
+                    <button class="btn-bookmark-nav" onclick="bookmarkSite()" title="Bookmark AuraToolkit360 (Ctrl+D)" aria-label="Bookmark site">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                        <span class="bm-text">Bookmark</span>
                     </button>
-                    <div class="lang-dropdown-menu" id="langDropdownMenu" role="menu" style="display: none;">
-                        <a href="/" class="lang-option active" data-lang="en" role="menuitem"><span class="flag">🇺🇸</span> English</a>
-                        <a href="/es/" class="lang-option " data-lang="es" role="menuitem"><span class="flag">🇪🇸</span> Español</a>
-                        <a href="/fr/" class="lang-option " data-lang="fr" role="menuitem"><span class="flag">🇫🇷</span> Français</a>
-                        <a href="/de/" class="lang-option " data-lang="de" role="menuitem"><span class="flag">🇩🇪</span> Deutsch</a>
-                        <a href="/pt/" class="lang-option " data-lang="pt" role="menuitem"><span class="flag">🇧🇷</span> Português</a>
-                        <a href="/ar/" class="lang-option " data-lang="ar" role="menuitem"><span class="flag">🇸🇦</span> العربية</a>
+                    <div class="lang-switcher" id="langSwitcherContainer">
+                        <button class="lang-switcher-btn" id="langSwitcherBtn" onclick="toggleLangDropdown(event)" aria-label="Select Language" aria-expanded="false" aria-haspopup="true">
+                            <span class="lang-globe">🌐</span>
+                            <span class="lang-current-label">EN</span>
+                            <span class="lang-arrow">▾</span>
+                        </button>
+                        <div class="lang-dropdown-menu" id="langDropdownMenu" role="menu" style="display: none;">
+                            <a href="/" class="lang-option active" data-lang="en" role="menuitem"><span class="flag">🇺🇸</span> English</a>
+                            <a href="/es/" class="lang-option " data-lang="es" role="menuitem"><span class="flag">🇪🇸</span> Español</a>
+                            <a href="/fr/" class="lang-option " data-lang="fr" role="menuitem"><span class="flag">🇫🇷</span> Français</a>
+                            <a href="/de/" class="lang-option " data-lang="de" role="menuitem"><span class="flag">🇩🇪</span> Deutsch</a>
+                            <a href="/pt/" class="lang-option " data-lang="pt" role="menuitem"><span class="flag">🇧🇷</span> Português</a>
+                            <a href="/ar/" class="lang-option " data-lang="ar" role="menuitem"><span class="flag">🇸🇦</span> العربية</a>
+                        </div>
                     </div>
-                </div>
-                <button class="nav-hamburger" id="navHamburger" onclick="toggleMobileMenu()" aria-label="Toggle mobile navigation menu" aria-expanded="false">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
-        </div>
-        <!-- Mobile Navigation Drawer -->
-        <div class="mobile-nav-drawer" id="mobileNavDrawer">
-            <div class="mobile-nav-links">
-
-                <a href="/" class="mobile-nav-item active"><span>🏠</span> Home</a>
-                <a href="/converter/" class="mobile-nav-item "><span>🔄</span> File Converter Suite</a>
-                <a href="/resume-cv-maker/" class="mobile-nav-item "><span>📄</span> ATS Resume CV Maker</a>
-                <a href="/cover-letter-maker/" class="mobile-nav-item "><span>📝</span> ATS Cover Letter Builder</a>
-                <a href="/resume-score-checker/" class="mobile-nav-item "><span>🎯</span> Resume ATS Checker</a>
-                <a href="/hr-helper/" class="mobile-nav-item "><span>👥</span> HR Bulk Screener</a>
-                <a href="/blogs/" class="mobile-nav-item "><span>📚</span> Career & Tech Blogs</a>
-                <a href="/about/" class="mobile-nav-item "><span>ℹ️</span> About AuraToolkit360</a>
-                <a href="/contact/" class="mobile-nav-item"><span>✉️</span> Help & Support</a>
-                <button type="button" class="mobile-nav-item pwa-install-btn" style="display:none; color:#10b981; width:100%; border:none; text-align:left; background:rgba(16,185,129,0.08); font-size:0.95rem; font-weight:600; cursor:pointer;" onclick="installPwaApp()"><span>📲</span> Install AuraToolkit360 App</button>
-                <div class="mobile-lang-container">
-                    <div class="mobile-lang-title">🌐 Language / Idioma / Sprache</div>
-                    <div class="mobile-lang-grid">
-                        <a href="/" class="mobile-lang-item active" data-lang="en"><span class="flag">🇺🇸</span> EN</a>
-                        <a href="/es/" class="mobile-lang-item " data-lang="es"><span class="flag">🇪🇸</span> ES</a>
-                        <a href="/fr/" class="mobile-lang-item " data-lang="fr"><span class="flag">🇫🇷</span> FR</a>
-                        <a href="/de/" class="mobile-lang-item " data-lang="de"><span class="flag">🇩🇪</span> DE</a>
-                        <a href="/pt/" class="mobile-lang-item " data-lang="pt"><span class="flag">🇧🇷</span> PT</a>
-                        <a href="/ar/" class="mobile-lang-item " data-lang="ar"><span class="flag">🇸🇦</span> AR</a>
-                    </div>
+                    <button class="nav-hamburger" id="navHamburger" onclick="toggleMobileMenu()" aria-label="Toggle mobile navigation menu" aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
                 </div>
             </div>
-        </div>
-    </nav>
+            <!-- Mobile Navigation Drawer -->
+            <div class="mobile-nav-drawer" id="mobileNavDrawer">
+                <div class="mobile-nav-links">
+                    <a href="/" class="mobile-nav-item active"><span>🏠</span> Home</a>
+                    <div class="mobile-group-label">Tools &amp; Converters</div>
+                    <a href="/converter/" class="mobile-nav-item "><span>🔄</span> File Converter Suite (59+ Tools)</a>
+                    <a href="/converter/pdf-to-word/" class="mobile-nav-sub-item"><span>📄</span> PDF to Word</a>
+                    <a href="/converter/word-to-pdf/" class="mobile-nav-sub-item"><span>📝</span> Word to PDF</a>
+                    <a href="/converter/merge-pdf/" class="mobile-nav-sub-item"><span>📑</span> Merge PDF</a>
+                    <a href="/converter/compress-pdf/" class="mobile-nav-sub-item"><span>🗜️</span> Compress PDF</a>
+                    
+                    <div class="mobile-group-label">Career &amp; HR Tools</div>
+                    <a href="/resume-cv-maker/" class="mobile-nav-item "><span>📝</span> ATS Resume Builder (12 Templates)</a>
+                    <a href="/resume-score-checker/" class="mobile-nav-item"><span>🎯</span> Resume ATS Checker</a>
+                    <a href="/cover-letter-maker/" class="mobile-nav-item"><span>✉️</span> ATS Cover Letter Builder</a>
+                    <a href="/hr-helper/" class="mobile-nav-item"><span>👥</span> HR Bulk Screener</a>
+                    
+                    <div class="mobile-group-label">Resources</div>
+                    <a href="/blogs/" class="mobile-nav-item "><span>📚</span> Career &amp; Tech Blogs</a>
+                    <a href="/about/" class="mobile-nav-item"><span>ℹ️</span> About AuraToolkit360</a>
+                    <a href="/contact/" class="mobile-nav-item"><span>✉️</span> Help &amp; Support</a>
+                    <button type="button" class="mobile-nav-item pwa-install-btn" style="display:none; color:#10b981; width:100%; border:none; text-align:left; background:rgba(16,185,129,0.08); font-size:0.95rem; font-weight:600; cursor:pointer;" onclick="installPwaApp()"><span>📲</span> Install AuraToolkit360 App</button>
+                    <div class="mobile-lang-container">
+                        <div class="mobile-lang-title">🌐 Language / Idioma / Sprache</div>
+                        <div class="mobile-lang-grid">
+                            <a href="/" class="mobile-lang-item active" data-lang="en"><span class="flag">🇺🇸</span> EN</a>
+                            <a href="/es/" class="mobile-lang-item " data-lang="es"><span class="flag">🇪🇸</span> ES</a>
+                            <a href="/fr/" class="mobile-lang-item " data-lang="fr"><span class="flag">🇫🇷</span> FR</a>
+                            <a href="/de/" class="mobile-lang-item " data-lang="de"><span class="flag">🇩🇪</span> DE</a>
+                            <a href="/pt/" class="mobile-lang-item " data-lang="pt"><span class="flag">🇧🇷</span> PT</a>
+                            <a href="/ar/" class="mobile-lang-item " data-lang="ar"><span class="flag">🇸🇦</span> AR</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
 
     <!-- ===== MAIN CONTENT CONTAINER ===== -->
     <main class="site-container">
 
-        <!-- ===== SECTION 1: HERO BRANDING & 4 CORE PILLARS ===== -->
-        <div class="hero-banner">
-            <span class="hero-eyebrow">AURATOOLKIT360 | Free Online File Converter &amp; HR Tools</span>
-            <h1 class="hero-title">Your All-in-One Digital Toolkit</h1>
-            <p class="hero-desc">Convert Files, Build ATS Resumes &amp; Automate HR Tasks. Faster, Private, and 100% Free with zero cloud uploads.</p>
-        </div>
-
-        <!-- 4 Core Pillars Grid -->
-        <div class="pillars-grid">
-            <!-- Pillar 1: File Converter -->
-            <div class="pillar-card">
-                <div>
-                    <div class="pillar-icon-box icon-box-blue">⇄</div>
-                    <h4>File Converter</h4>
-                    <div class="pillar-sub">40+ In-Browser Tools</div>
-                    <p>Convert PDF, Word, Excel, Images, Video &amp; Audio files plus everyday calculators directly in your web browser.</p>
+                <!-- ===== SECTION 1: DRIVETRAIN MINIMALIST EXECUTIVE HERO ===== -->
+        <section class="hero-drivetrain-section">
+            <div class="hero-drivetrain-inner">
+                <div class="hero-eyebrow-pill">
+                    <span class="hero-pill-sparkle">✦</span>
+                    <span>Free Online File Converter &amp; ATS Resume Builder</span>
                 </div>
-                <a href="/converter/" class="btn-pillar-pill">Explore Converter &gt;</a>
-            </div>
-
-            <!-- Pillar 2: Resume Builder -->
-            <div class="pillar-card">
-                <div>
-                    <div class="pillar-icon-box icon-box-purple">📝</div>
-                    <h4>Resume Builder</h4>
-                    <div class="pillar-sub">ATS Templates</div>
-                    <p>Craft job-winning resumes with pre-formatted ATS designs and live preview.</p>
+                <h1 class="hero-headline">
+                    Your All-in-One <span class="hero-headline-accent">Digital Toolkit.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Convert files, build ATS-optimized resumes, and screen candidates privately in your browser.<br class="hero-br-desktop">
+                    Faster, 100% confidential client-side execution, and zero cloud uploads.
+                </p>
+                <div class="hero-action-buttons">
+                    <a href="#popular-tools" class="hero-primary-btn">
+                        <span>Explore 59+ Free Tools</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="/resume-cv-maker/" class="hero-secondary-btn">
+                        <span>Build ATS Resume Free</span>
+                    </a>
                 </div>
-                <a href="/resume-cv-maker/" class="btn-pillar-pill">Create Resume &gt;</a>
-            </div>
-
-            <!-- Pillar 3: ATS Checker -->
-            <div class="pillar-card">
-                <div>
-                    <div class="pillar-icon-box icon-box-cyan">🎯</div>
-                    <h4>ATS Checker</h4>
-                    <div class="pillar-sub">Check CV Online</div>
-                    <p>Audit your resume against job descriptions to spot missing keywords and flaws.</p>
+                <div class="hero-trust-bar">
+                    <div class="hero-trust-title">Empowering professionals, job seekers &amp; recruiters worldwide</div>
+                    <div class="hero-trust-badges">
+                        <div class="trust-badge-item"><span class="trust-check">✓</span> 100% In-Browser Privacy</div>
+                        <div class="trust-badge-item"><span class="trust-check">✓</span> Zero Server Uploads</div>
+                        <div class="trust-badge-item"><span class="trust-check">✓</span> 12 ATS Resume Templates</div>
+                        <div class="trust-badge-item"><span class="trust-check">✓</span> 59+ File Engines</div>
+                        <div class="trust-badge-item"><span class="trust-check">✓</span> 100% Free &amp; No Sign-Up</div>
+                    </div>
                 </div>
-                <a href="/resume-score-checker/" class="btn-pillar-pill">Check ATS Score &gt;</a>
             </div>
+        </section>
 
-            <!-- Pillar 4: HR Helper -->
-            <div class="pillar-card">
-                <div>
-                    <div class="pillar-icon-box icon-box-green">👥</div>
-                    <h4>HR Helper</h4>
-                    <div class="pillar-sub">Bulk Screening</div>
-                    <p>Screen hundreds of applicants in bulk and export ranked shortlists in seconds.</p>
-                </div>
-                <a href="/hr-helper/" class="btn-pillar-pill">Screen Candidates &gt;</a>
-            </div>
-        </div>
-
-        <!-- ===== SECTION 2: FEATURED CAROUSEL (HIGHLIGHTS SHOWCASE) ===== -->
-        <div class="featured-header" style="margin-top: 2rem;">
+                <!-- ===== SECTION 2: FEATURED HIGHLIGHTS (SHOWCASE CAROUSEL) ===== -->
+        <div class="featured-header" style="margin-top: 1.5rem; margin-bottom: 1.25rem;">
             <h3>Featured Highlights</h3>
         </div>
 
@@ -1724,7 +1721,10 @@
                 <!-- Slide 1: Resume Builder -->
                 <div class="carousel-slide">
                     <div class="slide-content">
-                        <span class="slide-tag tag-resume">AI-Powered Templates</span>
+                        <span class="slide-tag tag-resume">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                            ATS-Optimized Templates
+                        </span>
                         <h2>RESUME BUILDER</h2>
                         <p>Build ATS-optimized resumes in minutes. Pass automated recruiter screening with 12 proven layout designs and instant PDF &amp; Word DOCX export.</p>
                         <a href="/resume-cv-maker/" class="slide-btn">Start Creating &gt;</a>
@@ -1734,8 +1734,8 @@
                             <div class="preview-resume-header">
                                 <div class="preview-avatar">JD</div>
                                 <div>
-                                    <strong style="font-size:0.85rem;">John Doe</strong><br>
-                                    <span style="font-size:0.7rem; color:#64748b;">Senior Full-Stack Engineer</span>
+                                    <strong style="font-size:0.85rem; color:#22252B;">John Doe</strong><br>
+                                    <span style="font-size:0.7rem; color:#68666A;">Senior Full-Stack Engineer</span>
                                 </div>
                             </div>
                             <div class="preview-resume-bar w-75"></div>
@@ -1748,33 +1748,39 @@
                 <!-- Slide 2: HR Helper -->
                 <div class="carousel-slide">
                     <div class="slide-content">
-                        <span class="slide-tag tag-hr">Bulk Candidate Screening</span>
+                        <span class="slide-tag tag-hr">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>
+                            Bulk Candidate Screening
+                        </span>
                         <h2>HR HELPER</h2>
                         <p>Screen, score, and rank up to 300+ candidate CVs simultaneously in your browser. Save 15+ hours per recruitment cycle with complete client-side confidentiality.</p>
                         <a href="/hr-helper/" class="slide-btn slide-btn-emerald">Screen Candidates &gt;</a>
                     </div>
                     <div class="slide-visual-preview">
-                        <div style="font-size:0.8rem; color:#ffffff; margin-bottom:0.6rem; font-weight:700;">Recruiter Batch Processor</div>
-                        <div style="background:rgba(255,255,255,0.05); padding:0.6rem; border-radius:8px; margin-bottom:0.4rem; display:flex; justify-content:space-between;">
-                            <span>📁 150 Resumes Uploaded</span>
-                            <span style="color:#10b981; font-weight:700;">100% Parsed</span>
+                        <div style="font-size:0.82rem; color:#22252B; margin-bottom:0.6rem; font-weight:700;">Recruiter Batch Processor</div>
+                        <div style="background:#FFFFFF; border:1px solid #E3DED7; padding:0.65rem; border-radius:8px; margin-bottom:0.4rem; display:flex; justify-content:space-between; align-items:center;">
+                            <span style="color:#202127; font-size:0.8rem; font-weight:600;">📁 150 Resumes Uploaded</span>
+                            <span style="color:#267653; font-weight:700; font-size:0.8rem;">100% Parsed</span>
                         </div>
-                        <div style="font-size:0.72rem; color:#94a3b8;">Top Candidates Ranked by Job Match %</div>
+                        <div style="font-size:0.74rem; color:#68666A;">Top Candidates Ranked by Job Match %</div>
                     </div>
                 </div>
 
                 <!-- Slide 3: ATS Score Checker -->
                 <div class="carousel-slide">
                     <div class="slide-content">
-                        <span class="slide-tag tag-ats">Live Match Analyzer</span>
+                        <span class="slide-tag tag-ats">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle></svg>
+                            Live Match Analyzer
+                        </span>
                         <h2>ATS SCORE CHECKER</h2>
                         <p>Upload your resume and paste a job description. Detect missing keywords, formatting errors, and get instant recommendations to boost your interview callbacks.</p>
                         <a href="/resume-score-checker/" class="slide-btn">Score Your CV &gt;</a>
                     </div>
                     <div class="slide-visual-preview" style="text-align:center;">
-                        <div style="font-size:2.2rem; font-weight:900; color:#38bdf8; margin-bottom:0.2rem;">88%</div>
-                        <div style="font-size:0.8rem; color:#cbd5e1; font-weight:700;">High Interview Match Probability</div>
-                        <div style="font-size:0.72rem; color:#94a3b8; margin-top:0.4rem;">Keywords Identified: React, TypeScript, GraphQL</div>
+                        <div style="font-size:2.2rem; font-weight:900; color:#C47D52; margin-bottom:0.2rem;">88%</div>
+                        <div style="font-size:0.82rem; color:#22252B; font-weight:700;">High Interview Match Probability</div>
+                        <div style="font-size:0.74rem; color:#68666A; margin-top:0.4rem;">Keywords Identified: React, TypeScript, GraphQL</div>
                     </div>
                 </div>
             </div>
@@ -1787,7 +1793,62 @@
             </div>
         </div>
 
-        <!-- ===== SECTION 3: SEARCH BOX ===== -->
+        <!-- ===== SECTION 3: 4 CORE PILLARS GRID ===== -->
+        <div class="pillars-grid" style="margin-top: 2rem;">
+            <!-- Pillar 1: File Converter -->
+            <div class="pillar-card">
+                <div>
+                    <div class="pillar-icon-box">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C47D52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16V4m0 0L3 8m4-4l4 4m6 4v12m0 0l4-4m-4 4l-4-4"/></svg>
+                    </div>
+                    <h4>File Converter</h4>
+                    <div class="pillar-sub">40+ In-Browser Tools</div>
+                    <p>Convert PDF, Word, Excel, Images, Video &amp; Audio files plus everyday calculators directly in your web browser.</p>
+                </div>
+                <a href="/converter/" class="btn-pillar-pill">Explore Converter &gt;</a>
+            </div>
+
+            <!-- Pillar 2: Resume Builder -->
+            <div class="pillar-card">
+                <div>
+                    <div class="pillar-icon-box">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C47D52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                    </div>
+                    <h4>Resume Builder</h4>
+                    <div class="pillar-sub">ATS Templates</div>
+                    <p>Craft job-winning resumes with pre-formatted ATS designs and live preview.</p>
+                </div>
+                <a href="/resume-cv-maker/" class="btn-pillar-pill">Create Resume &gt;</a>
+            </div>
+
+            <!-- Pillar 3: ATS Checker -->
+            <div class="pillar-card">
+                <div>
+                    <div class="pillar-icon-box">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C47D52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                    </div>
+                    <h4>ATS Checker</h4>
+                    <div class="pillar-sub">Check CV Online</div>
+                    <p>Audit your resume against job descriptions to spot missing keywords and flaws.</p>
+                </div>
+                <a href="/resume-score-checker/" class="btn-pillar-pill">Check ATS Score &gt;</a>
+            </div>
+
+            <!-- Pillar 4: HR Helper -->
+            <div class="pillar-card">
+                <div>
+                    <div class="pillar-icon-box">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C47D52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <h4>HR Helper</h4>
+                    <div class="pillar-sub">Bulk Screening</div>
+                    <p>Screen hundreds of applicants in bulk and export ranked shortlists in seconds.</p>
+                </div>
+                <a href="/hr-helper/" class="btn-pillar-pill">Screen Candidates &gt;</a>
+            </div>
+        </div>
+
+        <!-- ===== SECTION 4: SEARCH BOX ===== -->
         <div class="search-container" style="margin-top: 2.8rem; margin-bottom: 2.5rem;">
             <div class="search-bar-wrap">
                 <span class="icon">🔍</span>
@@ -1808,81 +1869,92 @@
             </div>
         </div>
 
-        <!-- ===== SECTION 4: TRENDING TOOLS GRID ===== -->
-        <div class="section-headline-wrap">
+                <!-- ===== SECTION 4: TRENDING & POPULAR TOOLS (SAASBOX SPEC) ===== -->
+        <div class="section-headline-wrap" id="popular-tools" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.25rem;">
             <h3>🔥 Trending &amp; Popular Tools</h3>
+            <a href="/converter/" style="font-size:0.88rem; color:#C47D52; text-decoration:none; font-weight:700;">Explore All 59+ Tools →</a>
         </div>
 
-        <div class="trending-grid">
+        <div class="saasbox-tools-grid" style="margin-bottom: 2.8rem;">
             <!-- 1. PDF to Word -->
-            <div class="trending-card">
-                <div class="trending-icon icon-pdf-red">📕</div>
-                <div class="trending-name">PDF to Word</div>
-                <a href="/converter/pdf-to-word/" class="btn-use-tool">Use Tool &gt;</a>
-            </div>
+            <a href="/converter/pdf-to-word/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-red">📄</div>
+                <div class="saasbox-card-info">
+                    <h3>PDF to Word</h3>
+                    <p>Convert PDF documents to editable Microsoft Word</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
 
-            <!-- 2. JPG to PNG -->
-            <div class="trending-card">
-                <div class="trending-icon icon-img-green">🖼️</div>
-                <div class="trending-name">JPG to PNG</div>
-                <a href="/converter/#image" class="btn-use-tool">Use Tool &gt;</a>
-            </div>
+            <!-- 2. Merge PDF -->
+            <a href="/converter/merge-pdf/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-purple">📑</div>
+                <div class="saasbox-card-info">
+                    <h3>Merge PDF</h3>
+                    <p>Combine multiple PDF files into one clean document</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
 
-            <!-- 3. Merge PDF -->
-            <div class="trending-card">
-                <div class="trending-icon icon-pdf-red">➕</div>
-                <div class="trending-name">Merge PDF</div>
-                <a href="/converter/merge-pdf/" class="btn-use-tool">Use Tool &gt;</a>
-            </div>
+            <!-- 3. Word to PDF -->
+            <a href="/converter/word-to-pdf/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-blue">📝</div>
+                <div class="saasbox-card-info">
+                    <h3>Word to PDF</h3>
+                    <p>Convert DOCX &amp; Word files to standard PDF</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
 
-            <!-- 4. Word to PDF -->
-            <div class="trending-card">
-                <div class="trending-icon icon-word-blue">📝</div>
-                <div class="trending-name">Word to PDF</div>
-                <a href="/converter/word-to-pdf/" class="btn-use-tool">Use Tool &gt;</a>
-            </div>
+            <!-- 4. Compress PDF -->
+            <a href="/converter/compress-pdf/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-orange">🗜️</div>
+                <div class="saasbox-card-info">
+                    <h3>Compress PDF</h3>
+                    <p>Reduce PDF file size without losing quality</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
 
-            <!-- 5. Compress PDF -->
-            <div class="trending-card">
-                <div class="trending-icon icon-compress-purple">🗜️</div>
-                <div class="trending-name">Compress PDF</div>
-                <a href="/converter/compress-pdf/" class="btn-use-tool">Use Tool &gt;</a>
-            </div>
+            <!-- 5. JPG to PDF -->
+            <a href="/converter/jpg-to-pdf/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-green">🖼️</div>
+                <div class="saasbox-card-info">
+                    <h3>JPG to PDF</h3>
+                    <p>Convert images &amp; photos into standard PDF</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
 
-            <!-- 6. JPG to PDF -->
-            <div class="trending-card">
-                <div class="trending-icon icon-img-green">🖼️</div>
-                <div class="trending-name">JPG to PDF</div>
-                <a href="/converter/jpg-to-pdf/" class="btn-use-tool">Use Tool &gt;</a>
-            </div>
+            <!-- 6. Split PDF -->
+            <a href="/converter/split-pdf/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-red">✂️</div>
+                <div class="saasbox-card-info">
+                    <h3>Split PDF</h3>
+                    <p>Extract single pages or split large PDF files</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
 
-            <!-- 7. Split PDF -->
-            <div class="trending-card">
-                <div class="trending-icon icon-pdf-red">✂️</div>
-                <div class="trending-name">Split PDF</div>
-                <a href="/converter/split-pdf/" class="btn-use-tool">Use Tool &gt;</a>
-            </div>
+            <!-- 7. OCR to Text -->
+            <a href="/converter/ocr-to-text/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-cyan">🔍</div>
+                <div class="saasbox-card-info">
+                    <h3>OCR to Text</h3>
+                    <p>Extract searchable text from scans and images</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
 
-            <!-- 8. OCR to Text -->
-            <div class="trending-card">
-                <div class="trending-icon icon-word-blue">📄</div>
-                <div class="trending-name">OCR to Text</div>
-                <a href="/converter/ocr-to-text/" class="btn-use-tool">Use Tool &gt;</a>
-            </div>
-
-            <!-- 9. Compress Image -->
-            <div class="trending-card">
-                <div class="trending-icon icon-compress-purple">🗜️</div>
-                <div class="trending-name">Compress Image</div>
-                <a href="/converter/compress-image/" class="btn-use-tool">Use Tool &gt;</a>
-            </div>
-
-            <!-- 10. Resume Score -->
-            <div class="trending-card">
-                <div class="trending-icon icon-target-orange">🎯</div>
-                <div class="trending-name">Resume Score</div>
-                <a href="/resume-score-checker/" class="btn-use-tool">Use Tool &gt;</a>
-            </div>
+            <!-- 8. Resume Score -->
+            <a href="/resume-score-checker/" class="saasbox-tool-card">
+                <div class="saasbox-card-icon icon-tint-purple">🎯</div>
+                <div class="saasbox-card-info">
+                    <h3>ATS Score Checker</h3>
+                    <p>Score resume match % against job postings</p>
+                </div>
+                <span class="saasbox-card-arrow" aria-hidden="true">›</span>
+            </a>
         </div>
 
         <!-- ===== SECTION 5: DAILY LIFE CONVERTERS & CALCULATORS ===== -->
@@ -1934,23 +2006,24 @@
             </div>
         </div>
 
-        <!-- ===== SECTION 6: AuraToolKit 360 Enterprise SaaS Showcase Card ===== -->
-        <div style="background: linear-gradient(135deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.95)); border: 1px solid rgba(99, 102, 241, 0.4); border-radius: 20px; padding: 1.8rem 2rem; margin-bottom: 2.8rem; box-shadow: 0 15px 35px rgba(0,0,0,0.35); position: relative; overflow: hidden;">
-            <div style="position: absolute; top:-50px; right:-50px; width:220px; height:220px; background:radial-gradient(circle, rgba(99,102,241,0.25) 0%, transparent 70%); pointer-events:none;"></div>
+                <!-- ===== SECTION 6: AuraToolKit 360 Enterprise SaaS Showcase Card ===== -->
+        <div class="aurahr-cta-banner" style="background: #181A1F; border: 1px solid #383B42; border-radius: 16px; padding: 2rem 2.2rem; margin-bottom: 2.8rem; box-shadow: 0 12px 30px rgba(0,0,0,0.25); position: relative; overflow: hidden;">
             <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; position: relative; z-index: 1;">
                 <div style="max-width: 680px;">
-                    <div style="display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; background: rgba(99, 102, 241, 0.15); border: 1px solid rgba(99, 102, 241, 0.3); border-radius: 999px; font-size: 0.75rem; font-weight: 700; color: #818cf8; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 0.8rem;">
-                        <span>⚡</span> B2B Enterprise SaaS Solution
+                    <div style="display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; background: rgba(196, 125, 82, 0.12); border: 1px solid rgba(196, 125, 82, 0.3); border-radius: 999px; font-size: 0.75rem; font-weight: 700; color: #C47D52; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 0.8rem;">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                        <span>B2B Enterprise SaaS Solution</span>
                     </div>
-                    <h3 style="font-size: 1.45rem; font-weight: 800; color: #ffffff; margin-bottom: 0.5rem; letter-spacing: -0.3px;">
-                        AuraToolKit 360 <span style="background: linear-gradient(135deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">HR, ATS &amp; Biometric SaaS</span>
+                    <h3 style="font-size: 1.45rem; font-weight: 800; color: #FFFFFF; margin-bottom: 0.5rem; letter-spacing: -0.3px;">
+                        AuraToolKit 360 <span style="color: #C47D52;">HR, ATS &amp; Biometric SaaS</span>
                     </h3>
-                    <p style="font-size: 0.92rem; color: #94a3b8; line-height: 1.55; margin-bottom: 0;">
+                    <p style="font-size: 0.92rem; color: #A3A09B; line-height: 1.55; margin-bottom: 0;">
                         Looking for an all-in-one platform for your company? Manage multi-tenant organizations, cloud candidate pipelines, automated payroll, asset inventory, and real-time Hikvision biometric attendance sync.
                     </p>
                 </div>
                 <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
-
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
                 </div>
             </div>
         </div>
@@ -2218,7 +2291,6 @@
                     <a href="/converter/word-counter/" class="dir-link">📊 Word &amp; Character Counter</a>
                     <a href="/converter/case-converter/" class="dir-link">🔤 Text Case Converter</a>
                     <a href="/converter/password-generator/" class="dir-link">🔑 Secure Password Tool</a>
-
                 </div>
             </div>
 
@@ -2238,37 +2310,40 @@
             </div>
         </div>
 
-        <!-- 1-Click Viral Social Sharing Container -->
-        <div class="aura-share-container" data-title="AuraToolkit360 — Free File Converters, ATS Resume Builder &amp; HR Tools" data-subtitle="Help friends, students, and job seekers access 100% free privacy-first online tools with zero watermarks or subscription traps!"></div>
-
     </main>
 
+    <!-- ===== FOOTER ===== -->
     <!-- ===== FOOTER ===== -->
     <footer class="aura-footer-v2">
         <div class="footer-inner">
             <!-- Col 1: Brand Info & Status -->
             <div class="footer-col footer-col-brand">
                 <a href="/" class="footer-brand-logo" aria-label="AuraToolkit360 Home">
-                    <span class="footer-logo-icon">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="36" height="36" role="img" aria-hidden="true">
-                            <defs>
-                                <linearGradient id="footerAtkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                                    <stop offset="0%" stop-color="#4F46E5"/>
-                                    <stop offset="100%" stop-color="#06B6D4"/>
-                                </linearGradient>
-                            </defs>
-                            <rect width="64" height="64" rx="16" fill="url(#footerAtkGrad)"/>
-                            <circle cx="32" cy="32" r="18" fill="rgba(255,255,255,0.18)"/>
-                            <path d="M22 42L32 20l10 22h-5l-2.1-5h-5.8L27 42h-5zm9.9-8h4.2L34 25.7 31.9 34z" fill="#fff"/>
-                        </svg>
-                    </span>
-                    <span class="footer-brand-name">AuraToolkit<span>360</span></span>
+                    <img src="/assets/auratoolkit-logo-white-text.png" alt="AuraToolkit360" class="footer-brand-logo-img" height="34" style="height:34px; width:auto; max-width:210px; object-fit:contain; display:block;">
                 </a>
                 <p class="footer-brand-desc">
                     Private, lightning-fast digital toolkit for HR leaders, job seekers, and digital creators. Built for confidential, in-browser execution with zero tracking.
                 </p>
                 <div class="footer-status-pill">
-                    <span class="status-green-dot">●</span> All 40+ Tools Operational
+                    <span class="status-green-dot">●</span> All 59+ Tools Operational
+                </div>
+                <div class="footer-share-row">
+                    <button type="button" class="footer-share-btn btn-share-wa" onclick="AuraShare.whatsapp()" title="Share on WhatsApp" aria-label="Share on WhatsApp">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                        <span>WhatsApp</span>
+                    </button>
+                    <button type="button" class="footer-share-btn btn-share-li" onclick="AuraShare.linkedin()" title="Share on LinkedIn" aria-label="Share on LinkedIn">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        <span>LinkedIn</span>
+                    </button>
+                    <button type="button" class="footer-share-btn btn-share-x" onclick="AuraShare.twitter()" title="Share on X" aria-label="Share on X">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        <span>Post on X</span>
+                    </button>
+                    <button type="button" class="footer-share-btn btn-share-copy" onclick="AuraShare.copyLink(this)" title="Copy Link to Clipboard" aria-label="Copy Link">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                        <span>Copy Link</span>
+                    </button>
                 </div>
             </div>
 
@@ -2280,7 +2355,6 @@
                     <li><a href="/resume-score-checker/">ATS Score Checker</a></li>
                     <li><a href="/resume-cv-maker/">ATS Resume Builder</a></li>
                     <li><a href="/cover-letter-maker/">Cover Letter Generator</a></li>
-                    <li><a href="/resume-score-checker/#job-match">Job Description Matcher</a></li>
                 </ul>
             </div>
 
@@ -2300,10 +2374,10 @@
             <div class="footer-col">
                 <h5 class="footer-col-title">DATA &amp; MEDIA</h5>
                 <ul class="footer-links-list">
-                    <li><a href="/converter/compress-video/">Video Compressor</a></li>
-                    <li><a href="/converter/mp3-converter/">Audio to MP3</a></li>
-                    <li><a href="/converter/resize-image/">Image Resizer</a></li>
+                    <li><a href="/converter/compress-image/">Image Compressor</a></li>
                     <li><a href="/converter/ocr-to-text/">OCR Text Extractor</a></li>
+                    <li><a href="/converter/time-converter/">Time Converter</a></li>
+                    <li><a href="/converter/bmi-calculator/">BMI Calculator</a></li>
                     <li><a href="/converter/passport-photo-maker/">Passport Photo Maker</a></li>
                 </ul>
             </div>
