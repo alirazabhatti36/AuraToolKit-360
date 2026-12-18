@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AuraToolkit360 ATS Resume Checker Widget</title>
-  <meta name="description" content="Embeddable in-browser ATS Resume Checker Widget by AuraToolkit360. Test CV match rate, keyword optimization, and formatting instantly.">
+  <title>AuraToolkit360 Resume Structure Review Widget</title>
+  <meta name="description" content="An embeddable browser-based checklist for common resume section headings and contact details.">
   <meta name="robots" content="noindex,nofollow">
   <link rel="canonical" href="https://auratoolkit360.com/resume-score-checker/widget/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AuraToolkit360">
-  <meta property="og:title" content="AuraToolkit360 ATS Resume Checker Widget">
-  <meta property="og:description" content="Embeddable in-browser ATS Resume Checker Widget by AuraToolkit360.">
+  <meta property="og:title" content="AuraToolkit360 Resume Structure Review Widget">
+  <meta property="og:description" content="A browser-based checklist for common resume section headings and contact details.">
   <meta property="og:url" content="https://auratoolkit360.com/resume-score-checker/widget/">
   <meta property="og:image" content="https://auratoolkit360.com/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AuraToolkit360 ATS Resume Checker Widget">
-  <meta name="twitter:description" content="Embeddable in-browser ATS Resume Checker Widget by AuraToolkit360.">
+  <meta name="twitter:title" content="AuraToolkit360 Resume Structure Review Widget">
+  <meta name="twitter:description" content="A browser-based checklist for common resume section headings and contact details.">
   <meta name="twitter:image" content="https://auratoolkit360.com/assets/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -348,9 +348,9 @@
     <div class="widget-header">
       <a href="https://auratoolkit360.com/resume-score-checker/?ref=widget-brand" target="_blank" rel="noopener" class="widget-brand">
         <div class="brand-icon">⚡</div>
-        <div class="brand-title">AuraToolkit<span>360</span> ATS</div>
+        <div class="brand-title">AuraToolkit<span>360</span> Resume Review</div>
       </a>
-      <span class="privacy-badge">🔒 100% In-Browser</span>
+      <span class="privacy-badge">🔒 Browser-Based Processing</span>
     </div>
 
     <!-- Upload View -->
@@ -358,11 +358,11 @@
       <div class="dropzone" id="dropzone" onclick="document.getElementById('fileInp').click()">
         <div class="dropzone-icon">📄</div>
         <div class="dropzone-title" id="dropzoneTitle">Drop Resume (PDF, DOCX) or Browse</div>
-        <div class="dropzone-subtitle">Zero server uploads • 100% client-side privacy</div>
+        <div class="dropzone-subtitle">Zero server uploads • browser-based file processing</div>
         <input type="file" id="fileInp" class="file-input" accept=".pdf,.docx,.txt" onchange="handleFileSelect(this.files)">
       </div>
       <button class="btn-scan" id="scanBtn" onclick="triggerScan()" disabled>
-        🔍 Check ATS Score Now
+        🔍 Review Resume Text
       </button>
     </div>
 
@@ -374,44 +374,44 @@
             <circle class="dial-bg" cx="40" cy="40" r="36"></circle>
             <circle class="dial-bar" id="dialBar" cx="40" cy="40" r="36"></circle>
           </svg>
-          <div class="score-val" id="scoreValue">0%</div>
+          <div class="score-val" id="scoreValue">0/6</div>
         </div>
         <div class="score-meta">
           <div class="file-pill" id="resultFilename">resume.pdf</div>
-          <span class="grade-badge a" id="gradeBadge">Grade A</span>
-          <div class="score-status-text" id="statusText">Strong ATS formatting and keyword structure.</div>
+          <span class="grade-badge b" id="gradeBadge">Heading check</span>
+          <div class="score-status-text" id="statusText">Common section-heading check only; not an ATS result.</div>
         </div>
       </div>
 
       <!-- Quick Metrics -->
       <div class="metrics-grid">
         <div class="metric-box">
-          <div class="metric-label">Structure</div>
-          <div class="metric-val" id="valStructure">95%</div>
+          <div class="metric-label">Sections detected</div>
+          <div class="metric-val" id="valStructure">0 / 6</div>
         </div>
         <div class="metric-box">
-          <div class="metric-label">Impact Verbs</div>
-          <div class="metric-val" id="valVerbs">82%</div>
+          <div class="metric-label">Contact items</div>
+          <div class="metric-val" id="valVerbs">0 / 3</div>
         </div>
         <div class="metric-box">
-          <div class="metric-label">Keywords</div>
-          <div class="metric-val" id="valKeywords">88%</div>
+          <div class="metric-label">Word count</div>
+          <div class="metric-val" id="valKeywords">0</div>
         </div>
       </div>
 
       <!-- Found / Missing Tags preview -->
       <div class="tags-container">
-        <div class="tags-label">✅ Key Strengths Found:</div>
+        <div class="tags-label">✅ Detected items:</div>
         <div id="widgetMatchedTags"></div>
       </div>
       <div class="tags-container" id="missingWrap">
-        <div class="tags-label">⚠️ Suggested Additions:</div>
+        <div class="tags-label">ℹ️ Section headings not detected (wording may differ):</div>
         <div id="widgetMissingTags"></div>
       </div>
 
       <!-- Action Buttons -->
       <a href="https://auratoolkit360.com/resume-score-checker/?ref=widget-full-report" target="_blank" rel="noopener" class="btn-full-audit">
-        ⚡ Get Full Detailed Report &amp; 1-Click Fixes →
+        ⚡ Open the Full Resume Text Review →
       </a>
       <button class="btn-retest" onclick="resetWidget()">
         🔄 Test Another Resume
@@ -435,15 +435,8 @@
 
     let selectedFile = null;
 
-    const ACTION_VERBS = [
-      'managed','built','developed','created','led','improved','achieved','designed',
-      'automated','implemented','spearheaded','optimized','increased','reduced',
-      'delivered','architected','engineered','coordinated','established','launched',
-      'analyzed','scaled','directed','executed','transformed','generated'
-    ];
-
     const ESSENTIAL_SECTIONS = [
-      { name: 'Experience', regex: /\b(work\s+experience|professional\s+experience|employment|work\s+history)\b/i },
+      { name: 'Experience', regex: /\b(experience|employment|work\s+history)\b/i },
       { name: 'Education', regex: /\b(education|academic|qualifications|degree)\b/i },
       { name: 'Skills', regex: /\b(skills|technical\s+skills|core\s+competencies|technologies)\b/i },
       { name: 'Summary', regex: /\b(summary|profile|about\s+me|objective)\b/i },
@@ -505,8 +498,6 @@
         const words = textLower.match(/\b[a-z0-9+#.-]{2,}\b/g) || [];
         const wordCount = words.length;
 
-        // Scoring rules
-        let score = 30; // base
         const matched = [];
         const missing = [];
 
@@ -515,67 +506,47 @@
         const hasPhone = /(?:\+?\d{1,3}[-.\s]?)?\(?\d{2,4}\)?[-.\s]?\d{3,4}[-.\s]?\d{3,4}/.test(text);
         const hasLinkedIn = /linkedin\.com\/in\/[a-zA-Z0-9_-]+/i.test(text);
 
-        if (hasEmail) { score += 10; matched.push('Email Address'); } else { missing.push('Contact Email'); }
-        if (hasPhone) { score += 8; matched.push('Phone Number'); } else { missing.push('Phone Number'); }
-        if (hasLinkedIn) { score += 8; matched.push('LinkedIn URL'); } else { missing.push('LinkedIn Profile'); }
+        if (hasEmail) matched.push('Email address');
+        if (hasPhone) matched.push('Phone number');
+        if (hasLinkedIn) matched.push('LinkedIn URL');
 
         // Check standard sections
         let sectionsFound = 0;
         ESSENTIAL_SECTIONS.forEach(sec => {
           if (sec.regex.test(text)) {
             sectionsFound++;
-            score += 6;
             matched.push(sec.name + ' Section');
           } else {
             missing.push(sec.name + ' Section');
           }
         });
 
-        // Check Action Verbs
-        let verbMatches = 0;
-        ACTION_VERBS.forEach(v => {
-          if (textLower.includes(v)) verbMatches++;
-        });
-        if (verbMatches >= 5) { score += 12; matched.push(`${verbMatches}+ Action Verbs`); }
-        else if (verbMatches >= 2) { score += 6; }
-        else { missing.push('Strong Action Verbs'); }
-
-        // Length Check
-        if (wordCount >= 250 && wordCount <= 1200) {
-          score += 10;
-          matched.push('Ideal Length (~' + wordCount + ' words)');
-        } else if (wordCount < 250) {
-          missing.push('Resume Length (Too Short)');
-        }
-
-        // Cap score
-        score = Math.min(96, Math.max(25, score));
-        const grade = score >= 85 ? 'Grade A+' : score >= 75 ? 'Grade A' : score >= 60 ? 'Grade B' : 'Grade C';
+        const score = Math.round((sectionsFound / ESSENTIAL_SECTIONS.length) * 100);
+        const contactItems = Number(hasEmail) + Number(hasPhone) + Number(hasLinkedIn);
 
         // Render UI
         document.getElementById('uploadView').style.display = 'none';
         document.getElementById('resultsView').style.display = 'block';
 
         document.getElementById('resultFilename').textContent = selectedFile.name;
-        document.getElementById('scoreValue').textContent = score + '%';
+        document.getElementById('scoreValue').textContent = sectionsFound + '/' + ESSENTIAL_SECTIONS.length;
         
         const badge = document.getElementById('gradeBadge');
-        badge.textContent = grade;
-        badge.className = 'grade-badge ' + (score >= 75 ? 'a' : score >= 60 ? 'b' : 'c');
+        badge.textContent = 'Heading check';
+        badge.className = 'grade-badge b';
 
         const dial = document.getElementById('dialBar');
         const circumference = 2 * Math.PI * 36; // ~226.19
         const offset = circumference - (score / 100) * circumference;
         dial.style.strokeDashoffset = offset;
-        dial.style.stroke = score >= 75 ? '#34d399' : score >= 60 ? '#38bdf8' : '#fbbf24';
+        dial.style.stroke = '#38bdf8';
 
-        document.getElementById('valStructure').textContent = Math.min(100, Math.round((sectionsFound / 6) * 100)) + '%';
-        document.getElementById('valVerbs').textContent = Math.min(100, verbMatches * 15) + '%';
-        document.getElementById('valKeywords').textContent = score + '%';
+        document.getElementById('valStructure').textContent = sectionsFound + ' / ' + ESSENTIAL_SECTIONS.length;
+        document.getElementById('valVerbs').textContent = contactItems + ' / 3';
+        document.getElementById('valKeywords').textContent = wordCount.toLocaleString();
 
-        document.getElementById('statusText').textContent = score >= 75 
-          ? 'Great ATS compatibility! Recruiter scanners will parse cleanly.'
-          : 'Moderate ATS score. Several essential sections or keywords are missing.';
+        document.getElementById('statusText').textContent =
+          `${sectionsFound} of ${ESSENTIAL_SECTIONS.length} common section headings detected. This text check does not assess ATS compatibility.`;
 
         // Matched tags
         const matchBox = document.getElementById('widgetMatchedTags');
@@ -595,7 +566,7 @@
         resetWidget();
       } finally {
         btn.disabled = false;
-        btn.textContent = '🔍 Check ATS Score Now';
+        btn.textContent = '🔍 Review Resume Text';
       }
     }
 

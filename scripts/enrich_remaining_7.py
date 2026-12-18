@@ -27,7 +27,7 @@ ENRICHMENT_7 = {
             ("How does reducing balance interest differ from a flat interest rate?", "In a reducing balance loan (standard for home and auto loans), interest is calculated only on the remaining outstanding principal each month. A flat interest rate charges interest on the original loan amount throughout the full tenure, making flat rates significantly more expensive in real annual percentage rate (APR) terms."),
             ("How can making extra prepayments reduce my loan tenure?", "Any extra lump-sum payment is deducted directly from your outstanding principal. Because subsequent monthly interest is computed on the reduced principal, more of your future EMI goes toward principal repayment, shortening the loan term."),
             ("Are processing fees, property taxes, or insurance included in this calculation?", "Our calculator isolates pure financial interest and principal amortization. Origination fees, property taxes, and loan insurance vary by lender and should be budgeted separately."),
-            ("Does AuraToolkit360 log or store my personal financial data?", "Never. All financial equations execute 100% locally in your web browser. Neither your loan amount nor interest rates are recorded or transmitted to any server.")
+            ("Does AuraToolkit360 log or store my personal financial data?", "The calculator runs in your browser and does not send calculation inputs to an AuraToolkit360 processing server. The page may load third-party resources that receive ordinary connection information; see the Privacy Policy.")
         ]
     },
 
@@ -96,7 +96,7 @@ ENRICHMENT_7 = {
             ("What are the standard requirements for combined photo-signature uploads?", "Most government and exam portals require a single composite portrait file containing your passport photograph in the upper section and your handwritten scanned signature placed neatly underneath on a white background."),
             ("How can I keep the merged file under 50KB or 100KB?", "Our tool automatically scales the canvas to standard application proportions and applies optimized JPEG compression so you comfortably meet strict 50KB and 100KB portal limits."),
             ("Can I use a signature photographed with my smartphone?", "Yes! Sign clearly with a black or dark blue pen on clean unlined white paper, take a well-lit photo from directly above, and upload it to the tool."),
-            ("Are my passport photograph and signature stored on your servers?", "Never. Identity documents require extreme privacy. AuraToolkit360 processes and merges your photos 100% locally inside your web browser. Zero bytes leave your device.")
+            ("Are my passport photograph and signature stored on your servers?", "The image tool processes files in your browser rather than through an AuraToolkit360 processing server. The page may load third-party resources that receive ordinary connection information; see the Privacy Policy.")
         ]
     },
 

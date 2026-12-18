@@ -97,3 +97,30 @@
         transform: translateY(0);
     }
 }
+
+.translation-status-notice {
+    margin: 0.75rem auto;
+    max-width: 76rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid #d6c6b8;
+    border-radius: 0.75rem;
+    background: #fffaf5;
+    color: #4b3b31;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.translation-status-notice a {
+    color: #7a4427;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+@media (max-width: 640px) {
+    .translation-status-notice {
+        margin: 0.5rem;
+        padding: 0.65rem 0.75rem;
+        font-size: 0.82rem;
+    }
+}

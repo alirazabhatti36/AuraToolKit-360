@@ -4,6 +4,7 @@
   var gaMeasurementId = (scriptTag && scriptTag.getAttribute('data-ga-measurement-id')) || 'G-06PT7VHV1Q';
   var consentKey = 'atk360_cookie_prefs';
   var legacyConsentKey = 'atk360_cookie_consent';
+  var consentInitialized = false;
 
   function defaultPrefs() {
     return {
@@ -79,12 +80,13 @@
 
   function applyConsentMode(prefs) {
     ensureGtagBase();
-    window.gtag('consent', 'default', {
+    window.gtag('consent', consentInitialized ? 'update' : 'default', {
       ad_storage: prefs.ads ? 'granted' : 'denied',
       analytics_storage: prefs.analytics ? 'granted' : 'denied',
       ad_user_data: prefs.ads ? 'granted' : 'denied',
       ad_personalization: prefs.ads ? 'granted' : 'denied'
     });
+    consentInitialized = true;
   }
 
   function enableAnalytics() {
@@ -273,6 +275,7 @@
       applyPreferences(prefs);
       return;
     }
+    applyConsentMode(defaultPrefs());
     injectBanner();
   }
 

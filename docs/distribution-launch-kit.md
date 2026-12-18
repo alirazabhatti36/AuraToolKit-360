@@ -34,14 +34,14 @@ Dear [Name / Career Services Team],
 
 I hope this email finds you well.
 
-As job seekers face increasingly strict Applicant Tracking Systems (ATS) filtering out up to 75% of qualified applicants, many students and readers struggle to diagnose why their resumes aren't getting callbacks.
+Job seekers often want to understand how their resume text compares with a job description. Parser behavior varies across employers, and no score can predict whether an application will advance.
 
-To make ATS pre-screening universally accessible, we have created a 100% free, lightweight, client-side ATS Resume Checker Widget that runs entirely in-browser with zero server uploads:
+To make basic resume-to-job keyword comparison accessible, we created a free browser-based Resume Score Checker Widget. It uses a heuristic and is not an employer ATS or a hiring prediction:
 Demo: https://auratoolkit360.com/resume-score-checker/widget/
 
 Key Benefits for Your Site & Users:
-1. 100% In-Browser Privacy: Resumes are never transmitted to cloud servers (GDPR & student privacy compliant).
-2. Real-Time Diagnostics: Tests keyword density, missing qualifications, and structural formatting in under 3 seconds.
+1. Browser-Based File Processing: Resume file contents are processed in the browser rather than through an AuraToolkit360 file-processing server. Third-party resources may receive ordinary connection information; see the Privacy Policy.
+2. Keyword Comparison: Shows term overlap and basic structure signals for human review; results do not guarantee compatibility or hiring outcomes.
 3. Zero Maintenance: A single responsive iframe snippet with zero server load on your infrastructure.
 
 Here is the ready-to-use embed snippet if you'd like to add it to your Career Resources / Student Tools page:
@@ -123,7 +123,7 @@ Share with anyone applying for upcoming government exams! 📑
 ## 5. 🚀 Product Hunt Official Launch Kit
 
 - **Product Name:** `AuraToolkit360`
-- **Tagline (60 chars max):** `100% In-Browser Privacy Tools: ATS Resumes, PDF & Media`
+- **Tagline (60 chars max):** `Browser-Based File Tools and Resume Resources`
 - **Topics:** `Productivity`, `Career`, `Privacy`, `Developer Tools`, `Tech`
 - **Website URL:** `https://auratoolkit360.com/`
 
@@ -185,14 +185,14 @@ Try it live: https://auratoolkit360.com/
   ```text
   Hey r/privacy,
 
-  It blows my mind that in 2026, when anyone searches "convert PDF to Word" or "extract text from image", the top search results are cloud services like iLovePDF, Smallpdf, and online OCR tools that require transmitting full document binaries to remote servers.
+  I have been exploring browser-based approaches to common document tools such as PDF conversion and image text extraction.
 
-  Once you upload an invoice, a signed lease agreement, or a resume containing your phone number and address, you have zero guarantee where that document is stored, whether it's used for AI training, or who has internal access to their S3 buckets.
+  For supported tools, processing files in the browser can avoid sending their contents to an AuraToolkit360 file-processing server. The page may still load third-party resources that receive ordinary connection information.
 
-  Over the past several months, we built AuraToolkit360 (https://auratoolkit360.com/) with a strict zero-server privacy architecture:
-  - All conversions (PDF to Word, Word to PDF, Compress, Merge, OCR) run 100% locally in browser memory via WebAssembly (PDF-Lib, Mammoth, Tesseract.js).
-  - Open your Network Tab in Chrome DevTools: exactly 0 bytes of your file ever leave your computer.
-  - Zero accounts, zero cookies tracking your file history.
+  Over the past several months, we built AuraToolkit360 (https://auratoolkit360.com/) with browser-based processing for supported file tools:
+  - Processing behavior varies by tool; check each page for details.
+  - Supported file content is processed in the browser rather than through an AuraToolkit360 file-processing server. Third-party resources may receive ordinary connection information; see the Privacy Policy.
+  - The tools do not require account creation.
 
   Check out the suite here: https://auratoolkit360.com/converter/
 
@@ -243,7 +243,7 @@ Try it live: https://auratoolkit360.com/
   At TeamHatch, we believe job seekers shouldn't have to battle predatory $20/month subscription paywalls or broken file parsers just to put their best foot forward.
 
   That's why we built AuraToolkit360 (https://auratoolkit360.com/):
-  ⚡ 12 ATS-Compliant Resume Templates with instant PDF & Word DOCX exports.
+  ⚡ 12 resume layouts with PDF and Word DOCX exports. Parsing varies by employer and system.
   ⚡ Real-time ATS Keyword Match Scanner with an official verified scorecard badge.
   ⚡ 30+ In-Browser Document Converters (PDF to Word, 20KB Signature Resizer, Passport Photo Maker).
   ⚡ 100% Client-Side Privacy: Your resume data and files NEVER leave your browser.

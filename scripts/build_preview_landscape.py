@@ -70,7 +70,7 @@ for slug in sample_slugs:
             {svg}
         </div>
         <h3>{title}</h3>
-        <p>100% private in-browser conversion with zero server uploads.</p>
+        <p>Files are converted in your browser rather than by an AuraToolkit360 file-processing server.</p>
         <a href="#" class="btn">Convert Now ⚡</a>
     </div>
     """

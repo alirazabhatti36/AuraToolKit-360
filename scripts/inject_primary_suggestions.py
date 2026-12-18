@@ -12,7 +12,7 @@ TOOL_SUGGESTIONS = {
                 <a href="/resume-cv-maker/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
                     <div style="font-size: 2rem; margin-bottom: 0.5rem;">📝</div>
                     <h4 style="font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; color: #fff;">ATS Resume Builder</h4>
-                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Create single-page ATS-formatted CVs</p>
+                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Create resume drafts with single-page layout options</p>
                 </a>
                 <a href="/cover-letter-maker/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
                     <div style="font-size: 2rem; margin-bottom: 0.5rem;">✉️</div>
@@ -27,7 +27,7 @@ TOOL_SUGGESTIONS = {
                 <a href="/hr-helper/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
                     <div style="font-size: 2rem; margin-bottom: 0.5rem;">👥</div>
                     <h4 style="font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; color: #fff;">HR Bulk Screener</h4>
-                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Screen 100+ candidates in minutes</p>
+                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Compare resumes with job-related keywords</p>
                 </a>
             </div>
         </div>
@@ -45,7 +45,7 @@ TOOL_SUGGESTIONS = {
                 <a href="/resume-cv-maker/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
                     <div style="font-size: 2rem; margin-bottom: 0.5rem;">📝</div>
                     <h4 style="font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; color: #fff;">ATS Resume Builder</h4>
-                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Create 100% compliant resume templates</p>
+                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Create resume drafts with 12 layouts; parsing varies by ATS</p>
                 </a>
                 <a href="/converter/pdf-to-word/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
                     <div style="font-size: 2rem; margin-bottom: 0.5rem;">📕➔📝</div>
@@ -68,7 +68,7 @@ TOOL_SUGGESTIONS = {
                 <a href="/cover-letter-maker/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
                     <div style="font-size: 2rem; margin-bottom: 0.5rem;">✉️</div>
                     <h4 style="font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; color: #fff;">Cover Letter Maker</h4>
-                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Create targeted ATS job letters</p>
+                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Draft a cover letter for a specific role</p>
                 </a>
                 <a href="/converter/case-converter/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
                     <div style="font-size: 2rem; margin-bottom: 0.5rem;">🔠</div>
@@ -91,12 +91,12 @@ TOOL_SUGGESTIONS = {
                 <a href="/resume-score-checker/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
                     <div style="font-size: 2rem; margin-bottom: 0.5rem;">🎯</div>
                     <h4 style="font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; color: #fff;">ATS Score Checker</h4>
-                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Scan CV against ATS parsers &amp; keywords</p>
+                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Compare resume text with job-related keywords</p>
                 </a>
                 <a href="/cover-letter-maker/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
                     <div style="font-size: 2rem; margin-bottom: 0.5rem;">✉️</div>
                     <h4 style="font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; color: #fff;">Cover Letter Maker</h4>
-                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Create matching ATS cover letters</p>
+                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Create cover letter drafts for a specific role</p>
                 </a>
                 <a href="/paraphrasing-tool/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
                     <div style="font-size: 2rem; margin-bottom: 0.5rem;">✍️</div>
@@ -119,7 +119,7 @@ TOOL_SUGGESTIONS = {
                 <a href="/resume-cv-maker/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
                     <div style="font-size: 2rem; margin-bottom: 0.5rem;">📝</div>
                     <h4 style="font-size: 0.98rem; font-weight: 700; margin-bottom: 0.35rem; color: #fff;">ATS Resume Builder</h4>
-                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Build ATS-compliant resumes fast</p>
+                    <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.45; margin: 0;">Build resume drafts with 12 layout options</p>
                 </a>
                 <a href="/resume-score-checker/" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 1.2rem; text-decoration: none; color: #f8fafc; text-align: center; display: block; transition: all 0.25s;" onmouseover="this.style.borderColor='#38bdf8'; this.style.transform='translateY(-3px)'" onmouseout="this.style.borderColor='rgba(255, 255, 255, 0.08)'; this.style.transform='none'">
                     <div style="font-size: 2rem; margin-bottom: 0.5rem;">🎯</div>

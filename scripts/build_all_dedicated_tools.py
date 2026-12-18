@@ -99,7 +99,7 @@ def generate_tool_page_html(tool):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-    <title>{name} | 100% Free & Private - AuraToolkit360</title>
+    <title>{name} | Free Online Tool - AuraToolkit360</title>
     <meta name="description" content="{desc}">
     <meta name="keywords" content="{keywords}">
     <meta name="author" content="AuraToolkit360">
@@ -109,14 +109,14 @@ def generate_tool_page_html(tool):
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="AuraToolkit360">
-    <meta property="og:title" content="{name} | 100% Free & Private - AuraToolkit360">
+    <meta property="og:title" content="{name} | Free Online Tool - AuraToolkit360">
     <meta property="og:description" content="{desc}">
     <meta property="og:url" content="https://auratoolkit360.com/converter/{slug}/">
     <meta property="og:image" content="https://auratoolkit360.com/assets/og-image.png">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="{name} | 100% Free & Private - AuraToolkit360">
+    <meta name="twitter:title" content="{name} | Free Online Tool - AuraToolkit360">
     <meta name="twitter:description" content="{desc}">
     <meta name="twitter:image" content="https://auratoolkit360.com/assets/og-image.png">
 
@@ -440,7 +440,7 @@ def generate_tool_page_html(tool):
 
     <main class="container">
         <div class="page-header">
-            <div class="badge-pill">🔒 100% In-Browser Privacy • Zero Server Uploads</div>
+            <div class="badge-pill">Browser-based file processing on supported tools</div>
             <h1>{name}</h1>
             <p>{desc}</p>
         </div>
@@ -496,11 +496,11 @@ def generate_tool_page_html(tool):
                     </div>
                     <div class="faq-item">
                         <div class="faq-q">❓ Are my files uploaded to any external server?</div>
-                        <div class="faq-a">Never. AuraToolkit360 operates on an absolute privacy-first model. Zero bytes are uploaded to our servers, keeping your documents 100% confidential.</div>
+                        <div class="faq-a">This tool processes supported file content in your browser rather than through an AuraToolkit360 file-processing server. Third-party resources may receive ordinary connection information; see the Privacy Policy.</div>
                     </div>
                     <div class="faq-item">
                         <div class="faq-q">❓ Is this tool completely free without limits?</div>
-                        <div class="faq-a">Yes! There are no daily conversion limits, hidden fees, paywalls, or registrations required.</div>
+                        <div class="faq-a">The tool is free to use. File size and processing limits can depend on the tool, browser, and device; check the instructions on this page.</div>
                     </div>
                 </div>
             </div>
@@ -512,7 +512,7 @@ def generate_tool_page_html(tool):
     <!-- Footer -->
     <footer>
         <div class="footer-inner">
-            <div>© 2026 AuraToolkit360. All rights reserved. Zero server tracking.</div>
+            <div>© 2026 AuraToolkit360. Optional analytics and advertising are controlled through consent preferences.</div>
             <div class="footer-links">
                 <a href="/converter/">All Tools</a>
                 <a href="/about/">About</a>

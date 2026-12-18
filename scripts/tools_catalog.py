@@ -165,7 +165,7 @@ TOOLS_CATALOG = [
         "name": "Convert PDF to Image (PNG)",
         "category": "pdf",
         "icon": "📕➔🖼️",
-        "desc": "Convert PDF pages into high-resolution PNG images online for free. 100% private in-browser rendering.",
+        "desc": "Convert PDF pages into PNG images with browser-based rendering.",
         "keywords": "pdf to image online, convert pdf to png, export pdf as pictures, pdf to high res image",
         "input_type": "file",
         "accept": ".pdf",

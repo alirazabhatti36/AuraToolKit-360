@@ -1,23 +1,19 @@
 # AuraToolkit360
 
-> AuraToolkit360 is a 100% free, privacy-first online toolkit featuring 40+ client-side file converters & calculators, 12 ATS-compliant resume builder templates, an ATS score checker, and bulk HR screening tools. All document parsing, image processing, and PDF generation execute locally in the user's web browser with zero server uploads, zero subscriptions, and zero watermarks.
+> AuraToolkit360 offers free browser-based file utilities and career tools. Where a tool performs file processing in the browser, file contents are handled locally rather than posted to an AuraToolkit360 file-processing server. Pages may load third-party scripts and resources; see the Privacy Policy for details.
 
-## Core Free Tools
-- [ATS Cover Letter Builder](https://auratoolkit360.com/cover-letter-maker/): Create tailored, recruiter-approved ATS cover letters with matching resume styling, STAR bullet points, and 1-click Word DOCX & PDF exports.
-- [Paraphrasing Tool & Text Rewriter](https://auratoolkit360.com/paraphrasing-tool/): Rewrite sentences, resumes, and essays in Formal, Standard, and Fluency modes with zero cloud logs.
-- [ATS Resume CV Maker](https://auratoolkit360.com/resume-cv-maker/): Build professional, ATS-friendly resumes with 12 modern templates (Modern Blue, Classic Serif, Minimal Mono, Compact Grid, Executive Photo, Modern Sidebar, Creative Gradient, Tech Developer, Europass, Nordic Swiss, Dual Split, 1-Page Student), customizable accent colors, ATS typefaces (Inter, JetBrains Mono, Roboto, Poppins, Merriweather), 1-page fit spacing controls, local auto-save, JSON import/export, and instant 1-click downloads for high-resolution PDF and editable Word DOCX. 100% free forever without credit card requirements or watermarks.
-- [ATS Resume Score Checker](https://auratoolkit360.com/resume-score-checker/): Scan and compare resume files (PDF, DOCX, TXT) against target job descriptions to analyze keyword match scores, detect missing technical and soft skills, check section structures, and identify formatting errors before applying.
-- [File Converter Suite](https://auratoolkit360.com/converter/): 40+ client-side document, media, and math tools running via WebAssembly and JavaScript, including PDF to Word (DOCX), Word to PDF, Image to PDF, Merge PDF, Split PDF, Compress PDF, Excel to PDF, PowerPoint to PDF, OCR Image to Text, JPG to PNG, WEBP to PNG, Image Compression, and Passport Photo Maker.
-- [HR Bulk Screener](https://auratoolkit360.com/hr-helper/): Lightweight in-browser candidate screening tool designed for startups, recruiters, and small HR teams to batch-parse applicant resumes, match against job postings, rank candidates, and export shortlisted candidate ZIP packages with zero server data retention.
+## Core Tools
+- [Cover Letter Builder](https://auratoolkit360.com/cover-letter-maker/): Create and edit a cover letter draft, then export it as a Word document or PDF. Users should verify all generated or entered details.
+- [Paraphrasing Tool](https://auratoolkit360.com/paraphrasing-tool/): Rewrite text in several styles. Review the output for accuracy and meaning.
+- [Resume CV Maker](https://auratoolkit360.com/resume-cv-maker/): Build a resume with 12 layouts and export PDF or DOCX. Layouts do not guarantee compatibility with every applicant tracking system.
+- [Resume Score Checker](https://auratoolkit360.com/resume-score-checker/): Compare resume text with job-description terms using a simple heuristic. It is not an employer ATS and does not predict hiring outcomes.
+- [File Converter Suite](https://auratoolkit360.com/converter/): Browser-based tools for common document, image, and media tasks. Processing behavior can vary by tool.
+- [HR Bulk Screener](https://auratoolkit360.com/hr-helper/): Compare resume text with job-related keywords and export results. Scores are limited indicators for human review, not candidate-quality assessments or hiring recommendations.
 
-## Key Educational Guides
-- [Why Canva Resumes Fail ATS Scans (And 7 Free ATS Fixes for 2026)](https://auratoolkit360.com/blogs/canva-vs-ats-resume-builder-guide/): In-depth guide explaining how ATS parsing engines process text streams, why graphic design tools fail automated screening, and how to create compliant resumes.
-- [250+ High-Impact Resume Action Verbs & Power Words for 2026](https://auratoolkit360.com/blogs/high-impact-resume-action-verbs-2026/): Categorized master list of strong resume verbs for software engineers, leaders, marketers, and analysts with before/after bullet point formulas.
-- [ATS Resume Keywords Guide 2026](https://auratoolkit360.com/blogs/ats-resume-keywords-guide-2026/): Strategic approach to extracting keywords from job descriptions and balancing direct matches with natural phrasing.
-- [Best Resume CV Maker Tool ATS Friendly 2026](https://auratoolkit360.com/blogs/best-resume-cv-maker-tool-ats-friendly-2026/): Analysis of what makes an ATS-safe resume builder versus predatory subscription builders.
+## Educational Guides
+- [Resume and ATS Guides](https://auratoolkit360.com/blogs/): Practical guides about resume writing, job applications, document conversion, and recruitment workflows.
 
-## Privacy & Security Architecture
-- Architecture: 100% Client-Side WebAssembly & JavaScript execution.
-- Data Collection: Zero document, resume, or image files are uploaded, logged, or stored on remote servers.
-- Privacy Compliance: Adheres to GDPR and CCPA privacy-by-design standards.
-- Cost: Free forever. No subscriptions, no credit cards, no download paywalls, no watermarks.
+## Privacy
+- File-processing behavior and data handling are described in the [Privacy Policy](https://auratoolkit360.com/privacy-policy/).
+- Third-party resources may receive ordinary connection information when a page loads.
+- Recruiters remain responsible for fair, lawful, and consistent handling of candidate information.

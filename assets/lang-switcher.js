@@ -11,6 +11,13 @@
         { code: 'pt', label: 'Português', flag: '🇧🇷', dir: 'ltr' },
         { code: 'ar', label: 'العربية', flag: '🇸🇦', dir: 'rtl' }
     ];
+    const TRANSLATION_NOTICES = {
+        es: 'El contenido principal de esta página aún está en inglés; la traducción está en revisión.',
+        fr: 'Le contenu principal de cette page est encore en anglais ; la traduction est en cours de révision.',
+        de: 'Der Hauptinhalt dieser Seite ist noch auf Englisch; die Übersetzung wird geprüft.',
+        pt: 'O conteúdo principal desta página ainda está em inglês; a tradução está em revisão.',
+        ar: 'المحتوى الرئيسي لهذه الصفحة ما زال باللغة الإنجليزية؛ الترجمة قيد المراجعة.'
+    };
 
     function getCurrentLang() {
         const path = window.location.pathname;
@@ -31,6 +38,29 @@
             return basePath;
         }
         return '/' + targetCode + (basePath === '/' ? '/' : basePath);
+    }
+
+    function showTranslationNotice(currentCode) {
+        const robots = document.querySelector('meta[name="robots"]');
+        const noticeText = TRANSLATION_NOTICES[currentCode];
+        const main = document.querySelector('main');
+        if (!noticeText || !robots || !/\bnoindex\b/i.test(robots.content) || !main) {
+            return;
+        }
+
+        const notice = document.createElement('aside');
+        notice.className = 'translation-status-notice';
+        notice.setAttribute('role', 'status');
+        notice.textContent = noticeText + ' ';
+
+        const link = document.createElement('a');
+        link.href = getCleanBasePath();
+        link.textContent = currentCode === 'es' ? 'Ver en inglés' :
+            currentCode === 'fr' ? 'Voir en anglais' :
+            currentCode === 'de' ? 'Auf Englisch ansehen' :
+            currentCode === 'pt' ? 'Ver em inglês' : 'عرض باللغة الإنجليزية';
+        notice.appendChild(link);
+        main.prepend(notice);
     }
 
     function initLangSwitcher() {
@@ -55,6 +85,8 @@
                 link.classList.remove('active');
             }
         });
+
+        showTranslationNotice(currentCode);
     }
 
     window.toggleLangDropdown = function(e) {

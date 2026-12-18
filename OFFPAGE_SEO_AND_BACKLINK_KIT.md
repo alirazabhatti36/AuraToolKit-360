@@ -37,14 +37,14 @@ Yeh document aapke liye **ready-to-use marketing, backlink generation aur social
 
 - **Full Description (Copy-Paste):**
   ```markdown
-  AuraToolkit360 is an all-in-one, privacy-first browser toolkit that replaces expensive subscriptions for document conversion and resume creation. Everything runs 100% client-side inside your web browser using WebAssembly and modern JavaScript—meaning your files, resumes, and personal documents never touch a remote server.
+  AuraToolkit360 is a free browser toolkit for document conversion and resume creation. Where a tool performs file processing in the browser, file contents are handled locally rather than posted to an AuraToolkit360 file-processing server. Pages can load third-party resources that receive ordinary connection information; see the Privacy Policy for details.
 
   Key Features:
-  • 12 Modern ATS Resume CV Templates: Clean, recruiter-tested layouts with instant 1-click PDF and editable Word DOCX exports, customizable accent colors, ATS fonts, candidate photo support, and 1-page fit spacing controls. Zero watermarks, zero paywalls, zero sign-up required.
-  • ATS Resume Score Checker: Scan your CV against real job descriptions to calculate keyword match scores, identify missing technical/soft skills, and fix formatting errors.
-  • 30+ Client-Side File Converters: PDF to Word, Word to PDF, Merge/Split PDF, Compress PDF, OCR Image to Text, JPG to PNG, WEBP, and Passport Photo Maker.
-  • Bulk HR Candidate Screener: Screen and rank batches of applicant resumes locally without violating privacy laws or uploading candidate data.
-  • 100% Free Forever: No subscriptions, no credit cards, no daily conversion limits.
+  • 12 Resume Layouts: Export PDF and editable Word DOCX files, customize colors and fonts, and preview spacing. ATS parsing varies by employer and system; inspect the exported file.
+  • Resume Score Checker: Compare resume text with job-related terms using a simple heuristic. It is not an employer ATS and does not predict hiring outcomes.
+  • 40+ Browser-Based Tools: PDF, document, image, and calculator tools; processing behavior and practical limits vary by tool and device.
+  • HR Resume Screener: Compare resume text with job-related keywords. Scores are review aids, not candidate-quality assessments or hiring recommendations; users remain responsible for fair, lawful candidate review.
+  • Free to use without a required account. Check each tool page for its current features and limits.
   ```
 
 - **Tags:** `pdf-converter`, `resume-builder`, `ats-resume`, `privacy-first`, `pdf-to-word`, `hr-tech`, `free-tools`, `webassembly`
@@ -127,20 +127,20 @@ Yeh document aapke liye **ready-to-use marketing, backlink generation aur social
 
 ### Post B: For `r/SideProject` & `r/webdev`
 - **Subreddit:** `r/SideProject` ya `r/webdev`
-- **Title:** `I built AuraToolkit360: A 100% client-side privacy-first toolkit with 30+ file converters & 12-template ATS resume builder (Zero Server Uploads)`
+- **Title:** `I built AuraToolkit360: Browser-Based File Tools and a 12-Layout Resume Builder`
 - **Post Body:**
   ```text
   Hey developers,
 
   I wanted to share a side project I've been refining: AuraToolkit360 (https://auratoolkit360.com/).
 
-  The core premise: In 2026, there is no reason why converting a Word doc to PDF, compressing an image, or formatting a resume should require uploading private files to third-party cloud servers.
+  The project explores browser-based processing for supported file tools, so those file contents do not need to be sent to an AuraToolkit360 processing server. Third-party page resources may still receive ordinary connection information.
 
   Tech highlights:
-  - 100% Client-Side Architecture: Leverages PDF-Lib, Mammoth.js, Tesseract.js OCR, html2pdf, and docx.js running entirely inside web workers / client DOM.
-  - ATS Resume Builder: 12 dynamic templates with custom styling, sticky live preview, and programmatic generation of both vector PDF and native Microsoft Word DOCX files.
-  - Resume ATS Scanner: Fast client-side keyword extraction & n-gram frequency matcher against job postings.
-  - Dark-mode glassmorphism design with zero heavy frontend framework bloat (vanilla performance, loads under 300ms).
+  - Browser-Based Processing: Supported tools use browser-side JavaScript and libraries such as PDF-Lib, Mammoth.js, and Tesseract.js. Details vary by tool.
+  - Resume Builder: 12 layouts with custom styling, live preview, and PDF and Word DOCX export. ATS parsing varies by employer and system.
+  - Resume Score Checker: Compares resume text with job-related terms using a simple heuristic; it is not an employer ATS.
+  - Static HTML, CSS, and JavaScript pages with no required account for the listed tools.
 
   Live URL: https://auratoolkit360.com/
   Resume tool: https://auratoolkit360.com/resume-cv-maker/
@@ -200,14 +200,14 @@ Yeh document aapke liye **ready-to-use marketing, backlink generation aur social
 
   I am writing to you from AuraToolkit360. As graduation season approaches, many students struggle with job applications—specifically when their resumes fail corporate Applicant Tracking Systems (ATS) or when commercial resume builders trap their downloads behind aggressive $20/month subscriptions.
 
-  To help students transition smoothly into the workforce, we developed a 100% free, privacy-first career utility:
+  To help students prepare application documents, we developed a free resume builder and career utility:
   https://auratoolkit360.com/resume-cv-maker/
 
   Key student benefits:
-  1. 12 ATS-Compliant Resume Templates: Engineered for parsing software used by Fortune 500 employers (Workday, Taleo, Greenhouse).
-  2. Free 1-Click Exports: Instant high-res PDF and editable Word DOCX files with zero watermarks and no credit card required.
-  3. Privacy Guaranteed: Runs 100% locally inside the student's browser with zero server data storage (GDPR compliant).
-  4. ATS Keyword Score Scanner: Allows students to compare their CV against real job postings to fix missing skills before applying (https://auratoolkit360.com/resume-score-checker/).
+  1. Twelve resume layouts with PDF and editable Word DOCX export. Parsing varies by employer system, so students should inspect the exported file.
+  2. The builder is free to use and does not require an account.
+  3. Supported file content is processed in the browser rather than through an AuraToolkit360 file-processing server. Third-party resources may receive ordinary connection information; see the Privacy Policy.
+  4. The score checker compares resume text with job-related terms using a heuristic; it is not an employer ATS or a hiring prediction (https://auratoolkit360.com/resume-score-checker/).
 
   Would you consider adding AuraToolkit360 to your Student Career Resources or Resume Help page as a free alternative for your students?
 
