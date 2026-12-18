@@ -104,6 +104,10 @@
   }
 
   function enableAds() {
+    if (document.querySelector('meta[name="adsense-disabled"]')) {
+      return;
+    }
+
     if (window.__atk360AdsLoaded) {
       return;
     }

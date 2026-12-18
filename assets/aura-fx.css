@@ -1416,3 +1416,58 @@ div[style*="rgba(37,99,235,0.15)"][style*="rgba(124,58,237,0.2)"] a[style*="rgba
         line-height: 1.25 !important;
     }
 }
+
+@media (max-width: 375px) {
+    .navbar {
+        padding-left: 0.5rem !important;
+        padding-right: 0.5rem !important;
+    }
+
+    .navbar .nav-container {
+        gap: 0.4rem !important;
+    }
+
+    .navbar .logo {
+        min-width: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    .navbar .site-header-logo,
+    .navbar .site-logo-img {
+        max-width: 145px !important;
+    }
+
+    .navbar .nav-right-actions {
+        flex: 0 0 auto !important;
+        gap: 0.35rem !important;
+    }
+
+    .navbar .nav-right-actions .btn-bookmark-nav {
+        display: none !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .features-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    .features-grid > * {
+        min-width: 0 !important;
+        max-width: 100% !important;
+    }
+
+    footer.aura-footer-v2 .footer-inner {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 1.25rem !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    footer.aura-footer-v2 .footer-col {
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+    }
+}

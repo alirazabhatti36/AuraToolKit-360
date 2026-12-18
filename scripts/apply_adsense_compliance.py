@@ -1,7 +1,7 @@
 """
 AuraToolKit 360 - Google AdSense Publisher Compliance Injector
-Ensures all public editorial and tool pages have required AdSense tags,
-Google verification, and Consent Mode v2 integration.
+Ensures all public editorial and tool pages have AdSense account metadata,
+Google verification, and consent-managed loading.
 Excludes private/auth/admin endpoints as per AdSense policy.
 """
 
@@ -16,7 +16,6 @@ SITE_VERIFY = "N0rLFYsip2eaN77OK361NOkyHS3eqB9i9gf2EYZkbMA"
 ADSENSE_SNIPPET = f"""    <!-- Google AdSense & Search Console Verification -->
     <meta name="google-adsense-account" content="{PUB_ID}">
     <script defer src="/tracking-consent.js" data-adsense-client="{PUB_ID}" data-ga-measurement-id="{GA_ID}"></script>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={PUB_ID}" crossorigin="anonymous"></script>
     <meta name="google-site-verification" content="{SITE_VERIFY}">
 """
 
@@ -32,7 +31,6 @@ target_tools = [
     os.path.join(BASE_DIR, "converter", "word-to-pdf", "index.html"),
     os.path.join(BASE_DIR, "converter", "ocr-to-text", "index.html"),
     os.path.join(BASE_DIR, "converter", "passport-photo-maker", "index.html"),
-    os.path.join(BASE_DIR, "saas", "index.html")  # SaaS marketing overview page is public
 ]
 
 updated = 0
